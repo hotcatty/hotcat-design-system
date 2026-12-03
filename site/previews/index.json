@@ -1,62 +1,8 @@
 {
-  "diagnostics": {
-    "image": "previews/diagnostics.jpg",
-    "demo": "labs/diagnostics/capture-lifecycle.html",
-    "title": "采集生命周期与按钮权限",
-    "width": 720,
-    "height": 440,
-    "format": "jpeg",
-    "quality": 80
-  },
-  "dun": {
-    "image": "previews/dun.jpg",
-    "demo": "labs/dun/chapters.html",
-    "title": "章节导航与后续入口",
-    "width": 720,
-    "height": 440,
-    "format": "jpeg",
-    "quality": 80
-  },
-  "jobs": {
-    "image": "previews/jobs.jpg",
-    "demo": "labs/jobs/table.html",
-    "title": "横向列表中的内嵌详情",
-    "width": 720,
-    "height": 440,
-    "format": "jpeg",
-    "quality": 80
-  },
-  "litflow": {
-    "image": "previews/litflow.jpg",
-    "demo": "labs/litflow/paper-card.html",
-    "title": "文献卡、摘要与拒收",
-    "width": 720,
-    "height": 440,
-    "format": "jpeg",
-    "quality": 80
-  },
   "maoting": {
     "image": "previews/maoting.jpg",
     "demo": "labs/maoting/stage.html",
     "title": "黑色舞台与白卡片",
-    "width": 720,
-    "height": 440,
-    "format": "jpeg",
-    "quality": 80
-  },
-  "miniprogram": {
-    "image": "previews/miniprogram.jpg",
-    "demo": "labs/miniprogram/compose.html",
-    "title": "默认仅自己与保存状态",
-    "width": 720,
-    "height": 440,
-    "format": "jpeg",
-    "quality": 80
-  },
-  "oki": {
-    "image": "previews/oki.jpg",
-    "demo": "labs/oki/composer.html",
-    "title": "输入与消息气泡",
     "width": 720,
     "height": 440,
     "format": "jpeg",
@@ -71,100 +17,10 @@
     "format": "jpeg",
     "quality": 80
   },
-  "storefront": {
-    "image": "previews/storefront.jpg",
-    "demo": "labs/storefront/buttons.html",
-    "title": "五类按钮与状态",
-    "width": 720,
-    "height": 440,
-    "format": "jpeg",
-    "quality": 80
-  },
-  "wechat": {
-    "image": "previews/wechat.jpg",
-    "demo": "labs/wechat/lifecycle.html",
-    "title": "模板生命周期与叠加标记",
-    "width": 720,
-    "height": 440,
-    "format": "jpeg",
-    "quality": 80
-  },
-  "wellcee": {
-    "image": "previews/wellcee.jpg",
-    "demo": "labs/wellcee/rental-fields.html",
-    "title": "出租类型与条件字段",
-    "width": 720,
-    "height": 440,
-    "format": "jpeg",
-    "quality": 80
-  },
   "yixiaodou": {
     "image": "previews/yixiaodou.jpg",
     "demo": "projects/yixiaodou/demos/buttons.html",
     "title": "按钮状态",
-    "width": 720,
-    "height": 440,
-    "format": "jpeg",
-    "quality": 80
-  },
-  "dota": {
-    "image": "previews/dota.jpg",
-    "demo": "labs/dota/navigation.html",
-    "title": "方案列表与详情的同一选择状态",
-    "width": 720,
-    "height": 440,
-    "format": "jpeg",
-    "quality": 80
-  },
-  "personal": {
-    "image": "previews/personal.jpg",
-    "demo": "labs/personal/cover.html",
-    "title": "封面中的主张与职责层级",
-    "width": 720,
-    "height": 440,
-    "format": "jpeg",
-    "quality": 80
-  },
-  "wordjar": {
-    "image": "previews/wordjar.jpg",
-    "demo": "labs/wordjar/popup.html",
-    "title": "查词浮窗与材料",
-    "width": 720,
-    "height": 440,
-    "format": "jpeg",
-    "quality": 80
-  },
-  "consumption": {
-    "image": "previews/consumption.jpg",
-    "demo": "labs/consumption/visual.html",
-    "title": "暖纸色与低压力入口",
-    "width": 720,
-    "height": 440,
-    "format": "jpeg",
-    "quality": 80
-  },
-  "exploded": {
-    "image": "previews/exploded.jpg",
-    "demo": "labs/exploded/workspace.html",
-    "title": "参数分组侧栏与舞台",
-    "width": 720,
-    "height": 440,
-    "format": "jpeg",
-    "quality": 80
-  },
-  "jobtracker": {
-    "image": "previews/jobtracker.jpg",
-    "demo": "labs/jobtracker/filters.html",
-    "title": "投递列表与组合筛选",
-    "width": 720,
-    "height": 440,
-    "format": "jpeg",
-    "quality": 80
-  },
-  "uireview": {
-    "image": "previews/uireview.jpg",
-    "demo": "labs/uireview/compare.html",
-    "title": "叠图、透明度与闪烁对比",
     "width": 720,
     "height": 440,
     "format": "jpeg",
