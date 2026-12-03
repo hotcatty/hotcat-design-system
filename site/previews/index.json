@@ -1,13 +1,4 @@
 {
-  "admin": {
-    "image": "previews/admin.jpg",
-    "demo": "labs/admin/table.html",
-    "title": "商品浏览表格",
-    "width": 720,
-    "height": 440,
-    "format": "jpeg",
-    "quality": 80
-  },
   "diagnostics": {
     "image": "previews/diagnostics.jpg",
     "demo": "labs/diagnostics/capture-lifecycle.html",

@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 const root=new URL('../site/',import.meta.url),dir=new URL('catalog/',root);
-const order=['yixiaodou','maoting','storefront','admin','wechat','wellcee','oki','jobs','miniprogram','diagnostics','litflow','sousuo','dun','personal','dota','wordjar','jobtracker','uireview','consumption','exploded'];
+const order=['yixiaodou','maoting','storefront','wechat','wellcee','oki','jobs','miniprogram','diagnostics','litflow','sousuo','dun','personal','dota','wordjar','jobtracker','uireview','consumption','exploded'];
 const packs=fs.readdirSync(dir).filter(x=>x.endsWith('.json')&&x!=='references.json').map(x=>JSON.parse(fs.readFileSync(new URL(x,dir),'utf8')));
 const data={version:'2.0',date:'2026-12-04',projects:packs.filter(p=>p.id!=='motion').sort((a,b)=>order.indexOf(a.id)-order.indexOf(b.id)),motion:packs.find(p=>p.id==='motion'),previews:Object.fromEntries(packs.filter(p=>fs.existsSync(new URL('previews/'+p.id+'.jpg',root))).map(p=>[p.id,'previews/'+p.id+'.jpg'])),references:JSON.parse(fs.readFileSync(new URL('references.json',dir),'utf8'))};
 fs.writeFileSync(new URL('catalog.js',root),'window.LAB_DATA = '+JSON.stringify(data).replace(/</g,'\\u003c')+';\n');
