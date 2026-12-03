@@ -1,0 +1,615 @@
+{
+  "id": "oki",
+  "title": "OKI · 伙伴界面",
+  "subtitle": "系统玻璃控件、消息、语音状态与记事本 · 组件示例不含角色 3D",
+  "color": "#007AFF",
+  "source": {
+    "label": "现有独立原型工作区",
+    "revision": "Figma 35:3426 对应 CSS 2026-11-11 · 快照 2026-12-04"
+  },
+  "entries": [
+    {
+      "id": "surfaces",
+      "title": "视觉表面与透明度",
+      "category": "视觉",
+      "summary": "沿用现行 Figma 35:3426 对应 CSS：玻璃用于控件，正文使用不透明表面。",
+      "rules": [
+        "当前 CSS 后半部分覆盖了早期暖色方案，本分支以覆盖后的 #F2F2F7 / #007AFF 为准。",
+        "玻璃只用于导航和控件；成组正文用白色不透明背景保证阅读。",
+        "背景和两个入口插图复用已存在的小型静态素材；不加载角色模型，不复现整个 3D 场景。",
+        "降低透明度会替换玻璃为不透明表面；系统减少动态和增加对比度偏好继续生效。"
+      ],
+      "tokens": [
+        {
+          "name": "--paper",
+          "value": "#F2F2F7",
+          "use": "页面背景"
+        },
+        {
+          "name": "--ink",
+          "value": "#1C1C1E",
+          "use": "正文"
+        },
+        {
+          "name": "--muted",
+          "value": "#6E6E73",
+          "use": "次级文字"
+        },
+        {
+          "name": "--accent",
+          "value": "#007AFF",
+          "use": "主行动"
+        },
+        {
+          "name": "glass",
+          "value": "blur(22px) saturate(150%)",
+          "use": "控件背景"
+        },
+        {
+          "name": "round-button",
+          "value": "44 × 44px",
+          "use": "圆形图标控件"
+        },
+        {
+          "name": "font",
+          "value": "SF Pro Text / PingFang SC / system",
+          "use": "系统字体栈"
+        }
+      ],
+      "states": [
+        {
+          "name": "标准透明度",
+          "trigger": "默认",
+          "visual": "半透明渐变、内侧高光和细描边",
+          "behavior": "背景透过玻璃控件"
+        },
+        {
+          "name": "降低透明度",
+          "trigger": "开启设置或系统偏好",
+          "visual": "实色 #F4F4F6",
+          "behavior": "去除背景滤镜"
+        },
+        {
+          "name": "声音关闭",
+          "trigger": "点击声音",
+          "visual": "图标变为关闭状态",
+          "behavior": "只改变本地界面偏好"
+        },
+        {
+          "name": "按下",
+          "trigger": "点击入口",
+          "visual": "入口缩放到 .98",
+          "behavior": "160ms 转换；减少动态时移除"
+        }
+      ],
+      "usage": {
+        "when": "OKI 主场景导航、工具与偏好界面。",
+        "avoid": "把整页正文都变成玻璃，或把组件样例说成完整角色 3D 复现。"
+      },
+      "source": {
+        "label": "现有原型 CSS · 独立状态封装",
+        "path": "labs/oki/source.css",
+        "lines": "69–84、102–109、183–206"
+      },
+      "demo": "labs/oki/surfaces.html",
+      "native": false,
+      "codeFiles": [
+        "labs/oki/surfaces.html",
+        "labs/oki/source.css",
+        "labs/oki/lab.css",
+        "labs/oki/lab.js"
+      ]
+    },
+    {
+      "id": "navigation",
+      "title": "主场景入口与分组导航",
+      "category": "导航",
+      "summary": "主场景保留记事本与小小世界，次级能力放进分组面板。",
+      "rules": [
+        "两个任务入口保留插图、名称和一句说明，不用无标签图标代替。",
+        "更多面板通过行列表组织伙伴档案、功能和设置；实际原型还包含角色与能力等更深页面。",
+        "独立示例选择后显示目的；不复制原账号、伙伴记录或任何真实活动数据。"
+      ],
+      "tokens": [
+        {
+          "name": "portal",
+          "value": "75px 高 / 26px radius",
+          "use": "首页任务入口"
+        },
+        {
+          "name": "portal title",
+          "value": "17px / 400 / 1.4",
+          "use": "任务名"
+        },
+        {
+          "name": "portal subtitle",
+          "value": "12px / 300 / 1.4",
+          "use": "任务说明"
+        },
+        {
+          "name": "grouped-list",
+          "value": "20px radius / #FFFFFF",
+          "use": "次级导航组"
+        },
+        {
+          "name": "row",
+          "value": "≥56px / 17px",
+          "use": "可点击导航行"
+        }
+      ],
+      "states": [
+        {
+          "name": "打开更多",
+          "trigger": "点击圆形更多按钮",
+          "visual": "出现底部面板及白色分组",
+          "behavior": "焦点限制在当前弹层"
+        },
+        {
+          "name": "选择入口",
+          "trigger": "点击导航行",
+          "visual": "关闭面板并显示目的",
+          "behavior": "完整产品应进入对应页面"
+        },
+        {
+          "name": "主页快捷入口",
+          "trigger": "点击记事本或小小世界",
+          "visual": "显示已选择任务",
+          "behavior": "保留明确任务名称"
+        },
+        {
+          "name": "退出面板",
+          "trigger": "关闭、Esc 或背景",
+          "visual": "恢复原场景",
+          "behavior": "回到更多按钮"
+        }
+      ],
+      "usage": {
+        "when": "以角色场景为中心，旁边提供少量工具时。",
+        "avoid": "给每个低频功能放一个常驻悬浮按钮。"
+      },
+      "source": {
+        "label": "现有原型 CSS · 独立状态封装",
+        "path": "labs/oki/source.css",
+        "lines": "102–109、133–147"
+      },
+      "demo": "labs/oki/navigation.html",
+      "native": false,
+      "codeFiles": [
+        "labs/oki/navigation.html",
+        "labs/oki/source.css",
+        "labs/oki/lab.css",
+        "labs/oki/lab.js"
+      ]
+    },
+    {
+      "id": "composer",
+      "title": "输入与消息气泡",
+      "category": "输入",
+      "summary": "输入框根据内容切换发送状态，消息采用左右气泡。",
+      "rules": [
+        "消息输入上限 500 字，空白不能发送；有内容时显示发送按钮。",
+        "输入框 56px 高、28px 圆角，内部圆形控件 44px，发送按钮 38px。",
+        "用户和伙伴使用不同背景和圆角尾部方向；长文本允许换行。",
+        "示例只新增用户气泡，不生成假 AI 回复；所有输入用 textContent 显示。"
+      ],
+      "tokens": [
+        {
+          "name": "message-field",
+          "value": "56px 高 / 28px radius",
+          "use": "输入容器"
+        },
+        {
+          "name": "input type",
+          "value": "17px / 1.4",
+          "use": "消息输入"
+        },
+        {
+          "name": "home-send",
+          "value": "38 × 38px / #1C1C1E",
+          "use": "发送动作"
+        },
+        {
+          "name": "bubble",
+          "value": "15px / 20px radius",
+          "use": "会话气泡"
+        },
+        {
+          "name": "bubble fills",
+          "value": "#E9E9EB / #D9EAFF",
+          "use": "伙伴 / 用户"
+        }
+      ],
+      "states": [
+        {
+          "name": "空",
+          "trigger": "未输入或清空",
+          "visual": "发送按钮隐藏",
+          "behavior": "不能创建空消息"
+        },
+        {
+          "name": "已输入",
+          "trigger": "输入非空文本",
+          "visual": "显示黑色发送按钮",
+          "behavior": "可点击或 Enter 提交"
+        },
+        {
+          "name": "已发送",
+          "trigger": "提交非空文本",
+          "visual": "右侧出现用户气泡",
+          "behavior": "清空输入并保留焦点"
+        },
+        {
+          "name": "语音入口",
+          "trigger": "点击麦克风图标",
+          "visual": "出现入口说明",
+          "behavior": "不请求权限，可到语音状态示例查看"
+        }
+      ],
+      "usage": {
+        "when": "主场景消息输入和轻量会话。",
+        "avoid": "用假回复掩盖尚未接入的服务，或允许连续空白消息。"
+      },
+      "source": {
+        "label": "现有原型 CSS · 独立状态封装",
+        "path": "labs/oki/source.css",
+        "lines": "115–127、150–155"
+      },
+      "demo": "labs/oki/composer.html",
+      "native": false,
+      "codeFiles": [
+        "labs/oki/composer.html",
+        "labs/oki/source.css",
+        "labs/oki/lab.css",
+        "labs/oki/lab.js"
+      ]
+    },
+    {
+      "id": "voice-states",
+      "title": "语音权限与录音状态",
+      "category": "反馈",
+      "summary": "完整展示权限等待、拒绝、录音、失败和录好待发送的视觉状态。",
+      "rules": [
+        "开始前先处理浏览器支持和麦克风权限；权限等待时主按钮禁用。",
+        "正在录音用红色操作、计时和呼吸反馈，结束后才显示预览和发送。",
+        "权限拒绝、设备不支持、中断和空音频各自给出可理解的原因及文字输入退路。",
+        "本例通过状态按钮模拟，不请求麦克风、没有音频播放和真实录制。原型真实录音最长 60 秒；示例固定展示 00:08。"
+      ],
+      "tokens": [
+        {
+          "name": "record-time",
+          "value": "32px / 500 / tabular-nums",
+          "use": "计时"
+        },
+        {
+          "name": "record-status",
+          "value": "14px / 1.6",
+          "use": "状态说明"
+        },
+        {
+          "name": "recording",
+          "value": "#FF3B30",
+          "use": "录音状态主操作"
+        },
+        {
+          "name": "pulse",
+          "value": "1.2s infinite",
+          "use": "录音呼吸；减少动态时关闭"
+        }
+      ],
+      "states": [
+        {
+          "name": "初始",
+          "trigger": "进入语音面板",
+          "visual": "00:00 和开始录音",
+          "behavior": "等待用户操作"
+        },
+        {
+          "name": "权限等待",
+          "trigger": "状态示例选择权限等待",
+          "visual": "提示允许麦克风，按钮禁用",
+          "behavior": "选择其他示例状态继续；不触发系统权限"
+        },
+        {
+          "name": "权限拒绝或不支持",
+          "trigger": "选择错误状态",
+          "visual": "解释原因和文字替代路径",
+          "behavior": "可重新选择状态"
+        },
+        {
+          "name": "录音中",
+          "trigger": "点击开始或重新录音",
+          "visual": "00:08、红色按钮、呼吸圆形",
+          "behavior": "点击结束进入录好状态"
+        },
+        {
+          "name": "录音完成",
+          "trigger": "点击结束",
+          "visual": "显示预览占位区和发送按钮",
+          "behavior": "只有此时才可发送"
+        },
+        {
+          "name": "录音中断或空音频",
+          "trigger": "选择对应状态",
+          "visual": "显示具体失败原因",
+          "behavior": "提供重新录音"
+        },
+        {
+          "name": "已发送",
+          "trigger": "点击发送语音",
+          "visual": "显示已发送到本地示例会话",
+          "behavior": "未连接识别或 AI 服务"
+        }
+      ],
+      "usage": {
+        "when": "设备权限与媒体采集存在多个中间状态时。",
+        "avoid": "让权限等待看起来已经在录音，或在规范网站真实请求麦克风。"
+      },
+      "source": {
+        "label": "现有原型 CSS · 独立状态封装",
+        "path": "labs/oki/source.css",
+        "lines": "156–166"
+      },
+      "demo": "labs/oki/voice-states.html",
+      "native": false,
+      "codeFiles": [
+        "labs/oki/voice-states.html",
+        "labs/oki/source.css",
+        "labs/oki/lab.css",
+        "labs/oki/lab.js"
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "偏好设置与清空确认",
+      "category": "操作",
+      "summary": "系统式分组设置，破坏性操作单独确认。",
+      "rules": [
+        "声音开关用绿色表达开启，次级文字解释降低透明度的作用。",
+        "清空聊天记录前说明不可恢复，并明确记事本会保留。",
+        "确认面板包含保留记录和清空两个清晰动作；关闭或取消不改变数量。",
+        "本例只清空两条匿名示例计数，不访问用户浏览器中的原项目存储。"
+      ],
+      "tokens": [
+        {
+          "name": "settings title",
+          "value": "34px / 1.25",
+          "use": "页面标题"
+        },
+        {
+          "name": "group caption",
+          "value": "13px / #8E8E93",
+          "use": "分组标题"
+        },
+        {
+          "name": "system-switch",
+          "value": "49 × 30px / 26px knob",
+          "use": "系统开关"
+        },
+        {
+          "name": "switch motion",
+          "value": "200ms / 19px 位移",
+          "use": "开关状态转换"
+        },
+        {
+          "name": "on / destructive",
+          "value": "#34C759 / #FF3B30",
+          "use": "开启 / 清空"
+        }
+      ],
+      "states": [
+        {
+          "name": "默认",
+          "trigger": "打开设置",
+          "visual": "声音开启、2 条示例记录",
+          "behavior": "显示当前值"
+        },
+        {
+          "name": "改变偏好",
+          "trigger": "点击声音或降低透明度",
+          "visual": "开关/图标/表面同步变化",
+          "behavior": "只在本页生效"
+        },
+        {
+          "name": "请求清空",
+          "trigger": "点击清空聊天记录",
+          "visual": "出现确认面板",
+          "behavior": "先保留原数量"
+        },
+        {
+          "name": "保留",
+          "trigger": "点击保留记录或退出",
+          "visual": "关闭面板",
+          "behavior": "2 条示例不变"
+        },
+        {
+          "name": "确认清空",
+          "trigger": "点击红色动作",
+          "visual": "显示暂无记录",
+          "behavior": "提示聊天记录已清空"
+        }
+      ],
+      "usage": {
+        "when": "偏好开关与不可逆内容管理。",
+        "avoid": "把删除做成无说明的图标点击，或把清空聊天连带删除笔记。"
+      },
+      "source": {
+        "label": "现有原型 CSS · 独立状态封装",
+        "path": "labs/oki/source.css",
+        "lines": "167–190"
+      },
+      "demo": "labs/oki/settings.html",
+      "native": false,
+      "codeFiles": [
+        "labs/oki/settings.html",
+        "labs/oki/source.css",
+        "labs/oki/lab.css",
+        "labs/oki/lab.js"
+      ]
+    },
+    {
+      "id": "notebook",
+      "title": "记事本保存流程",
+      "category": "业务模式",
+      "summary": "从空态到输入、保存和内容回看，保留原型 2000 字与 30 条限制。",
+      "rules": [
+        "空白保存应返回编辑区，不创建空笔记。",
+        "每条笔记上限 2000 字，最多保留最近 30 条，新笔记置顶。",
+        "保存后清空编辑框，显示确认并立即呈现新笔记。",
+        "原型支持本地存储；规范示例改为内存状态，不读取或保存真实笔记。"
+      ],
+      "tokens": [
+        {
+          "name": "editor",
+          "value": "16px / 18px radius",
+          "use": "笔记输入"
+        },
+        {
+          "name": "saved-note",
+          "value": "18px radius / 1.7 行高",
+          "use": "已保存笔记"
+        },
+        {
+          "name": "limit",
+          "value": "2000 字 / 30 条",
+          "use": "原型容量"
+        },
+        {
+          "name": "primary",
+          "value": "≥48px / 24px radius / 16px",
+          "use": "保存动作"
+        }
+      ],
+      "states": [
+        {
+          "name": "空态",
+          "trigger": "没有笔记",
+          "visual": "说明还没有笔记",
+          "behavior": "邀请记录一件小事"
+        },
+        {
+          "name": "空白提交",
+          "trigger": "编辑器留空",
+          "visual": "提示写一点内容",
+          "behavior": "焦点返回编辑器"
+        },
+        {
+          "name": "输入",
+          "trigger": "填写内容",
+          "visual": "多行编辑区域",
+          "behavior": "浏览器按 maxlength 限制长度"
+        },
+        {
+          "name": "已保存",
+          "trigger": "点击保存",
+          "visual": "新笔记置顶、编辑区清空",
+          "behavior": "保留至当前示例关闭"
+        },
+        {
+          "name": "达到容量",
+          "trigger": "超过 30 条",
+          "visual": "仅显示最新 30 条",
+          "behavior": "移除最旧的示例笔记"
+        }
+      ],
+      "usage": {
+        "when": "捕捉短念头、轻量记录与本地保存反馈。",
+        "avoid": "把演示保存承诺为账号云同步，或保存空白占位条目。"
+      },
+      "source": {
+        "label": "现有原型 CSS · 独立状态封装",
+        "path": "labs/oki/source.css",
+        "lines": "43–46、59–60、148–150"
+      },
+      "demo": "labs/oki/notebook.html",
+      "native": false,
+      "codeFiles": [
+        "labs/oki/notebook.html",
+        "labs/oki/source.css",
+        "labs/oki/lab.css",
+        "labs/oki/lab.js"
+      ]
+    },
+    {
+      "id": "call",
+      "title": "通话浮层与结束",
+      "category": "容器",
+      "summary": "复用原型已有的通话界面演示：进入、驻留和结束。",
+      "rules": [
+        "通话使用独立入口和底部面板，避免与文字输入的发送动作混淆。",
+        "面板持续显示结束动作，退出后回到原页面。",
+        "原项目此功能本身就是界面演示；本分支同样不连接麦克风或实时服务。",
+        "保持 30px 顶部圆角、32px 关闭控件和 48px 主动作的同一容器系统。"
+      ],
+      "tokens": [
+        {
+          "name": "overlay",
+          "value": "#00000026 / blur(4px)",
+          "use": "场景降级"
+        },
+        {
+          "name": "sheet",
+          "value": "30px 30px 0 0 / 28px 20px 30px",
+          "use": "底部面板"
+        },
+        {
+          "name": "sheet title",
+          "value": "25px / 650",
+          "use": "面板标题"
+        },
+        {
+          "name": "close",
+          "value": "32 × 32px",
+          "use": "退出控件"
+        },
+        {
+          "name": "sheet enter",
+          "value": "200ms / translateY(20px)",
+          "use": "进入动效；减少动态时关闭"
+        }
+      ],
+      "states": [
+        {
+          "name": "打开",
+          "trigger": "点击通话入口",
+          "visual": "出现图标、状态说明和结束按钮",
+          "behavior": "焦点进入面板"
+        },
+        {
+          "name": "驻留",
+          "trigger": "面板打开",
+          "visual": "持续显示结束通话",
+          "behavior": "无录制、无网络连接"
+        },
+        {
+          "name": "结束",
+          "trigger": "点击结束通话",
+          "visual": "面板关闭，显示已结束",
+          "behavior": "恢复入口焦点"
+        },
+        {
+          "name": "关闭",
+          "trigger": "Esc、关闭按钮或背景",
+          "visual": "同样退出当前面板",
+          "behavior": "保留原场景"
+        }
+      ],
+      "usage": {
+        "when": "独立任务在主场景之上暂时展开时。",
+        "avoid": "让用户误以为已经建立真实音频通话，或隐藏退出入口。"
+      },
+      "source": {
+        "label": "现有原型 CSS · 独立状态封装",
+        "path": "labs/oki/source.css",
+        "lines": "24–30、53–57、133–139"
+      },
+      "demo": "labs/oki/call.html",
+      "native": false,
+      "codeFiles": [
+        "labs/oki/call.html",
+        "labs/oki/source.css",
+        "labs/oki/lab.css",
+        "labs/oki/lab.js"
+      ]
+    }
+  ]
+}

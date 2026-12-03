@@ -1,0 +1,529 @@
+{
+  "id": "exploded",
+  "title": "图层爆炸图工具",
+  "subtitle": "参数侧栏与可视化舞台 · 图层、透明度与导出",
+  "color": "#2563EB",
+  "source": {
+    "label": "exploded / index.html",
+    "revision": "2026-12-04 本地源码快照；未复制 assets.js 中的原始素材；示意图由本页生成"
+  },
+  "entries": [
+    {
+      "id": "workspace",
+      "title": "参数分组侧栏与舞台",
+      "category": "容器",
+      "summary": "控件留在一侧，主要空间用于查看变化。",
+      "rules": [
+        "原侧栏固定308px、16px内边距，分为图层、视角、堆叠、标注、画布、操作。",
+        "各组用细上边线与11px辅助标题区分，不为每个参数增加大卡片。",
+        "右侧舞台居中显示画布，底部信息同时报告画布尺寸和导出尺寸。",
+        "本例压缩为三组并补充窄屏堆叠，原页面为桌面固定侧栏，不能宣称已具备移动适配。"
+      ],
+      "tokens": [
+        {
+          "name": "sidebar",
+          "value": "308px",
+          "use": "原桌面控制区"
+        },
+        {
+          "name": "base font",
+          "value": "13px",
+          "use": "工具文字"
+        },
+        {
+          "name": "section title",
+          "value": "11px / 600 / .6px",
+          "use": "参数分组"
+        },
+        {
+          "name": "line",
+          "value": "#E3E5E8",
+          "use": "分区"
+        },
+        {
+          "name": "accent",
+          "value": "#2563EB",
+          "use": "控制焦点"
+        }
+      ],
+      "states": [
+        {
+          "name": "默认",
+          "trigger": "初始",
+          "visual": "参数与舞台并列",
+          "behavior": "主要反馈靠近画布"
+        },
+        {
+          "name": "标签关闭",
+          "trigger": "取消标签",
+          "visual": "舞台简化",
+          "behavior": "参数保留"
+        },
+        {
+          "name": "颜色改变",
+          "trigger": "选择强调色",
+          "visual": "示意物更新",
+          "behavior": "不加载外部素材"
+        }
+      ],
+      "usage": {
+        "when": "画面生成、参数调试类桌面工具。",
+        "avoid": "不要把舞台切成彼此不共享状态的图片卡片。"
+      },
+      "source": {
+        "label": "exploded / index.html",
+        "path": "index.html",
+        "lines": "9–40, 92–124, 136–205, 643–645"
+      },
+      "demo": "labs/exploded/workspace.html"
+    },
+    {
+      "id": "layers",
+      "title": "图层顺序、命名与操作在同一行",
+      "category": "操作",
+      "summary": "列表顺序与上下移动的实际含义一致。",
+      "rules": [
+        "源码图层数组自下而上，列表column-reverse，因此视觉上方是更高图层。",
+        "每行含缩略图、可编辑名称、尺寸/透明标记和上下移、透明切换、删除按钮。",
+        "名称聚焦时才出现蓝色边框，不让静态文字像一个表单墙。",
+        "源码上下移动越界时无动作；本例补充禁用边界按钮和较大触点，不复制20×17px的小触点限制。"
+      ],
+      "tokens": [
+        {
+          "name": "list gap",
+          "value": "7px",
+          "use": "图层节奏"
+        },
+        {
+          "name": "layer radius",
+          "value": "8px",
+          "use": "每行容器"
+        },
+        {
+          "name": "thumbnail",
+          "value": "34 × 44px",
+          "use": "缩略图"
+        },
+        {
+          "name": "name text",
+          "value": "12px",
+          "use": "行内名称"
+        },
+        {
+          "name": "list order",
+          "value": "column-reverse",
+          "use": "高层在视觉上方"
+        }
+      ],
+      "states": [
+        {
+          "name": "改名",
+          "trigger": "编辑名称",
+          "visual": "只有聚焦框显示边界",
+          "behavior": "画面名称同步"
+        },
+        {
+          "name": "上/下移",
+          "trigger": "点移动",
+          "visual": "列表和堆叠顺序变化",
+          "behavior": "边界禁用"
+        },
+        {
+          "name": "删除",
+          "trigger": "点删除",
+          "visual": "该行移除",
+          "behavior": "其他层保留"
+        }
+      ],
+      "usage": {
+        "when": "具有视觉堆叠关系的素材列表。",
+        "avoid": "不要让“上移”与画面实际层级相反。"
+      },
+      "source": {
+        "label": "exploded / index.html",
+        "path": "index.html",
+        "lines": "44–74, 710–747"
+      },
+      "demo": "labs/exploded/layers.html"
+    },
+    {
+      "id": "view",
+      "title": "数值控件与画面拖拽同步",
+      "category": "输入",
+      "summary": "同一个状态同时驱动滑块、数值和画面。",
+      "rules": [
+        "俯视角0–75°、水平旋转−60–60°；滑块右端使用等宽数字并显示单位。",
+        "画面拖拽每像素分别改变yaw0.28°、pitch0.24°，取整并限制范围，然后同步控件。",
+        "pointerdown捕获指针，up/cancel结束grabbing；本例保留该交互关系。",
+        "示意层采用CSS3D统一旋转，只演示状态同步；原项目使用自定义Canvas投影，不声称像素级还原。"
+      ],
+      "tokens": [
+        {
+          "name": "pitch",
+          "value": "0–75° / default 52°",
+          "use": "俯视角"
+        },
+        {
+          "name": "yaw",
+          "value": "−60–60° / default −16°",
+          "use": "水平旋转"
+        },
+        {
+          "name": "drag gain",
+          "value": "yaw .28 / pitch .24",
+          "use": "每像素变化"
+        },
+        {
+          "name": "value width",
+          "value": "46px",
+          "use": "稳定读数"
+        }
+      ],
+      "states": [
+        {
+          "name": "滑块",
+          "trigger": "拖动参数",
+          "visual": "数值和画面同步",
+          "behavior": "单位保持可见"
+        },
+        {
+          "name": "画面拖动",
+          "trigger": "按住舞台",
+          "visual": "grab变grabbing",
+          "behavior": "同步两个角度"
+        },
+        {
+          "name": "边界",
+          "trigger": "拖出范围",
+          "visual": "数值停在上下限",
+          "behavior": "不溢出控件"
+        }
+      ],
+      "usage": {
+        "when": "具有直接操控和精确调参两条路径的工具。",
+        "avoid": "不要让拖拽只改画面而不更新可见数值。"
+      },
+      "source": {
+        "label": "exploded / index.html",
+        "path": "index.html",
+        "lines": "37–40, 139–145, 244–248, 673–695, 795–810"
+      },
+      "demo": "labs/exploded/view.html"
+    },
+    {
+      "id": "alpha",
+      "title": "透明标记决定棋盘格与引导线",
+      "category": "视觉",
+      "summary": "棋盘格解释透明区域，不是素材自身的一部分。",
+      "rules": [
+        "源码缩放采样图像到最长240px，alpha<12计为透明；透明像素占比超过12%时标记透明层。",
+        "透明层且showChecker开启时绘制棋盘格；用户可以手动切换透明层标记，影响棋盘格和引导线。",
+        "棋盘格为24×24图案，白色与#E6E8EA组成12px方格。",
+        "采样只是一种启发式，本例用生成图形演示标记开关，不读取或分析用户素材。"
+      ],
+      "tokens": [
+        {
+          "name": "analysis max",
+          "value": "240px",
+          "use": "采样尺寸"
+        },
+        {
+          "name": "alpha cutoff",
+          "value": "12 / 255",
+          "use": "透明像素判断"
+        },
+        {
+          "name": "clear ratio",
+          "value": ">12%",
+          "use": "透明层启发式"
+        },
+        {
+          "name": "checker tile",
+          "value": "24px / 12px squares",
+          "use": "显示透明区域"
+        }
+      ],
+      "states": [
+        {
+          "name": "透明层",
+          "trigger": "标记开启",
+          "visual": "棋盘格透过几何图形留白显示",
+          "behavior": "辅助理解边界"
+        },
+        {
+          "name": "不透明",
+          "trigger": "关闭透明标记",
+          "visual": "实色底板",
+          "behavior": "不显示透明引导"
+        },
+        {
+          "name": "隐藏棋盘",
+          "trigger": "关闭棋盘开关",
+          "visual": "透明标记保留",
+          "behavior": "只改变辅助显示"
+        }
+      ],
+      "usage": {
+        "when": "图层透明区域和可见内容边界的解释。",
+        "avoid": "不要把棋盘格当作已写入图片的像素或完美自动识别。"
+      },
+      "source": {
+        "label": "exploded / index.html",
+        "path": "index.html",
+        "lines": "263–291, 415–422, 519–527, 738–741"
+      },
+      "demo": "labs/exploded/alpha.html"
+    },
+    {
+      "id": "import",
+      "title": "替换与追加要说明目标",
+      "category": "操作",
+      "summary": "单图定向替换，多图和舞台拖入追加，不让文件落点含糊。",
+      "rules": [
+        "点击缩略图记录pickTarget；单图且目标有效时替换该层，多图或无目标时追加。",
+        "拖入只接收image类型，非图片显示错误；拖动进入舞台显示蓝色浅遮罩与虚线框。",
+        "原错误状态通过err显示，但加载失败与draw清错存在时序限制，本例只演示明确的输入结果。",
+        "示例按钮注入代码生成的匿名素材名，不打开文件选择器也不接受真实文件。"
+      ],
+      "tokens": [
+        {
+          "name": "drop overlay",
+          "value": "rgba(37,99,235,.06)",
+          "use": "可放置范围"
+        },
+        {
+          "name": "drop border",
+          "value": "2px dashed #2563EB",
+          "use": "拖入反馈"
+        },
+        {
+          "name": "replace condition",
+          "value": "target exists + one image",
+          "use": "替换"
+        },
+        {
+          "name": "append condition",
+          "value": "multiple or no target",
+          "use": "追加"
+        }
+      ],
+      "states": [
+        {
+          "name": "单图替换",
+          "trigger": "选已有目标+单图",
+          "visual": "目标内容更新",
+          "behavior": "层数保持"
+        },
+        {
+          "name": "多图追加",
+          "trigger": "选择多图",
+          "visual": "新增两层",
+          "behavior": "不覆盖目标"
+        },
+        {
+          "name": "非图片",
+          "trigger": "选择错误类型",
+          "visual": "红色错误",
+          "behavior": "层列表不变"
+        }
+      ],
+      "usage": {
+        "when": "需要明确替换/追加语义的素材工具。",
+        "avoid": "不要只写“上传成功”而不说明替换了哪一层。"
+      },
+      "source": {
+        "label": "exploded / index.html",
+        "path": "index.html",
+        "lines": "99–104, 751–791, 812–823"
+      },
+      "demo": "labs/exploded/import.html"
+    },
+    {
+      "id": "export",
+      "title": "画布比例、背景和导出倍数",
+      "category": "操作",
+      "summary": "预览尺寸和导出像素分别显示，透明输出保留真实Alpha。",
+      "rules": [
+        "原画布提供16:9、4:3、1:1、4:5和宽幅；导出倍率1×/2×/3×，默认2×。",
+        "背景分纯白、透明、自定义；仅自定义显示颜色控件。",
+        "导出新建目标尺寸Canvas，以同一渲染函数绘制，toBlob为空时报告错误。",
+        "本例用320级匿名示意画布生成PNG，降低示例资源占用；比例和倍数关系沿用源码，不复制任何原素材。"
+      ],
+      "tokens": [
+        {
+          "name": "source sizes",
+          "value": "1920×1080 / 2000×1500 / 1600×1600 / 1080×1350 / 2400×1000",
+          "use": "原输出选项"
+        },
+        {
+          "name": "export scale",
+          "value": "1× / 2× / 3×",
+          "use": "像素倍率"
+        },
+        {
+          "name": "background modes",
+          "value": "white / transparent / custom",
+          "use": "背景职责"
+        },
+        {
+          "name": "demo base",
+          "value": "320px级",
+          "use": "本次资源缩减"
+        }
+      ],
+      "states": [
+        {
+          "name": "透明",
+          "trigger": "选择透明",
+          "visual": "预览棋盘但输出不含棋盘",
+          "behavior": "PNG保留透明区域"
+        },
+        {
+          "name": "自定义",
+          "trigger": "选择颜色",
+          "visual": "颜色控件出现",
+          "behavior": "导出用所选颜色"
+        },
+        {
+          "name": "倍率变化",
+          "trigger": "选择2×或3×",
+          "visual": "输出像素更新",
+          "behavior": "不改变逻辑画布比例"
+        }
+      ],
+      "usage": {
+        "when": "图像生成器的可预期导出。",
+        "avoid": "不要将屏幕CSS尺寸当作实际导出像素。"
+      },
+      "source": {
+        "label": "exploded / index.html",
+        "path": "index.html",
+        "lines": "170–194, 643–645, 700–707, 825–844"
+      },
+      "demo": "labs/exploded/export.html"
+    },
+    {
+      "id": "feedback",
+      "title": "短提示与持续错误使用不同层级",
+      "category": "反馈",
+      "summary": "完成结果快速确认，失败信息保留可恢复的解释。",
+      "rules": [
+        "原tip在舞台顶部居中，深色半透明底、14px圆角、11px文字，1600ms后消失，250ms透明度变化。",
+        "err位于舞台底部，白底红边并加3px红色左边框；文本以“出错了：”开头。",
+        "源码draw成功会clearFail，保存时localStorage配额异常静默；“刷新不丢”的原提示存在边界。",
+        "本例将保存失败持续显示且明确未保存，属于补充建议；模拟状态不读写真实存储。"
+      ],
+      "tokens": [
+        {
+          "name": "tip life",
+          "value": "1600ms",
+          "use": "短确认"
+        },
+        {
+          "name": "tip transition",
+          "value": "250ms",
+          "use": "透明度"
+        },
+        {
+          "name": "tip background",
+          "value": "rgba(26,29,33,.86)",
+          "use": "轻量反馈"
+        },
+        {
+          "name": "error left border",
+          "value": "3px #C0392B",
+          "use": "持续问题"
+        }
+      ],
+      "states": [
+        {
+          "name": "完成",
+          "trigger": "模拟更新",
+          "visual": "短提示出现",
+          "behavior": "自动消失"
+        },
+        {
+          "name": "保存失败",
+          "trigger": "模拟配额错误",
+          "visual": "持续红色错误",
+          "behavior": "不声称已保存"
+        },
+        {
+          "name": "恢复",
+          "trigger": "再次成功",
+          "visual": "错误清除、提示成功",
+          "behavior": "当前状态可理解"
+        }
+      ],
+      "usage": {
+        "when": "有快速操作反馈和可恢复错误的编辑工具。",
+        "avoid": "不要把渲染成功当作持久化成功，也不要保证静默失败的保存绝不丢失。"
+      },
+      "source": {
+        "label": "exploded / index.html",
+        "path": "index.html",
+        "lines": "105–119, 229–239, 636–667"
+      },
+      "demo": "labs/exploded/feedback.html"
+    },
+    {
+      "id": "reset",
+      "title": "重新适配与恢复默认分开",
+      "category": "操作",
+      "summary": "一个只改缩放，另一个重置参数和素材，不能混为同一动作。",
+      "rules": [
+        "原fit只把zoom设为100并同步UI、绘制，提示“已重新适配”。",
+        "reset先确认“恢复默认参数和默认素材？当前设置会丢失”，再清除存储并重新初始化。",
+        "默认视角52°/−16°、间距150、缩放100，其他参数按DEF恢复。",
+        "本例使用匿名几何素材及内存状态，确认中明确重置范围；不调用原工具localStorage。"
+      ],
+      "tokens": [
+        {
+          "name": "fit scope",
+          "value": "zoom = 100",
+          "use": "只重新适配"
+        },
+        {
+          "name": "reset scope",
+          "value": "parameters + assets",
+          "use": "全部恢复"
+        },
+        {
+          "name": "defaults",
+          "value": "pitch52 / yaw−16 / gap150 / zoom100",
+          "use": "原默认参数"
+        }
+      ],
+      "states": [
+        {
+          "name": "重新适配",
+          "trigger": "点适配",
+          "visual": "缩放回100",
+          "behavior": "其他参数与图层名保留"
+        },
+        {
+          "name": "取消恢复",
+          "trigger": "取消确认",
+          "visual": "全部保留",
+          "behavior": "不更改内容"
+        },
+        {
+          "name": "恢复默认",
+          "trigger": "确认恢复",
+          "visual": "参数与素材名一起重置",
+          "behavior": "清楚说明范围"
+        }
+      ],
+      "usage": {
+        "when": "参数编辑器中需要轻恢复和全重置两种动作。",
+        "avoid": "不要把一个自动适配按钮做成隐式清空工作。"
+      },
+      "source": {
+        "label": "exploded / index.html",
+        "path": "index.html",
+        "lines": "244–248, 847–866"
+      },
+      "demo": "labs/exploded/reset.html"
+    }
+  ]
+}

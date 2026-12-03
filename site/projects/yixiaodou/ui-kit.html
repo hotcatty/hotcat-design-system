@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>议小豆 · UI 组件与 CSS 规范</title><link rel="stylesheet" href="assets/fonts.css"><link rel="stylesheet" href="ui-system.css?v=20261203-small-dialogs"><link rel="stylesheet" href="library-fonts.css?v=20261203-small-dialogs"><link rel="stylesheet" href="web-auth.css?v=20261203-auth-spacing"><link rel="stylesheet" href="ui-kit.css?v=20261201-task-tree"><link rel="stylesheet" href="library.css?v=20261203-interactions"><link rel="stylesheet" href="empty-state.css?v=20261202-rules"><link rel="stylesheet" href="library-empty-states.css?v=20261202-rules"><link rel="stylesheet" href="library-articles.css?v=20261203-small-dialogs"><script>if(new URLSearchParams(location.search).get("embed")==="1")document.documentElement.dataset.embed="true";</script><link rel="stylesheet" href="embed.css"></head>
+<body class="ui-scope">
+  <a class="lib-skip" href="#lib-content">跳至内容</a>
+  <header class="lib-header"><a class="kit-brand" href="#overview"><img src="assets/auth/53-1831.png" width="28" height="28" alt="">议小豆 <span>设计资源库</span></a><nav class="lib-modes" aria-label="资源库分类"><a href="#overview" data-mode="design">设计规范</a><a href="#motion" data-mode="motion">动效与交互 <span id="interaction-count"></span></a></nav><a class="lib-demo-link" href="../../index.html">全部项目</a><button class="lib-menu" type="button" aria-expanded="false" aria-controls="lib-sidebar">目录</button></header>
+  <aside class="lib-sidebar" id="lib-sidebar"><label class="lib-search"><span id="lib-search-icon"></span><input id="lib-search" type="search" placeholder="搜索规范或交互" aria-label="搜索规范或交互"><kbd>/</kbd></label><nav id="lib-navigation" aria-label="规范目录"></nav><div class="lib-side-foot"><span>UI CSS · 2026.12.03</span></div></aside>
+  <main class="kit-body lib-main" id="lib-content" tabindex="-1">
+
+    <section id="overview" class="lib-page"></section>
+    <div id="lib-sections"></div>
+    <section id="empty-states" class="lib-page"></section>
+    <section id="motion" class="lib-page"></section>
+    <section id="search-results" class="lib-page"></section><section id="updates" class="lib-page"></section>
+
+
+
+
+
+    <section id="inventory"><div class="kit-title"><h2>05 / 资源清单</h2><span>组件与代码清单</span></div><div class="kit-table-wrap"><table><thead><tr><th>组件族</th><th>状态 / 变体</th><th>前端位置</th><th>实现</th></tr></thead><tbody>
+    <tr><td>Button / Input / Tab</td><td>默认、悬浮、聚焦、不可用</td><td>ui-system.css</td><td>统一样式，可复用</td></tr><tr><td>登录 / 注册</td><td>手机、邮箱、设置密码、飞书入口</td><td>ui-auth.js / web-auth.js</td><td>登录状态与交互</td></tr><tr><td>Icon</td><td>24 / 20 / 16px</td><td>ui-icons.js</td><td>19 枚 Lucide，统一线宽</td></tr><tr><td>IP / 发言人头像</td><td>AI 与不同参会人</td><td>assets / speaker-editor.js</td><td>保留已导出的资源</td></tr><tr><td>Nav Item / Feature Card</td><td>选中 / 默认、深 / 浅</td><td>sidebar.css / ui-system.css</td><td>选中填充、独立热区与共享变量</td></tr><tr><td>Speaker / TranscriptLine</td><td>新角色、已编辑、悬浮、编辑</td><td>speaker-editor.js</td><td>已有交互，沿用 14px</td></tr><tr><td>CueChip / ThinkingRow</td><td>提示分类 / 思考中</td><td>workspace-dock.css / notes-motion.js</td><td>四类提示、单双行、稳定开合</td></tr><tr><td>RecorderToolbar / MeetingRow</td><td>录制、暂停、停止 / 历史记录</td><td>recorder-controls.js / recording-wave.js</td><td>设备菜单、静音与暂停切换；侧栏与底部波形逐帧同步</td></tr></tbody></table></div></section>
+    <footer class="kit-footer"><span>议小豆 · UI 资源库</span><a href="assets/misans/LICENSE.pdf">字体许可</a><a href="assets/lucide/LICENSE.txt">Icon 许可</a></footer>
+  </main><script src="ui-icons.js?v=20261201-flat-icons"></script><script src="ui-fonts.js?v=20261201-flat-icons"></script>
+<script src="ui-auth.js?v=20261203-auth-spacing"></script><script src="library-content.js?v=20261203-auth-spacing"></script><script src="library-articles.js?v=20261203-auth-spacing"></script><script src="library-motion-demos.js?v=20261203-demo-sync"></script><script src="library-interaction-demos.js?v=20261203-workspace-tabs16"></script><script src="library-layout-demos.js?v=20261203-interactions"></script><script src="library-chat-demos.js?v=20261203-interactions"></script>
+<script src="library.js?v=20261203-interactions"></script><script src="embed.js"></script></body></html>

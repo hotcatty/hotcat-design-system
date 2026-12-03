@@ -1,0 +1,3497 @@
+{
+  "id": "yixiaodou",
+  "title": "议小豆",
+  "subtitle": "完整 UI Kit · 规范、组件、状态与交互",
+  "color": "#7FA84E",
+  "source": {
+    "label": "议小豆现行设计资源库",
+    "revision": "2026-12-03 · 2026-12-04 读取并完整迁入"
+  },
+  "entries": [
+    {
+      "id": "overview",
+      "title": "设计资源库概览",
+      "category": "业务模式",
+      "summary": "完整规范、参数、状态和可操作示例。",
+      "rules": [
+        "11 组设计规范，75 条规则。",
+        "8 条空状态完整规则，13 个交互实例。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆原生资源库",
+        "path": "projects/yixiaodou/library.js",
+        "lines": "5–10"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#overview",
+      "native": true
+    },
+    {
+      "id": "writing",
+      "title": "文案规范",
+      "category": "文案",
+      "summary": "用准确、自然、简洁的文字，说明当前状态和接下来的行动。",
+      "rules": [
+        "语气与称呼：以平等、自然、克制的语气和人交流。需要称呼时用“你”，不称呼“用户”，也不堆叠敬语。能直接说明事情，就省去称呼。避免语气词、无必要的感叹号，以及“温馨提示”“马上”“一键”等催促或夸张表达。",
+        "入口与动作：入口告诉人“这里有什么”，用名词或稳定的功能名称。按钮告诉人“点击会做什么”，用动词，必要时带上对象。不要把导航名称和操作指令混在一起。",
+        "精简表达：一条文案只表达一件事，优先把关键信息放在前面。删除重复主语、客套话和不影响理解的修饰。精简不能省略操作对象、限制或真实后果。",
+        "自然用语与专业术语：优先使用目标人群熟悉的词，不把接口、对象、实例、鉴权等内部实现概念放到界面上。必要的专业词保留准确名称，第一次出现且可能陌生时补充简短解释。术语替换要看语境，不做全局机械替换。",
+        "语法与并列结构：同级入口、选项和按钮保持一致的语法结构。避免双重否定和难以回答的选择问句。句子的主语、动作和对象要清楚；不要为了简短改变功能含义。",
+        "名称与术语一致：同一功能在导航、页面标题、按钮和帮助中使用同一名称。会议记录指按时间排列的发言内容；会议纪要指会后整理的内容，两者不能混用。",
+        "确认弹窗：标题直接问即将执行的动作，正文只补充影响决策的后果。按钮明确写出动作，让人不回读正文也能选择。结果尚未产生时，不提前宣称已完成。",
+        "取消、暂不与关闭：取消表示放弃本次操作并保持原状态；暂不表示暂时不接受可选提议；关闭表示收起信息。按钮含义必须和行为一致。已暂停的录音，取消结束后仍为暂停，不能写成“继续录音”。",
+        "错误与下一步：说明哪件事未完成；原因已知且能帮助处理时再说明原因，并给出可执行的下一步。不要责备使用者，不露出错误码、接口名和堆栈。没有后续操作的短反馈，可直接使用 Toast。",
+        "完成与状态反馈：操作名称和结果分开表达。“发送”是动作，“已发送”是结果。页面已经用内容或图标明确反馈时，不再追加“操作成功”。失败、取消和等待不能冒充完成。",
+        "空状态与等待：区分没有内容、没有匹配结果、正在加载和加载失败。空状态说明当前情况，有必要时给出一个下一步；等待态说明正在做什么，不编造进度或耗时。空列表不用“没有更多”来描述。",
+        "标点与符号：中文句子使用中文全角标点；英文、网址、文件扩展名按原有格式。标题和短标签一般不加句末句号，问题使用问号。不要用连续感叹号或省略号制造情绪。",
+        "数字、时间与单位：数字与单位之间保留易读空格，同一场景使用同一种格式。录音时长用分秒格式，日期避免歧义。小数位按任务需要统一，不展示无用精度。",
+        "文件格式与路径：MD、CSV 等格式缩写使用大写，Word 等产品名保留正式写法，文件扩展名通常使用小写。路径按真实层级从外到内描述；文件名称与页面名称保持一致。",
+        "品牌与产品名称：产品名、平台名和缩写使用正确的大小写及空格。账号、登录等常用词统一写法。外部品牌名称以对方正式写法为准，不自行缩写或改写。",
+        "权限、隐私与同意：在需要授权的时刻，说明用途和不授权的影响。协议勾选表达本人意愿；可选项不能伪装为必选项。只说明实际获取或保存的信息，不作无法兑现的保证。",
+        "国际化与可访问性：用完整消息模板表达句子，不拼接半句话；为长语言和数字变化预留空间。图标动作有可读名称，错误不只依靠颜色。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆现行 UI Kit",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "51"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#writing",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/library-content.js",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "writing-1",
+      "title": "语气与称呼",
+      "category": "文案",
+      "summary": "以平等、自然、克制的语气和人交流。需要称呼时用“你”，不称呼“用户”，也不堆叠敬语。能直接说明事情，就省去称呼。避免语气词、无必要的感叹号，以及“温馨提示”“马上”“一键”等催促或夸张表达。",
+      "rules": [
+        "以平等、自然、克制的语气和人交流。需要称呼时用“你”，不称呼“用户”，也不堆叠敬语。能直接说明事情，就省去称呼。避免语气词、无必要的感叹号，以及“温馨提示”“马上”“一键”等催促或夸张表达。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 文案规范",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "55"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#writing/writing-1",
+      "native": true,
+      "status": "基础规范",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "writing-2",
+      "title": "入口与动作",
+      "category": "文案",
+      "summary": "入口告诉人“这里有什么”，用名词或稳定的功能名称。按钮告诉人“点击会做什么”，用动词，必要时带上对象。不要把导航名称和操作指令混在一起。",
+      "rules": [
+        "入口告诉人“这里有什么”，用名词或稳定的功能名称。按钮告诉人“点击会做什么”，用动词，必要时带上对象。不要把导航名称和操作指令混在一起。",
+        "入口：会议记录；动作：下载会议纪要。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 文案规范",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "61"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#writing/writing-2",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "writing-3",
+      "title": "精简表达",
+      "category": "文案",
+      "summary": "一条文案只表达一件事，优先把关键信息放在前面。删除重复主语、客套话和不影响理解的修饰。精简不能省略操作对象、限制或真实后果。",
+      "rules": [
+        "一条文案只表达一件事，优先把关键信息放在前面。删除重复主语、客套话和不影响理解的修饰。精简不能省略操作对象、限制或真实后果。",
+        "“是否确定要结束录音？” → “结束录音？”"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 文案规范",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "67"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#writing/writing-3",
+      "native": true,
+      "status": "基础规范",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "writing-4",
+      "title": "自然用语与专业术语",
+      "category": "文案",
+      "summary": "优先使用目标人群熟悉的词，不把接口、对象、实例、鉴权等内部实现概念放到界面上。必要的专业词保留准确名称，第一次出现且可能陌生时补充简短解释。术语替换要看语境，不做全局机械替换。",
+      "rules": [
+        "优先使用目标人群熟悉的词，不把接口、对象、实例、鉴权等内部实现概念放到界面上。必要的专业词保留准确名称，第一次出现且可能陌生时补充简短解释。术语替换要看语境，不做全局机械替换。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 文案规范",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "73"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#writing/writing-4",
+      "native": true,
+      "status": "基础规范",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "writing-5",
+      "title": "语法与并列结构",
+      "category": "文案",
+      "summary": "同级入口、选项和按钮保持一致的语法结构。避免双重否定和难以回答的选择问句。句子的主语、动作和对象要清楚；不要为了简短改变功能含义。",
+      "rules": [
+        "同级入口、选项和按钮保持一致的语法结构。避免双重否定和难以回答的选择问句。句子的主语、动作和对象要清楚；不要为了简短改变功能含义。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 文案规范",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "79"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#writing/writing-5",
+      "native": true,
+      "status": "基础规范",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "writing-6",
+      "title": "名称与术语一致",
+      "category": "文案",
+      "summary": "同一功能在导航、页面标题、按钮和帮助中使用同一名称。会议记录指按时间排列的发言内容；会议纪要指会后整理的内容，两者不能混用。",
+      "rules": [
+        "同一功能在导航、页面标题、按钮和帮助中使用同一名称。会议记录指按时间排列的发言内容；会议纪要指会后整理的内容，两者不能混用。",
+        "会议记录 / 会议纪要"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 文案规范",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "85"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#writing/writing-6",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "writing-7",
+      "title": "确认弹窗",
+      "category": "文案",
+      "summary": "标题直接问即将执行的动作，正文只补充影响决策的后果。按钮明确写出动作，让人不回读正文也能选择。结果尚未产生时，不提前宣称已完成。",
+      "rules": [
+        "标题直接问即将执行的动作，正文只补充影响决策的后果。按钮明确写出动作，让人不回读正文也能选择。结果尚未产生时，不提前宣称已完成。",
+        "结束录音？ / 结束后将生成会议纪要。 / 取消 · 结束录音"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 文案规范",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "91"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#writing/writing-7",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "writing-8",
+      "title": "取消、暂不与关闭",
+      "category": "文案",
+      "summary": "取消表示放弃本次操作并保持原状态；暂不表示暂时不接受可选提议；关闭表示收起信息。按钮含义必须和行为一致。已暂停的录音，取消结束后仍为暂停，不能写成“继续录音”。",
+      "rules": [
+        "取消表示放弃本次操作并保持原状态；暂不表示暂时不接受可选提议；关闭表示收起信息。按钮含义必须和行为一致。已暂停的录音，取消结束后仍为暂停，不能写成“继续录音”。",
+        "暂停录音 → 打开结束弹窗 → 取消 → 仍为暂停"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 文案规范",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "97"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#writing/writing-8",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "writing-9",
+      "title": "错误与下一步",
+      "category": "文案",
+      "summary": "说明哪件事未完成；原因已知且能帮助处理时再说明原因，并给出可执行的下一步。不要责备使用者，不露出错误码、接口名和堆栈。没有后续操作的短反馈，可直接使用 Toast。",
+      "rules": [
+        "说明哪件事未完成；原因已知且能帮助处理时再说明原因，并给出可执行的下一步。不要责备使用者，不露出错误码、接口名和堆栈。没有后续操作的短反馈，可直接使用 Toast。",
+        "无法读取麦克风，请检查浏览器权限"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 文案规范",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "103"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#writing/writing-9",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "writing-10",
+      "title": "完成与状态反馈",
+      "category": "文案",
+      "summary": "操作名称和结果分开表达。“发送”是动作，“已发送”是结果。页面已经用内容或图标明确反馈时，不再追加“操作成功”。失败、取消和等待不能冒充完成。",
+      "rules": [
+        "操作名称和结果分开表达。“发送”是动作，“已发送”是结果。页面已经用内容或图标明确反馈时，不再追加“操作成功”。失败、取消和等待不能冒充完成。",
+        "发送 / 已发送"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 文案规范",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "109"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#writing/writing-10",
+      "native": true,
+      "status": "基础规范",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "writing-11",
+      "title": "空状态与等待",
+      "category": "文案",
+      "summary": "区分没有内容、没有匹配结果、正在加载和加载失败。空状态说明当前情况，有必要时给出一个下一步；等待态说明正在做什么，不编造进度或耗时。空列表不用“没有更多”来描述。",
+      "rules": [
+        "区分没有内容、没有匹配结果、正在加载和加载失败。空状态说明当前情况，有必要时给出一个下一步；等待态说明正在做什么，不编造进度或耗时。空列表不用“没有更多”来描述。",
+        "暂无会议记录 / 未找到相关记录 / 正在加载会议记录 / 会议记录加载失败"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 文案规范",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "115"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#writing/writing-11",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "writing-12",
+      "title": "标点与符号",
+      "category": "文案",
+      "summary": "中文句子使用中文全角标点；英文、网址、文件扩展名按原有格式。标题和短标签一般不加句末句号，问题使用问号。不要用连续感叹号或省略号制造情绪。",
+      "rules": [
+        "中文句子使用中文全角标点；英文、网址、文件扩展名按原有格式。标题和短标签一般不加句末句号，问题使用问号。不要用连续感叹号或省略号制造情绪。",
+        "结束录音？"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 文案规范",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "121"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#writing/writing-12",
+      "native": true,
+      "status": "基础规范",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "writing-13",
+      "title": "数字、时间与单位",
+      "category": "文案",
+      "summary": "数字与单位之间保留易读空格，同一场景使用同一种格式。录音时长用分秒格式，日期避免歧义。小数位按任务需要统一，不展示无用精度。",
+      "rules": [
+        "数字与单位之间保留易读空格，同一场景使用同一种格式。录音时长用分秒格式，日期避免歧义。小数位按任务需要统一，不展示无用精度。",
+        "08:52 / 3.5 MB / 73 KB"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 文案规范",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "127"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#writing/writing-13",
+      "native": true,
+      "status": "基础规范",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "writing-14",
+      "title": "文件格式与路径",
+      "category": "文案",
+      "summary": "MD、CSV 等格式缩写使用大写，Word 等产品名保留正式写法，文件扩展名通常使用小写。路径按真实层级从外到内描述；文件名称与页面名称保持一致。",
+      "rules": [
+        "MD、CSV 等格式缩写使用大写，Word 等产品名保留正式写法，文件扩展名通常使用小写。路径按真实层级从外到内描述；文件名称与页面名称保持一致。",
+        "MD / .md；Word / .docx"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 文案规范",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "133"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#writing/writing-14",
+      "native": true,
+      "status": "基础规范",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "writing-15",
+      "title": "品牌与产品名称",
+      "category": "文案",
+      "summary": "产品名、平台名和缩写使用正确的大小写及空格。账号、登录等常用词统一写法。外部品牌名称以对方正式写法为准，不自行缩写或改写。",
+      "rules": [
+        "产品名、平台名和缩写使用正确的大小写及空格。账号、登录等常用词统一写法。外部品牌名称以对方正式写法为准，不自行缩写或改写。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 文案规范",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "139"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#writing/writing-15",
+      "native": true,
+      "status": "基础规范",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "writing-16",
+      "title": "权限、隐私与同意",
+      "category": "文案",
+      "summary": "在需要授权的时刻，说明用途和不授权的影响。协议勾选表达本人意愿；可选项不能伪装为必选项。只说明实际获取或保存的信息，不作无法兑现的保证。",
+      "rules": [
+        "在需要授权的时刻，说明用途和不授权的影响。协议勾选表达本人意愿；可选项不能伪装为必选项。只说明实际获取或保存的信息，不作无法兑现的保证。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 文案规范",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "145"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#writing/writing-16",
+      "native": true,
+      "status": "基础规范",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "writing-17",
+      "title": "国际化与可访问性",
+      "category": "文案",
+      "summary": "用完整消息模板表达句子，不拼接半句话；为长语言和数字变化预留空间。图标动作有可读名称，错误不只依靠颜色。",
+      "rules": [
+        "用完整消息模板表达句子，不拼接半句话；为长语言和数字变化预留空间。图标动作有可读名称，错误不只依靠颜色。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 文案规范",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "151"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#writing/writing-17",
+      "native": true,
+      "status": "基础规范",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "foundations",
+      "title": "视觉基础",
+      "category": "视觉",
+      "summary": "字体、颜色、间距和圆角的统一取值。",
+      "rules": [
+        "文字层级：标题使用 18px Medium，次级标题 16px Medium，正文 14px Regular，辅助信息 12px Regular。默认行高 140%、字间距 0。",
+        "中英文字体：中文使用 MiSans，英文和数字使用 Google Sans Flex。混合文本按字符使用对应字体，避免整句切换字体。",
+        "中性色：正文与主要操作使用 90% 黑，次级正文 60% 黑，辅助信息 40% 黑，占位和不可用状态 30% 黑。边框与分割线使用 12% 黑，内容表面为白色。",
+        "语义色：分歧、风险、潜台词、机会各自使用固定颜色，并同时保留分类文字。业务标签的颜色不代替表单错误、警告或成功状态。",
+        "间距：6–12px 用于紧密关联的内容，16–24px 用于字段和内容分组。小弹窗标题到内容 28px、内容到操作区 44px；同一级内容保持一致。",
+        "圆角：圆角独立于间距设置。输入框 10px，会中内容表面与气泡 12px，登录弹窗及会后阅读卡片 20px，新建任务弹窗 32px。胶囊按钮与标签使用半圆端头。",
+        "图标：通用图标使用 Lucide。24px 图标线宽 1.75px，20px 为 1.5px，16px 为 1px；侧栏未选中时使用 1.25px，选中和按下时使用 1.5px。不同状态保持相同图形边界。",
+        "绿色项目图标：文件夹采用两层纯色填充，分别为 #A0C261 和 #D3EDBD。音纹使用 #7FA84E，侧栏 20px、操作栏 24px。图标不使用渐变。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆现行 UI Kit",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "160"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#foundations",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/library-content.js",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "foundations-1",
+      "title": "文字层级",
+      "category": "视觉",
+      "summary": "标题使用 18px Medium，次级标题 16px Medium，正文 14px Regular，辅助信息 12px Regular。默认行高 140%、字间距 0。",
+      "rules": [
+        "标题使用 18px Medium，次级标题 16px Medium，正文 14px Regular，辅助信息 12px Regular。默认行高 140%、字间距 0。",
+        "18 / 16 / 14 / 12px"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 视觉基础",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "164"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#foundations/foundations-1",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "foundations-2",
+      "title": "中英文字体",
+      "category": "视觉",
+      "summary": "中文使用 MiSans，英文和数字使用 Google Sans Flex。混合文本按字符使用对应字体，避免整句切换字体。",
+      "rules": [
+        "中文使用 MiSans，英文和数字使用 Google Sans Flex。混合文本按字符使用对应字体，避免整句切换字体。",
+        "会议记录 Meeting 08:52"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 视觉基础",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "170"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#foundations/foundations-2",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "foundations-3",
+      "title": "中性色",
+      "category": "视觉",
+      "summary": "正文与主要操作使用 90% 黑，次级正文 60% 黑，辅助信息 40% 黑，占位和不可用状态 30% 黑。边框与分割线使用 12% 黑，内容表面为白色。",
+      "rules": [
+        "正文与主要操作使用 90% 黑，次级正文 60% 黑，辅助信息 40% 黑，占位和不可用状态 30% 黑。边框与分割线使用 12% 黑，内容表面为白色。",
+        "90 / 60 / 40 / 30 / 12% 黑与白色"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 视觉基础",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "176"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#foundations/foundations-3",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "foundations-4",
+      "title": "语义色",
+      "category": "视觉",
+      "summary": "分歧、风险、潜台词、机会各自使用固定颜色，并同时保留分类文字。业务标签的颜色不代替表单错误、警告或成功状态。",
+      "rules": [
+        "分歧、风险、潜台词、机会各自使用固定颜色，并同时保留分类文字。业务标签的颜色不代替表单错误、警告或成功状态。",
+        "分歧 / 风险 / 潜台词 / 机会"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 视觉基础",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "182"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#foundations/foundations-4",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "foundations-5",
+      "title": "间距",
+      "category": "视觉",
+      "summary": "6–12px 用于紧密关联的内容，16–24px 用于字段和内容分组。小弹窗标题到内容 28px、内容到操作区 44px；同一级内容保持一致。",
+      "rules": [
+        "6–12px 用于紧密关联的内容，16–24px 用于字段和内容分组。小弹窗标题到内容 28px、内容到操作区 44px；同一级内容保持一致。",
+        "小弹窗上、左、右 24px，底部 16px"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 视觉基础",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "22"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#foundations/foundations-5",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "foundations-6",
+      "title": "圆角",
+      "category": "视觉",
+      "summary": "圆角独立于间距设置。输入框 10px，会中内容表面与气泡 12px，登录弹窗及会后阅读卡片 20px，新建任务弹窗 32px。胶囊按钮与标签使用半圆端头。",
+      "rules": [
+        "圆角独立于间距设置。输入框 10px，会中内容表面与气泡 12px，登录弹窗及会后阅读卡片 20px，新建任务弹窗 32px。胶囊按钮与标签使用半圆端头。",
+        "10 / 12 / 20 / 32px 与胶囊"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 视觉基础",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "194"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#foundations/foundations-6",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "foundations-7",
+      "title": "图标",
+      "category": "视觉",
+      "summary": "通用图标使用 Lucide。24px 图标线宽 1.75px，20px 为 1.5px，16px 为 1px；侧栏未选中时使用 1.25px，选中和按下时使用 1.5px。不同状态保持相同图形边界。",
+      "rules": [
+        "通用图标使用 Lucide。24px 图标线宽 1.75px，20px 为 1.5px，16px 为 1px；侧栏未选中时使用 1.25px，选中和按下时使用 1.5px。不同状态保持相同图形边界。",
+        "24 / 20 / 16px"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 视觉基础",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "200"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#foundations/foundations-7",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "foundations-8",
+      "title": "绿色项目图标",
+      "category": "视觉",
+      "summary": "文件夹采用两层纯色填充，分别为 #A0C261 和 #D3EDBD。音纹使用 #7FA84E，侧栏 20px、操作栏 24px。图标不使用渐变。",
+      "rules": [
+        "文件夹采用两层纯色填充，分别为 #A0C261 和 #D3EDBD。音纹使用 #7FA84E，侧栏 20px、操作栏 24px。图标不使用渐变。",
+        "绿色文件夹与音纹"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 视觉基础",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "206"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#foundations/foundations-8",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "navigation",
+      "title": "导航与工具栏",
+      "category": "导航",
+      "summary": "固定信息位置，保持工作区的空间关系。",
+      "rules": [
+        "侧栏导航：200px展开、76px收起。主导航选中3%黑填充、1.5px/Medium，未选中1.25px/Regular。项目名与Icon共用展开热区；子项缩进28px、行高38px、行间0。任务组只保留一行灰色填充；子项选中时项目行不再填充，悬浮不新增填充。侧栏收起后任务不展开。",
+        "文档 Tab：在同一阅读区切换文档，使用文字型 Tab。字号16px、行高140%、字距0、间隔24px，无内边距。未选中为Regular、40%黑；选中为Medium、90%黑，不使用描边、填充或下划线。切换时保持尺寸和位置不变。",
+        "分析 Tab：提示、脑图、要点是三种不同的内容视图，与文档 Tab 共用文字样式：16px、140%行高、间隔24px。未选中为Regular、40%黑；选中为Medium、90%黑。切换时保持标签位置和间距稳定。",
+        "筛选 Tab：全部、分歧、风险、潜台词、机会用于筛选同一组提示。筛选只改变结果集合，不切换功能区域；选中项使用灰色胶囊填充。",
+        "录音工具栏：栏高88px、Padding上24/左右24/下32px，距内容10px。暂停/播放/麦克风24px，录音/停止32px；时间位置固定。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆现行 UI Kit",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "215"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#navigation",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/library-content.js",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "navigation-1",
+      "title": "侧栏导航",
+      "category": "导航",
+      "summary": "200px展开、76px收起。主导航选中3%黑填充、1.5px/Medium，未选中1.25px/Regular。项目名与Icon共用展开热区；子项缩进28px、行高38px、行间0。任务组只保留一行灰色填充；子项选中时项目行不再填充，悬浮不新增填充。侧栏收起后任务不展开。",
+      "rules": [
+        "200px展开、76px收起。主导航选中3%黑填充、1.5px/Medium，未选中1.25px/Regular。项目名与Icon共用展开热区；子项缩进28px、行高38px、行间0。任务组只保留一行灰色填充；子项选中时项目行不再填充，悬浮不新增填充。侧栏收起后任务不展开。",
+        "录音时显示绿色音纹与“正在录音”；会后变为绿色文件夹，下含洽谈记录、会议纪要。移除按钮仅悬浮或键盘聚焦显示。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 导航与工具栏",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "219"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#navigation/navigation-1",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "navigation-2",
+      "title": "文档 Tab",
+      "category": "导航",
+      "summary": "在同一阅读区切换文档，使用文字型 Tab。字号16px、行高140%、字距0、间隔24px，无内边距。未选中为Regular、40%黑；选中为Medium、90%黑，不使用描边、填充或下划线。切换时保持尺寸和位置不变。",
+      "rules": [
+        "在同一阅读区切换文档，使用文字型 Tab。字号16px、行高140%、字距0、间隔24px，无内边距。未选中为Regular、40%黑；选中为Medium、90%黑，不使用描边、填充或下划线。切换时保持尺寸和位置不变。",
+        "会中切换材料汇总与会议记录；会后切换纪要、待办、时间轴。标签距正文24px，位置与顺序保持稳定。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 导航与工具栏",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "225"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#navigation/navigation-2",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "navigation-3",
+      "title": "分析 Tab",
+      "category": "导航",
+      "summary": "提示、脑图、要点是三种不同的内容视图，与文档 Tab 共用文字样式：16px、140%行高、间隔24px。未选中为Regular、40%黑；选中为Medium、90%黑。切换时保持标签位置和间距稳定。",
+      "rules": [
+        "提示、脑图、要点是三种不同的内容视图，与文档 Tab 共用文字样式：16px、140%行高、间隔24px。未选中为Regular、40%黑；选中为Medium、90%黑。切换时保持标签位置和间距稳定。",
+        "提示 / 脑图 / 要点"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 导航与工具栏",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "231"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#navigation/navigation-3",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "navigation-4",
+      "title": "筛选 Tab",
+      "category": "导航",
+      "summary": "全部、分歧、风险、潜台词、机会用于筛选同一组提示。筛选只改变结果集合，不切换功能区域；选中项使用灰色胶囊填充。",
+      "rules": [
+        "全部、分歧、风险、潜台词、机会用于筛选同一组提示。筛选只改变结果集合，不切换功能区域；选中项使用灰色胶囊填充。",
+        "全部 / 分歧 / 风险 / 潜台词 / 机会"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 导航与工具栏",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "237"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#navigation/navigation-4",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "navigation-5",
+      "title": "录音工具栏",
+      "category": "导航",
+      "summary": "栏高88px、Padding上24/左右24/下32px，距内容10px。暂停/播放/麦克风24px，录音/停止32px；时间位置固定。",
+      "rules": [
+        "栏高88px、Padding上24/左右24/下32px，距内容10px。暂停/播放/麦克风24px，录音/停止32px；时间位置固定。",
+        "点击静音后单独显示mic-off；暂停后同一位置变为播放图标。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 导航与工具栏",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "243"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#navigation/navigation-5",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "elements",
+      "title": "基础组件",
+      "category": "操作",
+      "summary": "每个组件都定义用途、状态与业务示例。",
+      "rules": [
+        "Button · 按钮：主/次/禁用状态共用尺寸。纯文字仅2字用10%字距，≥3字为0；16px、Padding8×18、Gap8。带图标按钮为0字距、20px图标、Gap4。",
+        "Input · 输入框：使用共享字段结构和可读标签。输入、占位、聚焦、不可用状态一致；密码可显隐。",
+        "Avatar · 身份：产品IP与AI头像相同；不同发言人使用不同形象，姓名必须伴随呈现。",
+        "Chip · 标签：四类语义色并保留文字；46×20px、10px Medium。不能只靠颜色传达分类。",
+        "Record Card · 记录卡片：缩略图表达记录内容，优先图片，其次纪要议题/结论，再摘要与标题。",
+        "Switch / Selection · 选择：二元即时设置用开关；互斥集合用单选；多项选择才用复选框。每项标签也可点击。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆现行 UI Kit",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "252"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#elements",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/library-content.js",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "elements-1",
+      "title": "Button · 按钮",
+      "category": "操作",
+      "summary": "主/次/禁用状态共用尺寸。纯文字仅2字用10%字距，≥3字为0；16px、Padding8×18、Gap8。带图标按钮为0字距、20px图标、Gap4。",
+      "rules": [
+        "主/次/禁用状态共用尺寸。纯文字仅2字用10%字距，≥3字为0；16px、Padding8×18、Gap8。带图标按钮为0字距、20px图标、Gap4。",
+        "首页“登录”与“准备会议”分别使用 short/long 变体；登录弹窗使用铺满表单宽度的 50px 高按钮。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 基础组件",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "256"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#elements/elements-1",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "elements-2",
+      "title": "Input · 输入框",
+      "category": "输入",
+      "summary": "使用共享字段结构和可读标签。输入、占位、聚焦、不可用状态一致；密码可显隐。",
+      "rules": [
+        "使用共享字段结构和可读标签。输入、占位、聚焦、不可用状态一致；密码可显隐。",
+        "登录支持手机/邮箱；新建谈判显示项目名与字数；职位编辑可以直接打字。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 基础组件",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "262"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#elements/elements-2",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "elements-3",
+      "title": "Avatar · 身份",
+      "category": "操作",
+      "summary": "产品IP与AI头像相同；不同发言人使用不同形象，姓名必须伴随呈现。",
+      "rules": [
+        "产品IP与AI头像相同；不同发言人使用不同形象，姓名必须伴随呈现。",
+        "林晓与Markus Weber使用独立像素头像，AI解读使用议小豆IP。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 基础组件",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "268"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#elements/elements-3",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "elements-4",
+      "title": "Chip · 标签",
+      "category": "操作",
+      "summary": "四类语义色并保留文字；46×20px、10px Medium。不能只靠颜色传达分类。",
+      "rules": [
+        "四类语义色并保留文字；46×20px、10px Medium。不能只靠颜色传达分类。",
+        "橙红“风险”、黄色“分歧”、蓝色“潜台词”、绿色“机会”。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 基础组件",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "274"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#elements/elements-4",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "elements-5",
+      "title": "Record Card · 记录卡片",
+      "category": "操作",
+      "summary": "缩略图表达记录内容，优先图片，其次纪要议题/结论，再摘要与标题。",
+      "rules": [
+        "缩略图表达记录内容，优先图片，其次纪要议题/结论，再摘要与标题。",
+        "Nordlicht卡片直接显示年度框架纪要，未提供图片时不使用无关照片。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 基础组件",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "280"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#elements/elements-5",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "elements-6",
+      "title": "Switch / Selection · 选择",
+      "category": "操作",
+      "summary": "二元即时设置用开关；互斥集合用单选；多项选择才用复选框。每项标签也可点击。",
+      "rules": [
+        "二元即时设置用开关；互斥集合用单选；多项选择才用复选框。每项标签也可点击。",
+        "麦克风设备单选，静音是开关；发言人立场只选“我方”或“对方”。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 基础组件",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "286"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#elements/elements-6",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "containers",
+      "title": "容器与弹窗",
+      "category": "容器",
+      "summary": "按任务的重要性和信息量选择承载方式。",
+      "rules": [
+        "Dialog · 小弹窗：上、左、右内边距 24px，底部 16px。标题到内容固定 28px，内容到操作区固定 44px。标题 18px Medium，关闭图标 20px；操作按钮靠右。内容过长时在内容区滚动，标题和操作区保持可见。",
+        "新建谈判：宽 625px、圆角 32px，沿用小弹窗的内边距和 28px、44px 分组间距。字段标题 14px Medium，输入与连接项 14px Regular；项目名称与资料组间隔 16px，资料组内部间隔 12px。主要操作靠右。",
+        "登录弹窗：宽 458px，圆角 20px，内边距与主要分组间距 32px。输入框高 48px，16px Regular，字段间隔 16px，表单至操作区间隔 24px。“更多登录方式”上下各留 24px，两侧使用细分割线。登录与其他登录方式均使用等宽长按钮，铺满表单宽度，高 50px、圆角 10px。",
+        "Popover · 上下文浮层：靠近触发对象，不改变工作区高度。仅保留一个实例，支持Escape、外侧点击与明确关闭。",
+        "Menu / Picker · 菜单选择：列表展示可选项和当前值，避免把菜单误用为长篇阅读容器。",
+        "Reading Surface · 阅读容器：会中记录/分析/聊天圆角12px；会后两栏圆角20px。左卡Padding16px 24px 0、Tab与正文Gap16px，正文独立滚动；4px滚动条与57px边缘渐变不遮挡固定控件。",
+        "Sheet / Guide · 扩展模板：移动端多步任务可评估Sheet；首次引导聚焦单个任务，避免同时弹出多个引导。当前不作为已交付组件。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆现行 UI Kit",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "295"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#containers",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/library-content.js",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "containers-1",
+      "title": "Dialog · 小弹窗",
+      "category": "容器",
+      "summary": "上、左、右内边距 24px，底部 16px。标题到内容固定 28px，内容到操作区固定 44px。标题 18px Medium，关闭图标 20px；操作按钮靠右。内容过长时在内容区滚动，标题和操作区保持可见。",
+      "rules": [
+        "上、左、右内边距 24px，底部 16px。标题到内容固定 28px，内容到操作区固定 44px。标题 18px Medium，关闭图标 20px；操作按钮靠右。内容过长时在内容区滚动，标题和操作区保持可见。",
+        "“移动到”宽 560px、圆角 20px。未选中目标时“移动到此”不可用，选中后启用，按钮位置保持不变。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 容器与弹窗",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "299"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#containers/containers-1",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "containers-2",
+      "title": "新建谈判",
+      "category": "容器",
+      "summary": "宽 625px、圆角 32px，沿用小弹窗的内边距和 28px、44px 分组间距。字段标题 14px Medium，输入与连接项 14px Regular；项目名称与资料组间隔 16px，资料组内部间隔 12px。主要操作靠右。",
+      "rules": [
+        "宽 625px、圆角 32px，沿用小弹窗的内边距和 28px、44px 分组间距。字段标题 14px Medium，输入与连接项 14px Regular；项目名称与资料组间隔 16px，资料组内部间隔 12px。主要操作靠右。",
+        "项目名称、资料组与准备会议"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 容器与弹窗",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "305"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#containers/containers-2",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "containers-3",
+      "title": "登录弹窗",
+      "category": "容器",
+      "summary": "宽 458px，圆角 20px，内边距与主要分组间距 32px。输入框高 48px，16px Regular，字段间隔 16px，表单至操作区间隔 24px。“更多登录方式”上下各留 24px，两侧使用细分割线。登录与其他登录方式均使用等宽长按钮，铺满表单宽度，高 50px、圆角 10px。",
+      "rules": [
+        "宽 458px，圆角 20px，内边距与主要分组间距 32px。输入框高 48px，16px Regular，字段间隔 16px，表单至操作区间隔 24px。“更多登录方式”上下各留 24px，两侧使用细分割线。登录与其他登录方式均使用等宽长按钮，铺满表单宽度，高 50px、圆角 10px。",
+        "登录弹窗结构与等宽长按钮"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 容器与弹窗",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "311"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#containers/containers-3",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "containers-4",
+      "title": "Popover · 上下文浮层",
+      "category": "容器",
+      "summary": "靠近触发对象，不改变工作区高度。仅保留一个实例，支持Escape、外侧点击与明确关闭。",
+      "rules": [
+        "靠近触发对象，不改变工作区高度。仅保留一个实例，支持Escape、外侧点击与明确关闭。",
+        "提示栏收至最小时点击首条，在浮层中查看建议和来源，聊天高度不变。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 容器与弹窗",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "317"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#containers/containers-4",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "containers-5",
+      "title": "Menu / Picker · 菜单选择",
+      "category": "容器",
+      "summary": "列表展示可选项和当前值，避免把菜单误用为长篇阅读容器。",
+      "rules": [
+        "列表展示可选项和当前值，避免把菜单误用为长篇阅读容器。",
+        "发言人名称下拉选择已有身份并带出职位/立场；麦克风菜单显示当前设备。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 容器与弹窗",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "323"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#containers/containers-5",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "containers-6",
+      "title": "Reading Surface · 阅读容器",
+      "category": "容器",
+      "summary": "会中记录/分析/聊天圆角12px；会后两栏圆角20px。左卡Padding16px 24px 0、Tab与正文Gap16px，正文独立滚动；4px滚动条与57px边缘渐变不遮挡固定控件。",
+      "rules": [
+        "会中记录/分析/聊天圆角12px；会后两栏圆角20px。左卡Padding16px 24px 0、Tab与正文Gap16px，正文独立滚动；4px滚动条与57px边缘渐变不遮挡固定控件。",
+        "会后左侧纪要与右侧记录独立滚动；顶部标题、下载与文档标签保持位置，点击出处只定位右栏。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 容器与弹窗",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "329"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#containers/containers-6",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "containers-7",
+      "title": "Sheet / Guide · 扩展模板",
+      "category": "容器",
+      "summary": "移动端多步任务可评估Sheet；首次引导聚焦单个任务，避免同时弹出多个引导。当前不作为已交付组件。",
+      "rules": [
+        "移动端多步任务可评估Sheet；首次引导聚焦单个任务，避免同时弹出多个引导。当前不作为已交付组件。",
+        "后续如增加移动端录音导入，可复用当前字段规范再设计Sheet流程。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 容器与弹窗",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "335"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#containers/containers-7",
+      "native": true,
+      "status": "规划中",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "feedback",
+      "title": "反馈与通知",
+      "category": "反馈",
+      "summary": "反馈足够明确，同时尽量不打断谈判与阅读。",
+      "rules": [
+        "Toast · 简短反馈：仅在需要说明且页面无明显反馈时使用。短消息不占表单正文，高于弹窗遮罩。",
+        "状态内反馈：已经由按钮、Icon、声纹或内容变化表达的状态，不重复弹Toast，包括静音、取消静音、暂停、继续和演示状态切换。",
+        "进行中状态：未知耗时用不确定型动效，不编造百分比；暂停与失败要退出正常进行中状态。",
+        "需用户决策：重要后果需要明确操作入口，不能让Toast承载确认流程。标题问动作、正文说后果、按钮写动作；取消保持原状态。",
+        "Snackbar / 通知栏：只有确实需要后续操作或跨页面提醒时才新增。不能把业务风险标签当作系统通知颜色。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆现行 UI Kit",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "344"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#feedback",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/library-content.js",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "feedback-1",
+      "title": "Toast · 简短反馈",
+      "category": "反馈",
+      "summary": "仅在需要说明且页面无明显反馈时使用。短消息不占表单正文，高于弹窗遮罩。",
+      "rules": [
+        "仅在需要说明且页面无明显反馈时使用。短消息不占表单正文，高于弹窗遮罩。",
+        "账号服务未连接、无法读取设备、提交错误使用Toast；未登录、空列表和列表加载失败保留在内容区，不用短暂Toast替代。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 反馈与通知",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "348"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#feedback/feedback-1",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "feedback-2",
+      "title": "状态内反馈",
+      "category": "反馈",
+      "summary": "已经由按钮、Icon、声纹或内容变化表达的状态，不重复弹Toast，包括静音、取消静音、暂停、继续和演示状态切换。",
+      "rules": [
+        "已经由按钮、Icon、声纹或内容变化表达的状态，不重复弹Toast，包括静音、取消静音、暂停、继续和演示状态切换。",
+        "暂停→播放；静音→静音图标；发送后消息进入聊天并显示回复。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 反馈与通知",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "354"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#feedback/feedback-2",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "feedback-3",
+      "title": "进行中状态",
+      "category": "反馈",
+      "summary": "未知耗时用不确定型动效，不编造百分比；暂停与失败要退出正常进行中状态。",
+      "rules": [
+        "未知耗时用不确定型动效，不编造百分比；暂停与失败要退出正常进行中状态。",
+        "会中提示“思考中”使用圆点与省略号；录制声纹和计时同步状态。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 反馈与通知",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "360"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#feedback/feedback-3",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "feedback-4",
+      "title": "需用户决策",
+      "category": "反馈",
+      "summary": "重要后果需要明确操作入口，不能让Toast承载确认流程。标题问动作、正文说后果、按钮写动作；取消保持原状态。",
+      "rules": [
+        "重要后果需要明确操作入口，不能让Toast承载确认流程。标题问动作、正文说后果、按钮写动作；取消保持原状态。",
+        "“结束录音？”与“结束后将生成会议纪要。”，按钮“取消 / 结束录音”；失败时解释原因并保留会议，不伪装保存完成。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 反馈与通知",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "366"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#feedback/feedback-4",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "feedback-5",
+      "title": "Snackbar / 通知栏",
+      "category": "反馈",
+      "summary": "只有确实需要后续操作或跨页面提醒时才新增。不能把业务风险标签当作系统通知颜色。",
+      "rules": [
+        "只有确实需要后续操作或跨页面提醒时才新增。不能把业务风险标签当作系统通知颜色。",
+        "可撤销的删除记录未来可用“已删除 · 撤销”，当前未实现撤销能力。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 反馈与通知",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "372"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#feedback/feedback-5",
+      "native": true,
+      "status": "规划中",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "workspace",
+      "title": "工作区规范",
+      "category": "业务模式",
+      "summary": "会中与会后的布局、内容边界和面板关系。",
+      "rules": [
+        "整体布局：顶部标题栏最小高 66px，内边距上下 12px、左右 24px，信息组间距 32px。标题栏与内容相隔 8px，双栏间隔 8px，左右内容顶部对齐。",
+        "阅读区域：正文随面板可用宽度伸展，标题与正文共用内容边界。会中表面圆角 12px，会后阅读卡片 20px。文档 Tab 与正文相隔 24px，固定标题和操作区不参与正文滚动。",
+        "提示条：以整个提示栏的宽度判断布局：小于 640px 时统一隐藏描述，标题自然换行；大于或等于 640px 时显示描述。左右内边距 24px，扣除 6px 列间距后，标题与描述各占一半。",
+        "聊天区域：聊天输入框保留在底部，消息气泡最大宽度为面板的 80%。收起高度在 82–142px 之间时，有效提交消息才恢复默认高度；正常状态保留用户调整的高度。",
+        "调整与收起：左右分栏通过分隔条调宽；会后会议记录收起时，右侧保留 16px 拉回热区。拖动把手在悬浮、聚焦和拖动时显示。窄屏改为上下排列，内容和操作仍可到达。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆现行 UI Kit",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "381"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#workspace",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/library-content.js",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "workspace-1",
+      "title": "整体布局",
+      "category": "业务模式",
+      "summary": "顶部标题栏最小高 66px，内边距上下 12px、左右 24px，信息组间距 32px。标题栏与内容相隔 8px，双栏间隔 8px，左右内容顶部对齐。",
+      "rules": [
+        "顶部标题栏最小高 66px，内边距上下 12px、左右 24px，信息组间距 32px。标题栏与内容相隔 8px，双栏间隔 8px，左右内容顶部对齐。",
+        "标题栏与双栏内容"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 工作区规范",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "385"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#workspace/workspace-1",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "workspace-2",
+      "title": "阅读区域",
+      "category": "业务模式",
+      "summary": "正文随面板可用宽度伸展，标题与正文共用内容边界。会中表面圆角 12px，会后阅读卡片 20px。文档 Tab 与正文相隔 24px，固定标题和操作区不参与正文滚动。",
+      "rules": [
+        "正文随面板可用宽度伸展，标题与正文共用内容边界。会中表面圆角 12px，会后阅读卡片 20px。文档 Tab 与正文相隔 24px，固定标题和操作区不参与正文滚动。",
+        "会后纪要与会议记录"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 工作区规范",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "391"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#workspace/workspace-2",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "workspace-3",
+      "title": "提示条",
+      "category": "业务模式",
+      "summary": "以整个提示栏的宽度判断布局：小于 640px 时统一隐藏描述，标题自然换行；大于或等于 640px 时显示描述。左右内边距 24px，扣除 6px 列间距后，标题与描述各占一半。",
+      "rules": [
+        "以整个提示栏的宽度判断布局：小于 640px 时统一隐藏描述，标题自然换行；大于或等于 640px 时显示描述。左右内边距 24px，扣除 6px 列间距后，标题与描述各占一半。",
+        "宽栏两列，窄栏只保留标题"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 工作区规范",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "397"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#workspace/workspace-3",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "workspace-4",
+      "title": "聊天区域",
+      "category": "业务模式",
+      "summary": "聊天输入框保留在底部，消息气泡最大宽度为面板的 80%。收起高度在 82–142px 之间时，有效提交消息才恢复默认高度；正常状态保留用户调整的高度。",
+      "rules": [
+        "聊天输入框保留在底部，消息气泡最大宽度为面板的 80%。收起高度在 82–142px 之间时，有效提交消息才恢复默认高度；正常状态保留用户调整的高度。",
+        "问题、回复与固定输入框"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 工作区规范",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "403"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#workspace/workspace-4",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "workspace-5",
+      "title": "调整与收起",
+      "category": "业务模式",
+      "summary": "左右分栏通过分隔条调宽；会后会议记录收起时，右侧保留 16px 拉回热区。拖动把手在悬浮、聚焦和拖动时显示。窄屏改为上下排列，内容和操作仍可到达。",
+      "rules": [
+        "左右分栏通过分隔条调宽；会后会议记录收起时，右侧保留 16px 拉回热区。拖动把手在悬浮、聚焦和拖动时显示。窄屏改为上下排列，内容和操作仍可到达。",
+        "阅读分栏与拖动边界"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 工作区规范",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "409"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#workspace/workspace-5",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "patterns",
+      "title": "业务交互模式",
+      "category": "业务模式",
+      "summary": "按会前、会中、会后三个阶段组织完整任务。",
+      "rules": [
+        "会前 · 创建与准备：新建项目后才出现工作区入口；项目名、资料和对象信息保留在当前工作区；持久化由实际服务负责。会前提示为空。",
+        "会中 · 实时处理：会中与会后共用全宽标题栏：最小高66px、Padding12px 24px、分组Gap32px；标题下方8px，左右内容顶部对齐、栏间8px。会中记录与分析表面圆角12px。",
+        "聊天 · 不丢上下文：输入框保持挂载、保留草稿。只有有效提交时，82–142px的收起聊天恢复默认高度。",
+        "身份 · 渐进补全：初始只展示姓名；悬浮出现编辑，编辑后才展示职位和立场。隐藏编辑Icon不预留空位。",
+        "会后 · 来源与结果：延续会中全宽标题栏与8px双栏间隔；左侧纪要/待办/时间轴、右侧记录，卡片圆角20px。下载包含转录文本、会议纪要、会议音频；查找浮层在搜索Icon下方，定位高亮并支持上/下一个。",
+        "卡片开合 · 连续与稳定：保留同一组节点，只裁切/移动必要内容。单条提示标题不随详情开合跳动。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆现行 UI Kit",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "418"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#patterns",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/library-content.js",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "patterns-1",
+      "title": "会前 · 创建与准备",
+      "category": "业务模式",
+      "summary": "新建项目后才出现工作区入口；项目名、资料和对象信息保留在当前工作区；持久化由实际服务负责。会前提示为空。",
+      "rules": [
+        "新建项目后才出现工作区入口；项目名、资料和对象信息保留在当前工作区；持久化由实际服务负责。会前提示为空。",
+        "洽谈桌助手 → 新建谈判 → 关联资料 → 准备会议 → 材料汇总。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 业务交互模式",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "422"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#patterns/patterns-1",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "patterns-2",
+      "title": "会中 · 实时处理",
+      "category": "业务模式",
+      "summary": "会中与会后共用全宽标题栏：最小高66px、Padding12px 24px、分组Gap32px；标题下方8px，左右内容顶部对齐、栏间8px。会中记录与分析表面圆角12px。",
+      "rules": [
+        "会中与会后共用全宽标题栏：最小高66px、Padding12px 24px、分组Gap32px；标题下方8px，左右内容顶部对齐、栏间8px。会中记录与分析表面圆角12px。",
+        "Markus的发言追加到左侧记录，新风险进入右侧提示。切换文档或暂停录音，标题和双栏位置保持稳定。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 业务交互模式",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "428"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#patterns/patterns-2",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "patterns-3",
+      "title": "聊天 · 不丢上下文",
+      "category": "业务模式",
+      "summary": "输入框保持挂载、保留草稿。只有有效提交时，82–142px的收起聊天恢复默认高度。",
+      "rules": [
+        "输入框保持挂载、保留草稿。只有有效提交时，82–142px的收起聊天恢复默认高度。",
+        "收起后输入“交期有什么风险？”并按Enter，聊天恢复以展示回复。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 业务交互模式",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "434"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#patterns/patterns-3",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "patterns-4",
+      "title": "身份 · 渐进补全",
+      "category": "业务模式",
+      "summary": "初始只展示姓名；悬浮出现编辑，编辑后才展示职位和立场。隐藏编辑Icon不预留空位。",
+      "rules": [
+        "初始只展示姓名；悬浮出现编辑，编辑后才展示职位和立场。隐藏编辑Icon不预留空位。",
+        "选择Markus Weber后带出采购总监/对方；也允许输入新姓名与职位。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 业务交互模式",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "440"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#patterns/patterns-4",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "patterns-5",
+      "title": "会后 · 来源与结果",
+      "category": "业务模式",
+      "summary": "延续会中全宽标题栏与8px双栏间隔；左侧纪要/待办/时间轴、右侧记录，卡片圆角20px。下载包含转录文本、会议纪要、会议音频；查找浮层在搜索Icon下方，定位高亮并支持上/下一个。",
+      "rules": [
+        "延续会中全宽标题栏与8px双栏间隔；左侧纪要/待办/时间轴、右侧记录，卡片圆角20px。下载包含转录文本、会议纪要、会议音频；查找浮层在搜索Icon下方，定位高亮并支持上/下一个。",
+        "389欧元的出处直接定位右栏记录，保留左侧纪要位置。Enter/Shift+Enter切换查找结果，Esc或外侧点击关闭；没有真实音频时使用Toast反馈。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 业务交互模式",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "446"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#patterns/patterns-5",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "patterns-6",
+      "title": "卡片开合 · 连续与稳定",
+      "category": "业务模式",
+      "summary": "保留同一组节点，只裁切/移动必要内容。单条提示标题不随详情开合跳动。",
+      "rules": [
+        "保留同一组节点，只裁切/移动必要内容。单条提示标题不随详情开合跳动。",
+        "脑图先压缩二级节点，要点先隐藏说明，再留下最新条目。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 业务交互模式",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "452"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#patterns/patterns-6",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "adaptation",
+      "title": "适配与可访问性",
+      "category": "视觉",
+      "summary": "以实际窗口和内容容器为准，避免按显示器像素整体放大。",
+      "rules": [
+        "窗口与宽屏：1440设计基准；普通比例铺满至5K/HiDPI；只有超宽按21:9可用区域留白。",
+        "窄屏与重排：≤1100侧栏收为图标栏；≤900工作区上下排列；≤600首页入口单列。保留动作可达。",
+        "文本与截断：可操作标题不能被不可见热区遮挡。提示栏<640只显示标题；≥640两列单行省略。",
+        "键盘与焦点：图标提供可读名称；选中、展开状态有语义。浮层支持Escape，关闭后返回触发点；分隔条支持键盘。",
+        "减少动态效果：尊重prefers-reduced-motion，保留状态意义，直接切到终态；连续声纹停止波动。",
+        "对比度与缩放验收：灰色按信息重要性使用；必要内容不能只用极浅灰。检查200%缩放、长姓名和无障碍可读名称。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆现行 UI Kit",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "461"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#adaptation",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/library-content.js",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "adaptation-1",
+      "title": "窗口与宽屏",
+      "category": "视觉",
+      "summary": "1440设计基准；普通比例铺满至5K/HiDPI；只有超宽按21:9可用区域留白。",
+      "rules": [
+        "1440设计基准；普通比例铺满至5K/HiDPI；只有超宽按21:9可用区域留白。",
+        "5120×2880与2560×1440@2x均铺满；5120×1440按超宽规则居中。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 适配与可访问性",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "465"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#adaptation/adaptation-1",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "adaptation-2",
+      "title": "窄屏与重排",
+      "category": "视觉",
+      "summary": "≤1100侧栏收为图标栏；≤900工作区上下排列；≤600首页入口单列。保留动作可达。",
+      "rules": [
+        "≤1100侧栏收为图标栏；≤900工作区上下排列；≤600首页入口单列。保留动作可达。",
+        "手机宽度下聊天不能强撑420px，弹窗限制可用宽高并允许滚动。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 适配与可访问性",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "471"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#adaptation/adaptation-2",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "adaptation-3",
+      "title": "文本与截断",
+      "category": "视觉",
+      "summary": "可操作标题不能被不可见热区遮挡。提示栏<640只显示标题；≥640两列单行省略。",
+      "rules": [
+        "可操作标题不能被不可见热区遮挡。提示栏<640只显示标题；≥640两列单行省略。",
+        "窄提示栏中长风险标题自然换行；宽栏描述统一对齐。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 适配与可访问性",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "477"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#adaptation/adaptation-3",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "adaptation-4",
+      "title": "键盘与焦点",
+      "category": "视觉",
+      "summary": "图标提供可读名称；选中、展开状态有语义。浮层支持Escape，关闭后返回触发点；分隔条支持键盘。",
+      "rules": [
+        "图标提供可读名称；选中、展开状态有语义。浮层支持Escape，关闭后返回触发点；分隔条支持键盘。",
+        "键盘Tab聚焦提示栏收起按钮；方向键调整分栏，Home/End到边界。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 适配与可访问性",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "483"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#adaptation/adaptation-4",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "adaptation-5",
+      "title": "减少动态效果",
+      "category": "视觉",
+      "summary": "尊重prefers-reduced-motion，保留状态意义，直接切到终态；连续声纹停止波动。",
+      "rules": [
+        "尊重prefers-reduced-motion，保留状态意义，直接切到终态；连续声纹停止波动。",
+        "聊天仍会恢复高度，但不播放420ms动画；滚动边缘仍正确显示。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 适配与可访问性",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "489"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#adaptation/adaptation-5",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "adaptation-6",
+      "title": "对比度与缩放验收",
+      "category": "视觉",
+      "summary": "灰色按信息重要性使用；必要内容不能只用极浅灰。检查200%缩放、长姓名和无障碍可读名称。",
+      "rules": [
+        "灰色按信息重要性使用；必要内容不能只用极浅灰。检查200%缩放、长姓名和无障碍可读名称。",
+        "时间戳、禁用按钮与辅助提示要区分；颜色标签始终伴随分类文字。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 适配与可访问性",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "495"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#adaptation/adaptation-6",
+      "native": true,
+      "status": "建议规范",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "localization",
+      "title": "国际化与内容格式",
+      "category": "文案",
+      "summary": "会议内容可以多语言，界面规则必须保持可读、准确。",
+      "rules": [
+        "字体分配：中文MiSans，所有英文与数字Google Sans Flex；混合句按字符回退。默认行高140%、字距0。",
+        "原文与译文：会议记录保留原文/译文层级，译文为次要文本；说话人、时间戳与段落对应。",
+        "完整消息模板：新增多语言文案使用完整句子与命名变量，不拼接半句话；单复数、日期和单位按语言处理。",
+        "长文本与业务术语：预留德语长词、英文姓名和多位数字空间；保留IRIS、UIC 541-3等业务术语。",
+        "范围说明：当前翻译语言仅支持中文，录音工具栏显示静态“中文”标签，不显示箭头或切换入口。其他翻译语言支持后再开放选择。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆现行 UI Kit",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "504"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#localization",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/library-content.js",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "localization-1",
+      "title": "字体分配",
+      "category": "文案",
+      "summary": "中文MiSans，所有英文与数字Google Sans Flex；混合句按字符回退。默认行高140%、字距0。",
+      "rules": [
+        "中文MiSans，所有英文与数字Google Sans Flex；混合句按字符回退。默认行高140%、字距0。",
+        "“Nordlicht 年度框架 · 389 欧元”中英文和数字使用Google Sans Flex。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 国际化与内容格式",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "508"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#localization/localization-1",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "localization-2",
+      "title": "原文与译文",
+      "category": "文案",
+      "summary": "会议记录保留原文/译文层级，译文为次要文本；说话人、时间戳与段落对应。",
+      "rules": [
+        "会议记录保留原文/译文层级，译文为次要文本；说话人、时间戳与段落对应。",
+        "林晓的中文发言和下方英文翻译属于同一个发言条目。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 国际化与内容格式",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "514"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#localization/localization-2",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "localization-3",
+      "title": "完整消息模板",
+      "category": "文案",
+      "summary": "新增多语言文案使用完整句子与命名变量，不拼接半句话；单复数、日期和单位按语言处理。",
+      "rules": [
+        "新增多语言文案使用完整句子与命名变量，不拼接半句话；单复数、日期和单位按语言处理。",
+        "“已上传 {count} 份资料”作为完整模板；不要拼接“已上传”+数量+“份”。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 国际化与内容格式",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "520"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#localization/localization-3",
+      "native": true,
+      "status": "建议规范",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "localization-4",
+      "title": "长文本与业务术语",
+      "category": "文案",
+      "summary": "预留德语长词、英文姓名和多位数字空间；保留IRIS、UIC 541-3等业务术语。",
+      "rules": [
+        "预留德语长词、英文姓名和多位数字空间；保留IRIS、UIC 541-3等业务术语。",
+        "Dr. Anna Kowalski允许完整显示/合理换行；不要将认证名称缩写成不可辨识符号。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 国际化与内容格式",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "526"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#localization/localization-4",
+      "native": true,
+      "status": "建议规范",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "localization-5",
+      "title": "范围说明",
+      "category": "文案",
+      "summary": "当前翻译语言仅支持中文，录音工具栏显示静态“中文”标签，不显示箭头或切换入口。其他翻译语言支持后再开放选择。",
+      "rules": [
+        "当前翻译语言仅支持中文，录音工具栏显示静态“中文”标签，不显示箭头或切换入口。其他翻译语言支持后再开放选择。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 国际化与内容格式",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "532"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#localization/localization-5",
+      "native": true,
+      "status": "规划中",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "decisions",
+      "title": "设计决策速查",
+      "category": "业务模式",
+      "summary": "先确定用户任务，再选组件与反馈方式。",
+      "rules": [
+        "短提示还是弹窗？：无后续操作、不会阻断任务 → Toast；必须决定下一步 → Dialog。已有可见状态 → 不再叠加提示。",
+        "Tab还是筛选？：切换不同内容类型 → Tab；缩小同一集合 → 筛选。",
+        "原位展开还是浮层？：空间充足 → 原条目下展开；提示栏已最小化 → 独立Popover，不改变上下栏高度。",
+        "间距还是圆角？：间距负责布局与分组，圆角负责表面边缘。分别选择token，不能按“xl”猜数值。",
+        "统一设计基准：以议小豆统一设计规范为准，保持字体、颜色、间距与动效参数一致。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆现行 UI Kit",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "541"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#decisions",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/library-content.js",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "decisions-1",
+      "title": "短提示还是弹窗？",
+      "category": "业务模式",
+      "summary": "无后续操作、不会阻断任务 → Toast；必须决定下一步 → Dialog。已有可见状态 → 不再叠加提示。",
+      "rules": [
+        "无后续操作、不会阻断任务 → Toast；必须决定下一步 → Dialog。已有可见状态 → 不再叠加提示。",
+        "设备切换失败用Toast；结束录音用确认弹窗；暂停不弹Toast。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 设计决策速查",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "545"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#decisions/decisions-1",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "decisions-2",
+      "title": "Tab还是筛选？",
+      "category": "业务模式",
+      "summary": "切换不同内容类型 → Tab；缩小同一集合 → 筛选。",
+      "rules": [
+        "切换不同内容类型 → Tab；缩小同一集合 → 筛选。",
+        "提示/脑图/要点是Tab；风险/机会是筛选。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 设计决策速查",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "551"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#decisions/decisions-2",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "decisions-3",
+      "title": "原位展开还是浮层？",
+      "category": "业务模式",
+      "summary": "空间充足 → 原条目下展开；提示栏已最小化 → 独立Popover，不改变上下栏高度。",
+      "rules": [
+        "空间充足 → 原条目下展开；提示栏已最小化 → 独立Popover，不改变上下栏高度。",
+        "查看让步规则和06:54来源，不让整张聊天卡突然变矮。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 设计决策速查",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "557"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#decisions/decisions-3",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "decisions-4",
+      "title": "间距还是圆角？",
+      "category": "业务模式",
+      "summary": "间距负责布局与分组，圆角负责表面边缘。分别选择token，不能按“xl”猜数值。",
+      "rules": [
+        "间距负责布局与分组，圆角负责表面边缘。分别选择token，不能按“xl”猜数值。",
+        "小弹窗上、左、右 24px，底部 16px；“移动到”圆角 20px，新建谈判圆角 32px。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 设计决策速查",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "563"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#decisions/decisions-4",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "decisions-5",
+      "title": "统一设计基准",
+      "category": "业务模式",
+      "summary": "以议小豆统一设计规范为准，保持字体、颜色、间距与动效参数一致。",
+      "rules": [
+        "以议小豆统一设计规范为准，保持字体、颜色、间距与动效参数一致。",
+        "保留我们的MiSans/Google Sans Flex、实际6/10/12px间距和420ms工作区动效。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 设计决策速查",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "569"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#decisions/decisions-5",
+      "native": true,
+      "status": "现有规则",
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/library-articles.js"
+      ]
+    },
+    {
+      "id": "empty-states",
+      "title": "空状态",
+      "category": "反馈",
+      "summary": "说明当前状态和下一步，让没有数据的界面也有明确的方向",
+      "rules": [
+        "文案：当前状态，下一步行动：文本水平居中，仅用中文逗号连接，不使用句号，不添加重复标题或装饰性大图标",
+        "位置：居中 / 上方 1/3：以扣除标题、Tab、筛选和输入框后的可用空白区为准，高度 > 宽度 × 1.35 时整组内容中心在上方 1/3，其余在中央，紧凑菜单始终居中",
+        "字体与颜色：12px / 400 / 140% / 40% 黑：中文 MiSans，英文和数字 Google Sans Flex，字间距 0，行高由完整行框承担，不用底部 Padding 模拟",
+        "间距：文字与按钮 12px，左右安全留白 16px：内容最大宽 360px，文字自然换行，按钮内边距上下 6px、左右 16px，基础最小高 48px，紧凑容器 80px，有动作时至少 112px",
+        "圆角与边框：动作按钮 999px 圆角，1px / 12% 黑边框：空状态自身不增加卡片或边框，沿用所在容器的圆角，圆角与间距分别设置",
+        "状态区分：未登录 / 加载中 / 请求失败 / 无数据 / 无匹配：只在请求成功且集合为空时显示无数据，失败保留重试，加载和处理中说明等待，不编造进度或生成结果",
+        "操作入口：保留与当前状态对应的一个主要行动：Front 未登录页使用空状态中的登录入口，暂不重复显示顶部登录、注册，注册保留在登录弹窗内，关闭弹窗后焦点回到入口",
+        "更新与反馈：首次内容到达即退出空状态：调整面板或窗口尺寸后重算位置，已有内容不因加载而清空，暂停和静音通过 Icon 与必要的空态文案表达，不再重复弹 Toast"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆现行 UI Kit",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "3"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#empty-states",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/empty-state.css",
+        "projects/yixiaodou/library.js"
+      ]
+    },
+    {
+      "id": "empty-rule-1",
+      "title": "空状态 · 文案",
+      "category": "反馈",
+      "summary": "当前状态，下一步行动",
+      "rules": [
+        "当前状态，下一步行动",
+        "文本水平居中，仅用中文逗号连接，不使用句号，不添加重复标题或装饰性大图标"
+      ],
+      "tokens": [
+        {
+          "name": "文案",
+          "value": "当前状态，下一步行动",
+          "use": "文本水平居中，仅用中文逗号连接，不使用句号，不添加重复标题或装饰性大图标"
+        }
+      ],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 空状态完整参数",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "7"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#empty-states/empty-rule-1",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/empty-state.css",
+        "projects/yixiaodou/library-content.js"
+      ]
+    },
+    {
+      "id": "empty-rule-2",
+      "title": "空状态 · 位置",
+      "category": "反馈",
+      "summary": "居中 / 上方 1/3",
+      "rules": [
+        "居中 / 上方 1/3",
+        "以扣除标题、Tab、筛选和输入框后的可用空白区为准，高度 > 宽度 × 1.35 时整组内容中心在上方 1/3，其余在中央，紧凑菜单始终居中"
+      ],
+      "tokens": [
+        {
+          "name": "位置",
+          "value": "居中 / 上方 1/3",
+          "use": "以扣除标题、Tab、筛选和输入框后的可用空白区为准，高度 > 宽度 × 1.35 时整组内容中心在上方 1/3，其余在中央，紧凑菜单始终居中"
+        }
+      ],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 空状态完整参数",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "12"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#empty-states/empty-rule-2",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/empty-state.css",
+        "projects/yixiaodou/library-content.js"
+      ]
+    },
+    {
+      "id": "empty-rule-3",
+      "title": "空状态 · 字体与颜色",
+      "category": "反馈",
+      "summary": "12px / 400 / 140% / 40% 黑",
+      "rules": [
+        "12px / 400 / 140% / 40% 黑",
+        "中文 MiSans，英文和数字 Google Sans Flex，字间距 0，行高由完整行框承担，不用底部 Padding 模拟"
+      ],
+      "tokens": [
+        {
+          "name": "字体与颜色",
+          "value": "12px / 400 / 140% / 40% 黑",
+          "use": "中文 MiSans，英文和数字 Google Sans Flex，字间距 0，行高由完整行框承担，不用底部 Padding 模拟"
+        }
+      ],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 空状态完整参数",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "17"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#empty-states/empty-rule-3",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/empty-state.css",
+        "projects/yixiaodou/library-content.js"
+      ]
+    },
+    {
+      "id": "empty-rule-4",
+      "title": "空状态 · 间距",
+      "category": "反馈",
+      "summary": "文字与按钮 12px，左右安全留白 16px",
+      "rules": [
+        "文字与按钮 12px，左右安全留白 16px",
+        "内容最大宽 360px，文字自然换行，按钮内边距上下 6px、左右 16px，基础最小高 48px，紧凑容器 80px，有动作时至少 112px"
+      ],
+      "tokens": [
+        {
+          "name": "间距",
+          "value": "文字与按钮 12px，左右安全留白 16px",
+          "use": "内容最大宽 360px，文字自然换行，按钮内边距上下 6px、左右 16px，基础最小高 48px，紧凑容器 80px，有动作时至少 112px"
+        }
+      ],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 空状态完整参数",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "22"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#empty-states/empty-rule-4",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/empty-state.css",
+        "projects/yixiaodou/library-content.js"
+      ]
+    },
+    {
+      "id": "empty-rule-5",
+      "title": "空状态 · 圆角与边框",
+      "category": "反馈",
+      "summary": "动作按钮 999px 圆角，1px / 12% 黑边框",
+      "rules": [
+        "动作按钮 999px 圆角，1px / 12% 黑边框",
+        "空状态自身不增加卡片或边框，沿用所在容器的圆角，圆角与间距分别设置"
+      ],
+      "tokens": [
+        {
+          "name": "圆角与边框",
+          "value": "动作按钮 999px 圆角，1px / 12% 黑边框",
+          "use": "空状态自身不增加卡片或边框，沿用所在容器的圆角，圆角与间距分别设置"
+        }
+      ],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 空状态完整参数",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "27"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#empty-states/empty-rule-5",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/empty-state.css",
+        "projects/yixiaodou/library-content.js"
+      ]
+    },
+    {
+      "id": "empty-rule-6",
+      "title": "空状态 · 状态区分",
+      "category": "反馈",
+      "summary": "未登录 / 加载中 / 请求失败 / 无数据 / 无匹配",
+      "rules": [
+        "未登录 / 加载中 / 请求失败 / 无数据 / 无匹配",
+        "只在请求成功且集合为空时显示无数据，失败保留重试，加载和处理中说明等待，不编造进度或生成结果"
+      ],
+      "tokens": [
+        {
+          "name": "状态区分",
+          "value": "未登录 / 加载中 / 请求失败 / 无数据 / 无匹配",
+          "use": "只在请求成功且集合为空时显示无数据，失败保留重试，加载和处理中说明等待，不编造进度或生成结果"
+        }
+      ],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 空状态完整参数",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "32"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#empty-states/empty-rule-6",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/empty-state.css",
+        "projects/yixiaodou/library-content.js"
+      ]
+    },
+    {
+      "id": "empty-rule-7",
+      "title": "空状态 · 操作入口",
+      "category": "反馈",
+      "summary": "保留与当前状态对应的一个主要行动",
+      "rules": [
+        "保留与当前状态对应的一个主要行动",
+        "Front 未登录页使用空状态中的登录入口，暂不重复显示顶部登录、注册，注册保留在登录弹窗内，关闭弹窗后焦点回到入口"
+      ],
+      "tokens": [
+        {
+          "name": "操作入口",
+          "value": "保留与当前状态对应的一个主要行动",
+          "use": "Front 未登录页使用空状态中的登录入口，暂不重复显示顶部登录、注册，注册保留在登录弹窗内，关闭弹窗后焦点回到入口"
+        }
+      ],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 空状态完整参数",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "37"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#empty-states/empty-rule-7",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/empty-state.css",
+        "projects/yixiaodou/library-content.js"
+      ]
+    },
+    {
+      "id": "empty-rule-8",
+      "title": "空状态 · 更新与反馈",
+      "category": "反馈",
+      "summary": "首次内容到达即退出空状态",
+      "rules": [
+        "首次内容到达即退出空状态",
+        "调整面板或窗口尺寸后重算位置，已有内容不因加载而清空，暂停和静音通过 Icon 与必要的空态文案表达，不再重复弹 Toast"
+      ],
+      "tokens": [
+        {
+          "name": "更新与反馈",
+          "value": "首次内容到达即退出空状态",
+          "use": "调整面板或窗口尺寸后重算位置，已有内容不因加载而清空，暂停和静音通过 Icon 与必要的空态文案表达，不再重复弹 Toast"
+        }
+      ],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 空状态完整参数",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": "42"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#empty-states/empty-rule-8",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/empty-state.css",
+        "projects/yixiaodou/library-content.js"
+      ]
+    },
+    {
+      "id": "empty-states-1",
+      "title": "先区分状态",
+      "category": "反馈",
+      "summary": "请求成功但列表为空，才显示无数据。正在加载和加载失败使用各自的文案，不以空列表掩盖失败。",
+      "rules": [
+        "请求成功但列表为空，才显示无数据。正在加载和加载失败使用各自的文案，不以空列表掩盖失败。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆原生空状态示例",
+        "path": "projects/yixiaodou/library.js",
+        "lines": "11"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#empty-states/empty-states-1",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/library-articles.js",
+        "projects/yixiaodou/empty-state.css"
+      ]
+    },
+    {
+      "id": "empty-states-2",
+      "title": "一个有用的下一步",
+      "category": "反馈",
+      "summary": "保留与当前状态直接相关的一个操作。不需要操作时，只展示简短状态。",
+      "rules": [
+        "保留与当前状态直接相关的一个操作。不需要操作时，只展示简短状态。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆原生空状态示例",
+        "path": "projects/yixiaodou/library.js",
+        "lines": "11"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#empty-states/empty-states-2",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/library-articles.js",
+        "projects/yixiaodou/empty-state.css"
+      ]
+    },
+    {
+      "id": "empty-states-3",
+      "title": "位置与留白",
+      "category": "反馈",
+      "summary": "以标题、Tab、筛选和输入框之外的可用空间为准。普通容器居中，高度大于宽度 1.35 倍的空白区靠上方三分之一。",
+      "rules": [
+        "以标题、Tab、筛选和输入框之外的可用空间为准。普通容器居中，高度大于宽度 1.35 倍的空白区靠上方三分之一。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆原生空状态示例",
+        "path": "projects/yixiaodou/library.js",
+        "lines": "11"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#empty-states/empty-states-3",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/library-articles.js",
+        "projects/yixiaodou/empty-state.css"
+      ]
+    },
+    {
+      "id": "empty-states-4",
+      "title": "文字与动作样式",
+      "category": "反馈",
+      "summary": "12px Regular、140% 行高、40% 黑色。文字与按钮相隔12px，左右至少16px。",
+      "rules": [
+        "12px Regular、140% 行高、40% 黑色。文字与按钮相隔12px，左右至少16px。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆原生空状态示例",
+        "path": "projects/yixiaodou/library.js",
+        "lines": "11"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#empty-states/empty-states-4",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/library-articles.js",
+        "projects/yixiaodou/empty-state.css"
+      ]
+    },
+    {
+      "id": "empty-states-5",
+      "title": "有内容后及时退出",
+      "category": "反馈",
+      "summary": "第一条内容到达后撤下空状态。已有内容不因后台刷新而清空。",
+      "rules": [
+        "第一条内容到达后撤下空状态。已有内容不因后台刷新而清空。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆原生空状态示例",
+        "path": "projects/yixiaodou/library.js",
+        "lines": "11"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#empty-states/empty-states-5",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/library-articles.js",
+        "projects/yixiaodou/empty-state.css"
+      ]
+    },
+    {
+      "id": "motion",
+      "title": "动效与交互",
+      "category": "动效",
+      "summary": "保留原有13个可运行实例、重置、分类与代码复制。",
+      "rules": [
+        "按钮状态：悬浮、按下、提交中与不可用状态。",
+        "输入与字数：输入项目名，字数同步更新，最多 15 字。",
+        "文档切换：切换材料汇总与会议记录，标签宽度保持稳定。",
+        "密码错误反馈：提交后提示密码错误，修改输入即可清除。",
+        "短滚动条：滚轮、拖动与键盘控制同一阅读区域。",
+        "侧栏收起与展开：释放的空间交给右侧，维持工作区的位置关系。",
+        "提示收起与建议展开：顶部固定，列表向上收起；点击建议查看详情。",
+        "脑图层级收缩：二级内容逐步收起，主要节点的关系保持连续。",
+        "要点连续收缩：拖动下沿调整高度，说明和旧条目随空间连续收起。",
+        "聊天拖拽与发送恢复：底部固定，拖动上沿调整高度；收起后发送消息恢复默认高度。",
+        "对话气泡弹性生长：用户气泡弹入，思考文字流动，回复随文字浮现平滑长高。",
+        "录音波形、暂停与静音：波形同步起伏，暂停冻结；静音时收平为一排圆点。",
+        "阅读边缘渐变：随实际滚动边界显示上下遮挡，告诉人还有内容。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆现行 UI Kit",
+        "path": "projects/yixiaodou/library-content.js",
+        "lines": ""
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#motion",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/library-motion-demos.js"
+      ]
+    },
+    {
+      "id": "motion-buttons",
+      "title": "按钮状态",
+      "category": "动效",
+      "summary": "悬浮、按下、提交中与不可用状态。",
+      "rules": [
+        "悬浮、按下、提交中与不可用状态。",
+        "默认 → 提交中 → 恢复",
+        "按钮尺寸保持不变。"
+      ],
+      "tokens": [
+        {
+          "name": "时长",
+          "value": "160ms",
+          "use": "按钮状态"
+        },
+        {
+          "name": "曲线 / 驱动",
+          "value": "ease-in-out",
+          "use": "按钮尺寸保持不变。"
+        }
+      ],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 原生交互示例",
+        "path": "projects/yixiaodou/library-interaction-demos.js",
+        "lines": "1"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#motion/buttons",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/demos/buttons.html",
+        "projects/yixiaodou/library-interaction-demos.js"
+      ]
+    },
+    {
+      "id": "motion-input",
+      "title": "输入与字数",
+      "category": "动效",
+      "summary": "输入项目名，字数同步更新，最多 15 字。",
+      "rules": [
+        "输入项目名，字数同步更新，最多 15 字。",
+        "输入 → 达到上限 → 修改",
+        "字数占位固定。"
+      ],
+      "tokens": [
+        {
+          "name": "时长",
+          "value": "即时",
+          "use": "输入与字数"
+        },
+        {
+          "name": "曲线 / 驱动",
+          "value": "none",
+          "use": "字数占位固定。"
+        }
+      ],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 原生交互示例",
+        "path": "projects/yixiaodou/library-interaction-demos.js",
+        "lines": "1"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#motion/input",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/demos/input.html",
+        "projects/yixiaodou/library-interaction-demos.js"
+      ]
+    },
+    {
+      "id": "motion-tabs",
+      "title": "文档切换",
+      "category": "动效",
+      "summary": "切换材料汇总与会议记录，标签宽度保持稳定。",
+      "rules": [
+        "切换材料汇总与会议记录，标签宽度保持稳定。",
+        "材料汇总 → 会议记录",
+        "字距、标签位置与正文起点保持不变。"
+      ],
+      "tokens": [
+        {
+          "name": "时长",
+          "value": "160ms",
+          "use": "文档切换"
+        },
+        {
+          "name": "曲线 / 驱动",
+          "value": "ease-in-out",
+          "use": "字距、标签位置与正文起点保持不变。"
+        }
+      ],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 原生交互示例",
+        "path": "projects/yixiaodou/library-interaction-demos.js",
+        "lines": "1"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#motion/tabs",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/demos/tabs.html",
+        "projects/yixiaodou/library-interaction-demos.js"
+      ]
+    },
+    {
+      "id": "motion-password-error",
+      "title": "密码错误反馈",
+      "category": "动效",
+      "summary": "提交后提示密码错误，修改输入即可清除。",
+      "rules": [
+        "提交后提示密码错误，修改输入即可清除。",
+        "提交 → 错误与抖动 → 再次输入",
+        "保留输入值和字段位置。"
+      ],
+      "tokens": [
+        {
+          "name": "时长",
+          "value": "320ms",
+          "use": "密码错误反馈"
+        },
+        {
+          "name": "曲线 / 驱动",
+          "value": "ease-in-out",
+          "use": "保留输入值和字段位置。"
+        }
+      ],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 原生交互示例",
+        "path": "projects/yixiaodou/ui-auth.js",
+        "lines": "1"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#motion/password-error",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/demos/password-error.html",
+        "projects/yixiaodou/ui-auth.js"
+      ]
+    },
+    {
+      "id": "motion-scrollbar",
+      "title": "短滚动条",
+      "category": "动效",
+      "summary": "滚轮、拖动与键盘控制同一阅读区域。",
+      "rules": [
+        "滚轮、拖动与键盘控制同一阅读区域。",
+        "滚动 → 拖动 → Home / End",
+        "4px 可见宽度与 12px 操作热区。"
+      ],
+      "tokens": [
+        {
+          "name": "时长",
+          "value": "即时",
+          "use": "短滚动条"
+        },
+        {
+          "name": "曲线 / 驱动",
+          "value": "none",
+          "use": "4px 可见宽度与 12px 操作热区。"
+        }
+      ],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 原生交互示例",
+        "path": "projects/yixiaodou/transcript-scrollbar.js",
+        "lines": "1"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#motion/scrollbar",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/demos/scrollbar.html",
+        "projects/yixiaodou/transcript-scrollbar.js"
+      ]
+    },
+    {
+      "id": "motion-sidebar",
+      "title": "侧栏收起与展开",
+      "category": "动效",
+      "summary": "释放的空间交给右侧，维持工作区的位置关系。",
+      "rules": [
+        "释放的空间交给右侧，维持工作区的位置关系。",
+        "展开侧栏 → 收起 → 再展开",
+        "导航与当前项目保留；隐藏文字不占多余空间。"
+      ],
+      "tokens": [
+        {
+          "name": "时长",
+          "value": "240ms",
+          "use": "侧栏收起与展开"
+        },
+        {
+          "name": "曲线 / 驱动",
+          "value": "ease-in-out",
+          "use": "导航与当前项目保留；隐藏文字不占多余空间。"
+        }
+      ],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 原生交互示例",
+        "path": "projects/yixiaodou/library-motion-demos.js",
+        "lines": "1"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#motion/sidebar",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/demos/sidebar.html",
+        "projects/yixiaodou/library-motion-demos.js"
+      ]
+    },
+    {
+      "id": "motion-hints",
+      "title": "提示收起与建议展开",
+      "category": "动效",
+      "summary": "顶部固定，列表向上收起；点击建议查看详情。",
+      "rules": [
+        "顶部固定，列表向上收起；点击建议查看详情。",
+        "展开建议 → 收起列表 → 单条浮层",
+        "同一组文字节点；不缩放标题、不重排条目。"
+      ],
+      "tokens": [
+        {
+          "name": "时长",
+          "value": "420ms",
+          "use": "提示收起与建议展开"
+        },
+        {
+          "name": "曲线 / 驱动",
+          "value": "ease-in-out",
+          "use": "同一组文字节点；不缩放标题、不重排条目。"
+        }
+      ],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 原生交互示例",
+        "path": "projects/yixiaodou/library-layout-demos.js",
+        "lines": "1"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#motion/hints",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/demos/hints.html",
+        "projects/yixiaodou/library-layout-demos.js"
+      ]
+    },
+    {
+      "id": "motion-mind",
+      "title": "脑图层级收缩",
+      "category": "动效",
+      "summary": "二级内容逐步收起，主要节点的关系保持连续。",
+      "rules": [
+        "二级内容逐步收起，主要节点的关系保持连续。",
+        "完整脑图 → 主节点状态 → 恢复",
+        "首个主节点位置稳定，结构化数据持续保留。"
+      ],
+      "tokens": [
+        {
+          "name": "时长",
+          "value": "420ms",
+          "use": "脑图层级收缩"
+        },
+        {
+          "name": "曲线 / 驱动",
+          "value": "height-driven",
+          "use": "首个主节点位置稳定，结构化数据持续保留。"
+        }
+      ],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 原生交互示例",
+        "path": "projects/yixiaodou/library-motion-demos.js",
+        "lines": "1"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#motion/mind",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/demos/mind.html",
+        "projects/yixiaodou/library-motion-demos.js"
+      ]
+    },
+    {
+      "id": "motion-points",
+      "title": "要点连续收缩",
+      "category": "动效",
+      "summary": "拖动下沿调整高度，说明和旧条目随空间连续收起。",
+      "rules": [
+        "拖动下沿调整高度，说明和旧条目随空间连续收起。",
+        "拖动下沿 → 说明淡出 → 保留最新要点",
+        "最新条目的时间、圆点、标题和背景保持同一身份。"
+      ],
+      "tokens": [
+        {
+          "name": "时长",
+          "value": "随拖动",
+          "use": "要点连续收缩"
+        },
+        {
+          "name": "曲线 / 驱动",
+          "value": "height-driven",
+          "use": "最新条目的时间、圆点、标题和背景保持同一身份。"
+        }
+      ],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 原生交互示例",
+        "path": "projects/yixiaodou/notes-motion.js",
+        "lines": "1"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#motion/points",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/demos/points.html",
+        "projects/yixiaodou/notes-motion.js"
+      ]
+    },
+    {
+      "id": "motion-chat",
+      "title": "聊天拖拽与发送恢复",
+      "category": "动效",
+      "summary": "底部固定，拖动上沿调整高度；收起后发送消息恢复默认高度。",
+      "rules": [
+        "底部固定，拖动上沿调整高度；收起后发送消息恢复默认高度。",
+        "向下拖动 → 发送问题 → 恢复高度",
+        "只有成功提交才展开，保留焦点、草稿规则和上下文。"
+      ],
+      "tokens": [
+        {
+          "name": "时长",
+          "value": "420ms",
+          "use": "聊天拖拽与发送恢复"
+        },
+        {
+          "name": "曲线 / 驱动",
+          "value": "ease-in-out",
+          "use": "只有成功提交才展开，保留焦点、草稿规则和上下文。"
+        }
+      ],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 原生交互示例",
+        "path": "projects/yixiaodou/library-chat-demos.js",
+        "lines": "1"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#motion/chat",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/demos/chat.html",
+        "projects/yixiaodou/library-chat-demos.js"
+      ]
+    },
+    {
+      "id": "motion-bubble",
+      "title": "对话气泡弹性生长",
+      "category": "动效",
+      "summary": "用户气泡弹入，思考文字流动，回复随文字浮现平滑长高。",
+      "rules": [
+        "用户气泡弹入，思考文字流动，回复随文字浮现平滑长高。",
+        "发送消息 → 思考 → 回复展开",
+        "文字与气泡共用同一组弹性变化。"
+      ],
+      "tokens": [
+        {
+          "name": "时长",
+          "value": "spring",
+          "use": "对话气泡弹性生长"
+        },
+        {
+          "name": "曲线 / 驱动",
+          "value": "spring",
+          "use": "文字与气泡共用同一组弹性变化。"
+        }
+      ],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 原生交互示例",
+        "path": "projects/yixiaodou/library-chat-runtime.js",
+        "lines": "1"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#motion/bubble",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/demos/bubble.html",
+        "projects/yixiaodou/library-chat-runtime.js"
+      ]
+    },
+    {
+      "id": "motion-recording",
+      "title": "录音波形、暂停与静音",
+      "category": "动效",
+      "summary": "波形同步起伏，暂停冻结；静音时收平为一排圆点。",
+      "rules": [
+        "波形同步起伏，暂停冻结；静音时收平为一排圆点。",
+        "录音 → 暂停 → 继续 → 静音",
+        "保留20/24px尺寸与统一绿色，时钟与相位一致。"
+      ],
+      "tokens": [
+        {
+          "name": "时长",
+          "value": "720ms",
+          "use": "录音波形、暂停与静音"
+        },
+        {
+          "name": "曲线 / 驱动",
+          "value": "shared timeline",
+          "use": "保留20/24px尺寸与统一绿色，时钟与相位一致。"
+        }
+      ],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 原生交互示例",
+        "path": "projects/yixiaodou/recording-wave.js",
+        "lines": "1"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#motion/recording",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/demos/recording.html",
+        "projects/yixiaodou/recording-wave.js"
+      ]
+    },
+    {
+      "id": "motion-reading",
+      "title": "阅读边缘渐变",
+      "category": "动效",
+      "summary": "随实际滚动边界显示上下遮挡，告诉人还有内容。",
+      "rules": [
+        "随实际滚动边界显示上下遮挡，告诉人还有内容。",
+        "顶部 → 中间 → 底部",
+        "固定抬头不遮挡，渐变不拦截操作。"
+      ],
+      "tokens": [
+        {
+          "name": "时长",
+          "value": "160ms",
+          "use": "阅读边缘渐变"
+        },
+        {
+          "name": "曲线 / 驱动",
+          "value": "ease-in-out",
+          "use": "固定抬头不遮挡，渐变不拦截操作。"
+        }
+      ],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆 · 原生交互示例",
+        "path": "projects/yixiaodou/library-motion-demos.js",
+        "lines": "1"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#motion/reading",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/demos/reading.html",
+        "projects/yixiaodou/library-motion-demos.js"
+      ]
+    },
+    {
+      "id": "inventory",
+      "title": "资源清单",
+      "category": "视觉",
+      "summary": "基础组件、字体、图标与交互模块清单。",
+      "rules": [
+        "按钮、输入、Tab、登录、图标、头像、导航、发言人、提示、录音控件。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆原生资源清单",
+        "path": "projects/yixiaodou/ui-kit.html",
+        "lines": "21–23"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#inventory",
+      "native": true,
+      "codeFiles": [
+        "projects/yixiaodou/ui-system.css",
+        "projects/yixiaodou/ui-icons.js"
+      ]
+    },
+    {
+      "id": "updates",
+      "title": "近期更新",
+      "category": "业务模式",
+      "summary": "视觉基础、工作区与弹窗、交互实例的现行版本记录。",
+      "rules": [
+        "保留原2026-12-03版本记录，未将新站迁移日期写成产品设计更新时间。"
+      ],
+      "tokens": [],
+      "states": [],
+      "usage": {
+        "when": "",
+        "avoid": ""
+      },
+      "source": {
+        "label": "议小豆原生更新记录",
+        "path": "projects/yixiaodou/library.js",
+        "lines": "19"
+      },
+      "demo": "projects/yixiaodou/ui-kit.html?embed=1#updates",
+      "native": true
+    }
+  ]
+}

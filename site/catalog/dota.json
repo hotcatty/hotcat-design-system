@@ -1,0 +1,536 @@
+{
+  "id": "dota",
+  "title": "Dota 2 键位管理",
+  "subtitle": "暖灰轻工具 · 方案、文件状态与恢复路径",
+  "color": "#3B6D11",
+  "source": {
+    "label": "dota2-keybind-manager / index.html",
+    "revision": "2026-12-04 本地源码快照；index.html 使用内联脚本，未引用旁边的 app.js，以实际入口为准"
+  },
+  "entries": [
+    {
+      "id": "visual",
+      "title": "暖灰背景与紧凑按钮层级",
+      "category": "视觉",
+      "summary": "低饱和底色让文件信息占主导，动作颜色只表达用途。",
+      "rules": [
+        "入口页底色#F5F4F0，主文字#2C2C2A，白卡配0.5px #D3D1C7边框和12px圆角。",
+        "常规按钮12px/500、7px圆角、6px 10px内边距；hover仅改变背景和边框，过渡120ms。",
+        "黑色用于保存/主要入口，深绿用于应用，危险按钮保持白底红字。",
+        "本例焦点环和窄屏重排为可操作示例补充，不代表原桌面布局已完成移动适配。"
+      ],
+      "tokens": [
+        {
+          "name": "surface",
+          "value": "#F5F4F0",
+          "use": "页面"
+        },
+        {
+          "name": "ink",
+          "value": "#2C2C2A",
+          "use": "主文字与主按钮"
+        },
+        {
+          "name": "apply",
+          "value": "#3B6D11",
+          "use": "应用动作"
+        },
+        {
+          "name": "danger",
+          "value": "#C0392B",
+          "use": "删除"
+        },
+        {
+          "name": "border",
+          "value": "0.5px #D3D1C7",
+          "use": "容器与按钮"
+        }
+      ],
+      "states": [
+        {
+          "name": "常规",
+          "trigger": "初始",
+          "visual": "白色次要按钮",
+          "behavior": "保持低干扰"
+        },
+        {
+          "name": "应用",
+          "trigger": "点绿色按钮",
+          "visual": "绿底白字",
+          "behavior": "仅模拟操作"
+        },
+        {
+          "name": "禁用",
+          "trigger": "勾选禁用",
+          "visual": "0.5透明度",
+          "behavior": "不响应动作"
+        }
+      ],
+      "usage": {
+        "when": "改键方案的轻量桌面工具。",
+        "avoid": "不要将危险动作也做成绿色，也不要引入与任务无关的品牌渐变。"
+      },
+      "source": {
+        "label": "dota2-keybind-manager / index.html",
+        "path": "index.html",
+        "lines": "10–99, 325–334"
+      },
+      "demo": "labs/dota/visual.html"
+    },
+    {
+      "id": "navigation",
+      "title": "方案列表与详情的同一选择状态",
+      "category": "导航",
+      "summary": "当前方案在侧栏和详情同步，备份保持独立分组。",
+      "rules": [
+        "原侧栏宽260px、白底细右边框，方案区独立滚动；详情最大宽660px。",
+        "方案名称13px/500，备注与更新时间11px；长内容省略，不挤压详情。",
+        "选中项背景#F0EFE9、边框#D3D1C7；空列表给出添加入口解释。",
+        "原页面用div点击，本例改为按钮并补充aria-current；窄屏上下布局是演示补充。"
+      ],
+      "tokens": [
+        {
+          "name": "sidebar",
+          "value": "260px",
+          "use": "桌面列表宽"
+        },
+        {
+          "name": "selected",
+          "value": "#F0EFE9",
+          "use": "选中背景"
+        },
+        {
+          "name": "scheme radius",
+          "value": "8px",
+          "use": "选中形状"
+        },
+        {
+          "name": "detail max",
+          "value": "660px",
+          "use": "详情阅读宽度"
+        }
+      ],
+      "states": [
+        {
+          "name": "无方案",
+          "trigger": "切换空列表",
+          "visual": "没有方案与添加解释",
+          "behavior": "不保留过期详情"
+        },
+        {
+          "name": "有方案",
+          "trigger": "注入匿名数据",
+          "visual": "显示名称与备注",
+          "behavior": "可逐项选择"
+        },
+        {
+          "name": "选中",
+          "trigger": "点击方案",
+          "visual": "列表高亮、详情同步",
+          "behavior": "一次仅一个当前项"
+        }
+      ],
+      "usage": {
+        "when": "名称驱动的本地配置列表。",
+        "avoid": "不要让侧栏高亮和详情对象不一致。"
+      },
+      "source": {
+        "label": "dota2-keybind-manager / index.html",
+        "path": "index.html",
+        "lines": "20–30, 102–146, 790–848, 854–883"
+      },
+      "demo": "labs/dota/navigation.html"
+    },
+    {
+      "id": "capability",
+      "title": "能力不可用时解释入口限制",
+      "category": "反馈",
+      "summary": "检测实际能力后改变入口，让用户理解为什么不能继续。",
+      "rules": [
+        "实际入口检测window.showDirectoryPicker；不支持时显示提示，读取按钮改为“需要 Chrome / Edge”并禁用。",
+        "旁边app.js存在“手动输入方案”降级逻辑，但index.html没有加载它；不能声称入口已实现该降级。",
+        "原入口也有测试通道，本例借此展示匿名演示数据，不需要真实游戏账户。",
+        "规范以能力检测为准，不把历史文案中的浏览器版本当作本次兼容性验证。"
+      ],
+      "tokens": [
+        {
+          "name": "warning surface",
+          "value": "#FAEEDA",
+          "use": "能力限制提示"
+        },
+        {
+          "name": "warning border",
+          "value": "#FAC775",
+          "use": "提示边框"
+        },
+        {
+          "name": "warning text",
+          "value": "#854F0B",
+          "use": "提示文字"
+        },
+        {
+          "name": "disabled opacity",
+          "value": "0.5",
+          "use": "不可用入口"
+        }
+      ],
+      "states": [
+        {
+          "name": "支持",
+          "trigger": "控制开关开启",
+          "visual": "读取入口可用",
+          "behavior": "仅执行模拟"
+        },
+        {
+          "name": "不支持",
+          "trigger": "控制开关关闭",
+          "visual": "警告出现、入口禁用",
+          "behavior": "不假装能够读目录"
+        },
+        {
+          "name": "测试通道",
+          "trigger": "点加载示例",
+          "visual": "示例说明出现",
+          "behavior": "无账户要求"
+        }
+      ],
+      "usage": {
+        "when": "依赖浏览器能力的本地工具。",
+        "avoid": "不要混用未接入脚本的降级行为，也不要仅凭浏览器名称认定能力可用。"
+      },
+      "source": {
+        "label": "dota2-keybind-manager / index.html",
+        "path": "index.html",
+        "lines": "751, 907–927；app.js 291–317（未被入口引用）"
+      },
+      "demo": "labs/dota/capability.html"
+    },
+    {
+      "id": "save",
+      "title": "命名必填、备注可选的保存弹层",
+      "category": "输入",
+      "summary": "先完成读取，再由用户命名；保存后返回明确的方案。",
+      "rules": [
+        "新建弹层标题可说明内容来源，名称必填，备注标注可选；名称空白时保留弹层并提示。",
+        "标准弹层最大480px，保存弹层宽版600px，24px内边距；遮罩黑35%。",
+        "打开后50ms聚焦名称输入；取消或点击遮罩关闭并丢弃待保存内容。",
+        "本例使用原生dialog补充键盘焦点管理，输入只进入内存，不调用原程序存储。"
+      ],
+      "tokens": [
+        {
+          "name": "modal width",
+          "value": "480px / wide 600px",
+          "use": "编辑/保存弹层"
+        },
+        {
+          "name": "modal radius",
+          "value": "12px",
+          "use": "圆角"
+        },
+        {
+          "name": "backdrop",
+          "value": "rgba(0,0,0,.35)",
+          "use": "遮罩"
+        },
+        {
+          "name": "field padding",
+          "value": "8px 10px",
+          "use": "输入"
+        }
+      ],
+      "states": [
+        {
+          "name": "填写",
+          "trigger": "点新建",
+          "visual": "名称聚焦、备注可选",
+          "behavior": "等待用户命名"
+        },
+        {
+          "name": "缺少名称",
+          "trigger": "空白保存",
+          "visual": "保持弹层并给文字提示",
+          "behavior": "不产生方案"
+        },
+        {
+          "name": "取消",
+          "trigger": "取消/遮罩",
+          "visual": "弹层关闭",
+          "behavior": "不保存草稿"
+        },
+        {
+          "name": "成功",
+          "trigger": "有效名称保存",
+          "visual": "详情名称同步",
+          "behavior": "显示保存反馈"
+        }
+      ],
+      "usage": {
+        "when": "从文件读入或复制后需要用户确认归属的配置。",
+        "avoid": "不要把文件被读取等同于用户已经保存。"
+      },
+      "source": {
+        "label": "dota2-keybind-manager / index.html",
+        "path": "index.html",
+        "lines": "435–483, 678–705, 1046–1101"
+      },
+      "demo": "labs/dota/save.html"
+    },
+    {
+      "id": "content",
+      "title": "按需展开的文件内容编辑",
+      "category": "输入",
+      "summary": "默认先看到方案说明，原始文本是次级视图。",
+      "rules": [
+        "内容区默认折叠，点击“查看文件内容”后展开；箭头旋转200ms，分隔线随展开出现。",
+        "文本区域为12px等宽字体、1.6行高、220px最小高度、#F9F8F5背景。",
+        "保存内容会更新方案时间、重新渲染列表和详情，并提示“文件内容已保存”。",
+        "本例新增已保存字节与未保存状态说明，属于演示补充；实际写入游戏需另一个动作。"
+      ],
+      "tokens": [
+        {
+          "name": "content min-height",
+          "value": "220px",
+          "use": "原始文本编辑区"
+        },
+        {
+          "name": "code text",
+          "value": "12px / 1.6 monospace",
+          "use": "配置阅读"
+        },
+        {
+          "name": "code background",
+          "value": "#F9F8F5",
+          "use": "编辑表面"
+        },
+        {
+          "name": "toggle transition",
+          "value": "200ms",
+          "use": "箭头旋转"
+        }
+      ],
+      "states": [
+        {
+          "name": "折叠",
+          "trigger": "初始",
+          "visual": "仅显示展开标题",
+          "behavior": "降低信息密度"
+        },
+        {
+          "name": "编辑",
+          "trigger": "展开并修改",
+          "visual": "文本保留",
+          "behavior": "不自动保存"
+        },
+        {
+          "name": "保存",
+          "trigger": "点保存修改",
+          "visual": "更新字节数和反馈",
+          "behavior": "只改变内存示例"
+        }
+      ],
+      "usage": {
+        "when": "用户偶尔需要检查原始文件内容时。",
+        "avoid": "不要让折叠动作隐式保存，也不要把方案库保存称为写入游戏。"
+      },
+      "source": {
+        "label": "dota2-keybind-manager / index.html",
+        "path": "index.html",
+        "lines": "367–432, 666–677, 885–905"
+      },
+      "demo": "labs/dota/content.html"
+    },
+    {
+      "id": "backup",
+      "title": "写入前备份与阶段反馈",
+      "category": "业务模式",
+      "summary": "把旧内容和新方案分开，写入结果要明确到步骤。",
+      "rules": [
+        "index.html的流程先尝试读取并保存旧内容为backup，再写入新方案；备份列表按时间倒序。",
+        "源码备份异常会记录警告后继续写入，这是实际限制，不能声称已保障“备份失败必停止”。",
+        "本规范演示增加明确确认和备份失败即停止，作为建议补充；全部读写仅模拟内存。",
+        "入口页目前只对user类型显示应用，backup详情不提供恢复按钮；旁边app.js的恢复分支不能当作已接入行为。"
+      ],
+      "tokens": [
+        {
+          "name": "backup separation",
+          "value": "type: backup",
+          "use": "独立备份组"
+        },
+        {
+          "name": "apply button",
+          "value": "#3B6D11",
+          "use": "写入动作"
+        },
+        {
+          "name": "backup ordering",
+          "value": "reverse chronological",
+          "use": "新记录优先"
+        },
+        {
+          "name": "suggested failure policy",
+          "value": "stop before write",
+          "use": "本次演示补充"
+        }
+      ],
+      "states": [
+        {
+          "name": "待确认",
+          "trigger": "点模拟应用",
+          "visual": "确认目标与影响",
+          "behavior": "可取消"
+        },
+        {
+          "name": "备份失败",
+          "trigger": "模拟失败",
+          "visual": "停止并说明未写入",
+          "behavior": "旧内容保留"
+        },
+        {
+          "name": "写入失败",
+          "trigger": "模拟写入失败",
+          "visual": "说明已有备份",
+          "behavior": "不报应用成功"
+        },
+        {
+          "name": "完成",
+          "trigger": "两步完成",
+          "visual": "新内容与备份同时可查",
+          "behavior": "仍仅内存"
+        }
+      ],
+      "usage": {
+        "when": "有覆盖风险的本地配置操作。",
+        "avoid": "不要把尝试备份描述成保证备份成功，也不要展示未接入的恢复动作。"
+      },
+      "source": {
+        "label": "dota2-keybind-manager / index.html",
+        "path": "index.html",
+        "lines": "875–883, 977–1042；app.js 73–78（未被入口引用）"
+      },
+      "demo": "labs/dota/backup.html"
+    },
+    {
+      "id": "delete",
+      "title": "删除说明对象、范围和后果",
+      "category": "操作",
+      "summary": "确认文案带上方案名称，删除后不留下失效详情。",
+      "rules": [
+        "入口按对象类型显示“删除方案”或“删除备份”，确认中包含类型和名称，并说明不可撤销。",
+        "取消时保持选中对象和内容；确认后删除该对象、清空selectedId并回到欢迎状态。",
+        "删除影响工具保存的方案库，源码没有在此动作中删除真实游戏配置文件。",
+        "本例用HTML dialog说明浏览器confirm的内容，增加可访问的焦点行为；删除仅作用内存。"
+      ],
+      "tokens": [
+        {
+          "name": "danger ink",
+          "value": "#C0392B",
+          "use": "危险动作"
+        },
+        {
+          "name": "danger border",
+          "value": "#E8B4B0",
+          "use": "低强度危险边界"
+        },
+        {
+          "name": "confirmation scope",
+          "value": "object type + name",
+          "use": "确认对象"
+        }
+      ],
+      "states": [
+        {
+          "name": "确认前",
+          "trigger": "点删除",
+          "visual": "明确对象与不可撤销",
+          "behavior": "仍可取消"
+        },
+        {
+          "name": "取消",
+          "trigger": "取消按钮",
+          "visual": "详情保留",
+          "behavior": "不删除"
+        },
+        {
+          "name": "删除后",
+          "trigger": "确认",
+          "visual": "欢迎/空状态",
+          "behavior": "不显示旧详情"
+        }
+      ],
+      "usage": {
+        "when": "方案库和备份库中的明确对象删除。",
+        "avoid": "不要把删除库记录写成删除游戏配置，或隐藏不可撤销后果。"
+      },
+      "source": {
+        "label": "dota2-keybind-manager / index.html",
+        "path": "index.html",
+        "lines": "84–90, 881–883, 1141–1154"
+      },
+      "demo": "labs/dota/delete.html"
+    },
+    {
+      "id": "toast",
+      "title": "结果反馈说明动作和下一步",
+      "category": "反馈",
+      "summary": "成功、失败与普通结果分别编码，文字保持可理解。",
+      "rules": [
+        "实际入口Toast位于底部24px，多个提示纵向堆叠、间距6px，不遮住主要内容。",
+        "13px/500、9px 18px内边距、8px圆角；进入200ms，由下方8px淡入。",
+        "停留2200ms后300ms淡出、350ms移除；旁边未接入app.js是2400ms单Toast，不能混用。",
+        "成功写入的真实文案提醒重启游戏；本示例明确“模拟”，失败反馈保留动作阶段。"
+      ],
+      "tokens": [
+        {
+          "name": "toast position",
+          "value": "bottom 24px",
+          "use": "底部反馈"
+        },
+        {
+          "name": "toast lifetime",
+          "value": "2200ms + fade 300ms",
+          "use": "实际入口时序"
+        },
+        {
+          "name": "toast enter",
+          "value": "200ms / translateY(8px)",
+          "use": "进入"
+        },
+        {
+          "name": "success/error",
+          "value": "#3B6D11 / #C0392B",
+          "use": "结果语义"
+        }
+      ],
+      "states": [
+        {
+          "name": "普通",
+          "trigger": "点保存反馈",
+          "visual": "深灰提示",
+          "behavior": "说明库内保存"
+        },
+        {
+          "name": "成功",
+          "trigger": "模拟写入成功",
+          "visual": "绿色提示",
+          "behavior": "说明模拟及下一步"
+        },
+        {
+          "name": "失败",
+          "trigger": "模拟写入失败",
+          "visual": "红色提示",
+          "behavior": "清楚说明失败阶段"
+        }
+      ],
+      "usage": {
+        "when": "轻量完成反馈，且任务结果还可在详情中查阅。",
+        "avoid": "不要仅闪一个成功图标，也不要把读取成功写成应用成功。"
+      },
+      "source": {
+        "label": "dota2-keybind-manager / index.html",
+        "path": "index.html",
+        "lines": "492–525, 754–766, 1037–1040"
+      },
+      "demo": "labs/dota/toast.html"
+    }
+  ]
+}

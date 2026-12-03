@@ -1,11 +1,15 @@
 import fs from 'node:fs';
+import path from 'node:path';
+import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const site=new URL('../site/',import.meta.url);
-const data=JSON.parse(fs.readFileSync(new URL('data.json',site),'utf8'));
-const ids=new Set();let sections=0;
-for(const p of data.pages){assert(!ids.has(p.id),`duplicate page ${p.id}`);ids.add(p.id);for(const f of ['id','group','title','eyebrow','lead','status'])assert(typeof p[f]==='string'&&p[f],`${p.id} missing ${f}`);assert(p.sections.length>0);for(const source of p.sourceIds)assert(data.sources[source],`${p.id} unknown source ${source}`);for(const s of p.sections){sections++;assert(s.title);if(s.table)for(const row of s.table.rows)assert.equal(row.length,s.table.headers.length,`${p.id}/${s.title}: table mismatch`);}}
-for(const file of ['index.html','app.js','styles.css','data.js','data.json','design-system.md','favicon.svg'])assert(fs.statSync(new URL(file,site)).size>0);
-const all=[...['index.html','app.js','styles.css','data.json','design-system.md'].map(p=>fs.readFileSync(new URL(p,site),'utf8'))].join('\n');
-assert(!/\/Users\/|gh[pousr]_[A-Za-z0-9]{20}/.test(all),'private path or credential in published content');
-assert(ids.has('values')&&ids.has('profile-yixiaodou')&&ids.has('profile-wechat'));
-console.log(`PASS: ${ids.size} unique pages, ${sections} sections, table dimensions, source references, published files and path hygiene.`);
+const site=new URL('../site/',import.meta.url),root=site.pathname;
+const packs=fs.readdirSync(new URL('catalog/',site)).filter(f=>f.endsWith('.json')&&f!=='references.json').map(f=>JSON.parse(fs.readFileSync(new URL('catalog/'+f,site),'utf8')));
+let entries=0,demos=new Set(),states=0;const ids=new Set();
+for(const p of packs){assert(!ids.has(p.id));ids.add(p.id);const used=new Set();assert(p.source&&p.title&&p.subtitle);for(const e of p.entries){entries++;assert(!used.has(e.id),`duplicate ${p.id}/${e.id}`);used.add(e.id);for(const field of ['title','category','summary','demo'])assert(typeof e[field]==='string'&&e[field],`${p.id}/${e.id} missing ${field}`);assert(Array.isArray(e.rules)&&e.rules.length>0);assert(e.source.path&&e.source.label);assert(Array.isArray(e.states)&&Array.isArray(e.tokens)&&e.usage);states+=e.states.length;for(const t of e.tokens)assert(t.name&&t.value&&t.use);for(const s of e.states)for(const k of ['name','trigger','visual','behavior'])assert(s[k],`${p.id}/${e.id} missing state ${k}`);for(const file of [e.demo,...e.codeFiles||[]]){const clean=file.split(/[?#]/)[0];assert(!clean.startsWith('/')&&!clean.includes('..'),'unsafe resource path');assert(fs.statSync(new URL(clean,site)).size>0,`${p.id}/${e.id} missing ${file}`);}demos.add(e.demo.split(/[?#]/)[0]);}}
+function files(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(d=>d.isDirectory()?files(path.join(dir,d.name)):[path.join(dir,d.name)]);}
+let scripts=0,textFiles=0;for(const f of files(root)){if(!/\.(json|js|html|css|md|txt)$/.test(f))continue;const s=fs.readFileSync(f,'utf8');textFiles++;assert(!/\/Users\/hotcat|gh[pousr]_[A-Za-z0-9]{25,}|github_pat_[A-Za-z0-9_]{20,}/.test(s),'private path or credential: '+f);if(f.endsWith('.js')){try{new vm.Script(s);}catch(error){if(!/^import |^export /m.test(s))throw error;}}if(f.endsWith('.html'))for(const block of s.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)){if(/src=|application\/json|type=["']module/.test(block[1]))continue;new vm.Script(block[2],{filename:f});scripts++;}}
+const ctx={window:{}};vm.runInNewContext(fs.readFileSync(new URL('catalog.js',site),'utf8'),ctx);assert.equal(ctx.window.LAB_DATA.projects.length,packs.length-1,'rebuild catalog.js');
+for(const f of ['index.html','app.js','styles.css','catalog.js','data.js','design-system.md'])assert(fs.statSync(new URL(f,site)).size>0);
+for(const p of packs)if(p.id!=='yixiaodou')assert(fs.statSync(new URL('bundles/'+p.id+'.zip',site)).size>0,'missing complete demo bundle: '+p.id);
+assert(packs.find(p=>p.id==='yixiaodou').entries.length>=117,'original UI Kit incomplete');assert(packs.find(p=>p.id==='motion').entries.length>=25);
+console.log(`PASS: ${packs.length-1} project branches, ${entries} entries, ${demos.size} demo documents, ${states} state cases, ${scripts} inline scripts, ${textFiles} text files; schema, unique IDs, all demo/code paths, JS syntax, private-path/credential hygiene.`);

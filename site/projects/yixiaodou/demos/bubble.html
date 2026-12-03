@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width,initial-scale=1"><title>对话气泡弹性生长</title>
+<!-- Optional project fonts; the demo also runs with system fonts. -->
+<link rel="stylesheet" href="assets/fonts.css"><link rel="stylesheet" href="library-fonts.css">
+<style>
+/* 议小豆 foundations · Figma 53:1599 · 2026-11-27 */
+
+
+/* The first font defines the inline strut even for CJK fallback glyphs.
+ * Match MiSans hhea metrics (1044 / -282 / 1000) for mixed UI text;
+ * keep Google Sans Flex glyphs/advances unchanged. Standalone Latin retains
+ * its native metrics through --yxd-font-latin. Verified against Figma 54:1639. */
+@font-face{font-family:'Google Sans Flex UI';src:url('./assets/font-0.ttf') format('truetype');font-weight:300;ascent-override:104.4%;descent-override:28.2%;line-gap-override:0%;font-display:swap}
+@font-face{font-family:'Google Sans Flex UI';src:url('./assets/font-1.ttf') format('truetype');font-weight:400;ascent-override:104.4%;descent-override:28.2%;line-gap-override:0%;font-display:swap}
+@font-face{font-family:'Google Sans Flex UI';src:url('./assets/font-2.ttf') format('truetype');font-weight:500 700;ascent-override:104.4%;descent-override:28.2%;line-gap-override:0%;font-display:swap}
+:root{
+  --yxd-white:#fff;
+  --yxd-recording-green:#7fa84e;
+  --yxd-task-child-indent:28px;
+  --yxd-black-90:rgb(0 0 0 / 90%);
+  --yxd-black-60:rgb(0 0 0 / 60%);
+  --yxd-black-40:rgb(0 0 0 / 40%);
+  --yxd-black-30:rgb(0 0 0 / 30%);
+  --yxd-black-12:rgb(0 0 0 / 12%);
+  --yxd-overlay:rgb(0 0 0 / 20%);
+  --yxd-text:var(--yxd-black-90);
+  --yxd-text-secondary:var(--yxd-black-60);
+  --yxd-text-muted:var(--yxd-black-40);
+  --yxd-placeholder:var(--yxd-black-30);
+  --yxd-border:var(--yxd-black-12);
+  --yxd-font-cjk:'MiSans UI','MiSans',sans-serif;
+  --yxd-font-latin:'Google Sans Flex',sans-serif;
+  --yxd-font:'Google Sans Flex UI','MiSans UI','MiSans',sans-serif;
+  --yxd-size-title:18px;--yxd-size-subtitle:16px;--yxd-size-body:14px;--yxd-size-caption:12px;
+  --yxd-line-height:1.4;--yxd-letter-spacing:0;
+  --yxd-button-padding-y:8px;--yxd-button-padding-x:18px;--yxd-button-short-tracking:.1em;
+  --yxd-button-bg:var(--yxd-black-90);--yxd-button-disabled-bg:rgb(0 0 0 / 4%);
+  --yxd-dialog-padding:32px;--yxd-dialog-gap:32px;
+  --yxd-small-dialog-padding:24px 24px 16px;--yxd-small-dialog-content-gap:28px;--yxd-small-dialog-actions-gap:44px;
+  --yxd-radius-control:10px;
+  --yxd-radius-dialog:20px;
+  --yxd-radius-nav:8px;--yxd-radius-bubble:12px;--yxd-radius-card:24px;--yxd-radius-project-dialog:32px;--yxd-radius-pill:999px;
+  --yxd-space-6:6px;--yxd-space-8:8px;--yxd-space-10:10px;
+  --yxd-space-12:12px;--yxd-space-16:16px;--yxd-space-18:18px;
+  --yxd-space-24:24px;--yxd-space-32:32px;--yxd-space-48:48px;
+  --yxd-motion:180ms ease-in-out;
+  /* Current application contracts · Figma 61:3781, 69:9118, 67:3992,
+     70:12491, 71:14065, 69:8491, 55:2386. Keep exceptions explicit. */
+  --yxd-sidebar-width:200px;--yxd-sidebar-collapsed-width:76px;
+  --yxd-nav-height:38px;--yxd-nav-fill:rgb(0 0 0 / 3%);
+  --yxd-nav-stroke:1.25px;--yxd-nav-active-stroke:1.5px;
+  --yxd-document-tab-size:16px;--yxd-document-tab-leading:1.4;
+  --yxd-meeting-header-height:66px;--yxd-meeting-header-gap:32px;--yxd-meeting-column-gap:8px;
+  --yxd-meeting-inset:24px;--yxd-meeting-content-gap:16px;
+  --yxd-document-tab-radius:0;--yxd-document-tab-gap:24px;--yxd-document-tab-content-gap:24px;
+  --yxd-document-tab-height:22.4px;--yxd-document-tab-padding-y:0px;--yxd-document-tab-padding-x:0px;
+  --yxd-notes-inset:24px;--yxd-cue-line-height:20px;--yxd-cue-line-gap:4px;
+  --yxd-cue-description-breakpoint:640px;--yxd-cue-description-gap:6px;
+  --yxd-cue-label-gap:12px;--yxd-cue-chip-width:46px;--yxd-cue-chip-height:20px;
+  --yxd-cue-difference:#ffb700;--yxd-cue-risk:#fc4526;--yxd-cue-subtext:#0a86cd;--yxd-cue-opportunity:#00874a;
+  --yxd-chat-min-width:420px;--yxd-chat-bubble-width:80cqw;--yxd-chat-bubble-inset:19.2px;
+  --yxd-wave-sidebar-size:20px;--yxd-wave-toolbar-size:24px;--yxd-wave-period:720ms;--yxd-wave-phase-step:137ms;
+  --yxd-scroll-fade-height:57px;--yxd-scroll-fade-duration:160ms;
+  --yxd-scrollbar-width:4px;--yxd-scrollbar-inset:4px;
+  --yxd-scrollbar-color:rgb(0 0 0 / 12%);--yxd-scrollbar-hit-width:12px;
+  --yxd-scrollbar-end-inset:16px;--yxd-scrollbar-min-length:24px;--yxd-scrollbar-max-length:108px;--yxd-scrollbar-length-ratio:.5;
+}
+.ui-scope{font-family:var(--yxd-font);color:var(--yxd-text);font-size:14px;line-height:var(--yxd-line-height);letter-spacing:var(--yxd-letter-spacing);font-synthesis:none}
+.ui-scope *,.ui-scope *::before,.ui-scope *::after{box-sizing:border-box}
+:where(.ui-scope) :where(button,input){font:inherit;color:inherit}
+.ui-scope button{cursor:pointer}
+/* Navigation pages share typography, content cards and the web toolbar shell. */
+.ui-page{height:100%;min-width:0;overflow-y:auto;overscroll-behavior:contain;padding:16px 24px 32px}
+.ui-page-title{margin:0 0 var(--yxd-space-24);font-size:var(--yxd-size-title);font-weight:500;line-height:var(--yxd-line-height)}
+.ui-content-list{display:flex;flex-direction:column;gap:var(--yxd-space-12);min-width:0}
+.ui-content-card{display:flex;align-items:center;gap:var(--yxd-space-24);width:100%;min-width:0;min-height:144px;padding:var(--yxd-space-32) var(--yxd-space-48);border:0;border-radius:var(--yxd-radius-card);background:var(--yxd-white);text-align:left;transition:box-shadow var(--yxd-motion)}
+.ui-content-card:hover{box-shadow:inset 0 0 0 1px var(--yxd-border)}
+.ui-content-card__copy{display:flex;flex:1;flex-direction:column;gap:var(--yxd-space-8);min-width:0;overflow-wrap:anywhere}
+.ui-content-card__title{font-size:var(--yxd-size-subtitle);font-weight:500;line-height:var(--yxd-line-height);color:var(--yxd-text)}
+.ui-content-card__description{min-width:0;overflow-wrap:anywhere;font-size:var(--yxd-size-body);font-weight:400;line-height:var(--yxd-line-height);color:var(--yxd-text-secondary)}
+.ui-content-card__arrow{display:flex;flex:none;color:var(--yxd-text-muted)}
+@media(max-width:600px){.ui-page{padding-inline:12px}.ui-content-card{padding:20px 16px;gap:16px}}
+.ui-sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.ui-button{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:44px;padding:0 14px;border:1px solid var(--yxd-border);border-radius:var(--yxd-radius-control);background:var(--yxd-white);color:var(--yxd-text);font-size:14px;white-space:nowrap;transition:border-color var(--yxd-motion),background var(--yxd-motion)}
+.ui-button--primary{background:var(--yxd-button-bg);color:var(--yxd-white);border-color:transparent}
+.ui-button--large{height:50px;padding:12px;font-size:16px!important;font-weight:500!important}
+.ui-button--small{height:34px;padding:8px 16px;border-radius:999px;font-size:12px!important}
+.ui-button:hover:not(:disabled){border-color:var(--yxd-black-40)}
+.ui-button--primary:hover:not(:disabled){background:var(--yxd-black-60);border-color:transparent}
+.ui-button:disabled{color:var(--yxd-placeholder);cursor:default}
+.ui-button--primary:disabled{background:var(--yxd-button-disabled-bg);color:var(--yxd-placeholder)}
+.ui-field{display:flex;align-items:center;gap:12px;min-width:0;height:44px;padding:0 13px;border:1px solid var(--yxd-border);border-radius:var(--yxd-radius-control);background:var(--yxd-white);transition:border-color var(--yxd-motion)}
+.ui-field input{width:100%;min-width:0;height:100%;padding:0;border:0;outline:0;background:transparent;font-size:14px;line-height:var(--yxd-line-height);color:var(--yxd-text)}
+.ui-field input::placeholder{color:var(--yxd-placeholder);opacity:1}
+.ui-field:focus-within{border-color:var(--yxd-black-60)}
+.ui-field[aria-invalid=true]{border-color:var(--yxd-black-90)}
+.ui-field:has(input:disabled){color:var(--yxd-placeholder)}
+.ui-field__prefix{display:flex;align-items:center;gap:12px;color:var(--yxd-text-secondary);font-family:'Google Sans Flex',var(--yxd-font);font-size:14px;white-space:nowrap}
+.ui-field__prefix::after{content:'';width:1px;height:20px;background:var(--yxd-border)}
+.ui-icon{display:inline-block;flex-shrink:0;vertical-align:middle;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.ui-icon>*{vector-effect:non-scaling-stroke}
+.ui-icon-button{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;padding:0;border:0;background:transparent;color:var(--yxd-text-muted)!important;width:24px;height:24px}
+.ui-scope :is(button,a):focus-visible{outline:2px solid var(--yxd-black-40);outline-offset:4px}
+.ui-tabs{display:flex;gap:32px;align-items:flex-start}
+.ui-tab{position:relative;padding:0 0 7px;border:0;background:none;font-size:16px!important;font-weight:500!important;line-height:var(--yxd-line-height)!important;color:var(--yxd-text-muted)!important}
+.ui-tab[aria-selected=true]{color:var(--yxd-text)!important}
+.ui-tab[aria-selected=true]::after{position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--yxd-black-90);content:''}
+.ui-link{padding:0;border:0;background:transparent;color:var(--yxd-text)!important;text-decoration:underline;text-underline-offset:3px;font-size:14px}
+/* Shared with the document tabs and cue labels in the actual workspace. */
+/* Figma 99:18281 / 67:4633: one text Tab for documents, analysis and minutes. */
+.ui-document-tab{position:relative;display:inline-flex;align-items:center;justify-content:center;flex:none;box-sizing:border-box;height:var(--yxd-document-tab-height);padding:var(--yxd-document-tab-padding-y) var(--yxd-document-tab-padding-x);border:0;border-radius:var(--yxd-document-tab-radius);background:transparent;color:var(--yxd-text-muted);font:400 var(--yxd-document-tab-size)/var(--yxd-document-tab-leading) var(--yxd-font);letter-spacing:0;white-space:nowrap}
+.ui-document-tab[aria-selected=true],.ui-document-tab[aria-pressed=true]{background:transparent;color:var(--yxd-text);font-weight:500}
+.ui-cue-chip{display:inline-flex;align-items:center;justify-content:center;flex:none;width:var(--yxd-cue-chip-width);height:var(--yxd-cue-chip-height);padding:3px 8px;border-radius:var(--yxd-radius-pill);color:var(--yxd-white);font:500 10px/14px var(--yxd-font);letter-spacing:.04em;white-space:nowrap}
+.ui-cue-chip.difference{background:var(--yxd-cue-difference)}
+.ui-cue-chip.risk{background:var(--yxd-cue-risk)}
+.ui-cue-chip.subtext{background:var(--yxd-cue-subtext);letter-spacing:0}
+.ui-cue-chip.opportunity{background:var(--yxd-cue-opportunity)}
+@media(prefers-reduced-motion:reduce){.ui-scope *{transition:none!important;animation:none!important}}
+
+.dialog{padding:var(--yxd-dialog-padding);gap:var(--yxd-dialog-gap);font-family:var(--yxd-font)}
+/* Modal siblings share a layer; the most recently appended dialog is on top. */
+.overlay{position:fixed;z-index:20}
+.dialog-heading{display:flex;justify-content:space-between;align-items:center;gap:28px;min-width:0}
+.new-meeting-dialog h2{font-size:var(--yxd-size-title);line-height:var(--yxd-line-height)}
+.dialog-close{display:flex;align-items:center;justify-content:center;width:24px;height:24px;flex-shrink:0;padding:0;background:transparent;border:0}
+.new-meeting-dialog .dialog-close{color:var(--yxd-text-secondary)}
+.dialog-close:hover{background:rgb(0 0 0 / 4%);border-radius:4px}
+.knowledge-dialog{width:625px;border-radius:var(--yxd-radius-dialog);outline:0}
+.knowledge-dialog h2{margin:0;font-size:var(--yxd-size-title);font-weight:500;line-height:var(--yxd-line-height);overflow-wrap:anywhere}
+.knowledge-dialog .dialog-close{color:var(--yxd-text-secondary)}
+.knowledge-passages{display:flex;flex-direction:column;gap:var(--yxd-space-16);min-width:0}
+.knowledge-passages p{margin:0;font-size:var(--yxd-size-body);line-height:var(--yxd-line-height);overflow-wrap:anywhere}
+.knowledge-source{margin:0;font-size:var(--yxd-size-caption);line-height:var(--yxd-line-height);color:var(--yxd-text-muted);overflow-wrap:anywhere}
+.new-meeting-dialog .form-fields{gap:16px}
+.new-meeting-dialog .field{gap:6px}
+.new-meeting-dialog .field:first-child{gap:8px}
+.new-meeting-dialog .field>label{font-size:var(--yxd-size-body);line-height:var(--yxd-line-height)}
+.project-input-area{display:flex;flex-direction:column;gap:4px}
+.new-meeting-dialog .field input{font-size:var(--yxd-size-body)}
+.new-meeting-dialog .count{display:block;width:100%;text-align:right;margin:0;padding:0 8px;font-family:var(--yxd-font-latin);font-size:14px;line-height:1.4;letter-spacing:.04em;color:var(--yxd-text-muted)}
+.new-meeting-dialog .connect{height:42px;font-weight:400;font-size:var(--yxd-size-body);line-height:var(--yxd-line-height)}
+/* Small task dialogs: Figma 99:20065 / 99:20207 / 99:20398. */
+.dialog.ui-dialog--small,.ui-dialog--small{display:flex;flex-direction:column;gap:0;padding:var(--yxd-small-dialog-padding);background:var(--yxd-white);color:var(--yxd-text);font-family:var(--yxd-font);overflow:hidden}
+.ui-dialog--small>.dialog-heading{flex:none;margin:0;min-height:25px}
+.ui-dialog--small>.dialog-heading h2,.ui-dialog--small>.dialog-heading h3{margin:0;font-size:18px;font-weight:500;line-height:1.4}
+.dialog.ui-dialog--small .dialog-close,.ui-dialog--small .dialog-close{display:flex;align-items:center;justify-content:center;width:20px;height:20px;padding:0;flex:none;color:var(--yxd-text-secondary)}
+.ui-dialog--small>.ui-dialog-body{flex:0 1 auto;min-height:0;min-width:0;margin-top:var(--yxd-small-dialog-content-gap);overflow:auto;overscroll-behavior:contain}
+.dialog.ui-dialog--small>.ui-dialog-actions,.ui-dialog--small>.ui-dialog-actions{display:flex;justify-content:flex-end;align-items:center;gap:12px;flex:none;margin:var(--yxd-small-dialog-actions-gap) 0 0}
+.new-meeting-dialog .meeting-resources{display:flex;flex-direction:column;gap:12px}
+
+/* Figma Button1 45:6665 / Button2 60:3313. */
+.ui-button.ui-button--capsule{height:auto;min-height:38px;padding:var(--yxd-button-padding-y) var(--yxd-button-padding-x);border:0;border-radius:93px;gap:8px;font-size:var(--yxd-size-subtitle);font-weight:500;line-height:var(--yxd-line-height)}
+.ui-button--capsule.ui-button--secondary{background:transparent;color:var(--yxd-black-90);box-shadow:inset 0 0 0 1px var(--yxd-black-90)}
+.new-meeting-dialog .primary{background:var(--yxd-button-bg);color:var(--yxd-white)}
+.new-meeting-dialog .primary:disabled{background:var(--yxd-button-disabled-bg);color:var(--yxd-placeholder)}
+
+/* Button3 80:6685: the exported 20px icon keeps its original size. */
+.ui-button--capsule.ui-button--with-icon{gap:4px}
+.ui-button--with-icon:disabled>svg [stroke]{stroke:var(--yxd-placeholder);stroke-opacity:1}
+.ui-button--with-icon .ui-button__label{letter-spacing:0;margin-inline-end:0}
+/* Button2 retains its specified solid fill / outline; Button1/3 use 90% black. */
+.ui-button--capsule.ui-button--long:not(.ui-button--with-icon){--yxd-button-bg:#181818}
+.ui-button--capsule.ui-button--long:not(.ui-button--with-icon).ui-button--secondary{color:#000;box-shadow:inset 0 0 0 1px #000}
+.ui-button--capsule .ui-button__label{display:inline-block;letter-spacing:0}
+/* Figma adds tracking between glyphs; remove the browser's trailing advance. */
+.ui-button--capsule.ui-button--short .ui-button__label{letter-spacing:var(--yxd-button-short-tracking);margin-inline-end:calc(-1 * var(--yxd-button-short-tracking))}
+
+/* Shared overlay scrollbars. Keep the hit target wider than the visible 4px line. */
+.yxd-scrollable{scrollbar-width:none!important}
+.yxd-scrollable::-webkit-scrollbar{display:none!important}
+.yxd-scroll-positioned{position:relative}
+.ui-scroll-thumb{position:absolute;right:0;width:var(--yxd-scrollbar-hit-width);z-index:3;padding:0;border:0;background:transparent;cursor:default;touch-action:none}
+.ui-scroll-thumb::before{content:"";position:absolute;right:var(--yxd-scrollbar-inset,4px);top:0;bottom:0;width:var(--yxd-scrollbar-width,4px);border-radius:41px;background:var(--yxd-scrollbar-color)}
+.ui-scroll-thumb[hidden]{display:none}
+.ui-scroll-thumb:focus-visible{outline:1px solid rgba(0,0,0,.4);outline-offset:-1px;border-radius:6px}
+
+/* Shared recording waveform: per-bar motion is driven by recording-wave.js. */
+[data-recording-wave] svg{display:block;width:100%;height:100%;overflow:visible}
+.recording-wave-bar{transform-box:fill-box;transform-origin:center}
+
+/* Figma 73:3302: 57px white reading-edge fades, driven by actual scroll limits. */
+.transcript-card[data-scroll-fade]::before,.transcript-card[data-scroll-fade]::after{content:"";position:absolute;left:0;right:0;z-index:2;height:var(--yxd-scroll-fade-extent,var(--yxd-scroll-fade-height));pointer-events:none;opacity:0;transition:opacity var(--yxd-scroll-fade-duration) ease-in-out}
+.transcript-card[data-scroll-fade]::before{top:var(--yxd-scroll-fade-top,0px);background:linear-gradient(180deg,#fff,rgba(255,255,255,0))}
+.transcript-card[data-scroll-fade]::after{bottom:0;background:linear-gradient(180deg,rgba(255,255,255,0),#fff)}
+.transcript-card[data-scroll-above="true"]::before,.transcript-card[data-scroll-below="true"]::after{opacity:1}
+@media(prefers-reduced-motion:reduce){.transcript-card[data-scroll-fade]::before,.transcript-card[data-scroll-fade]::after{transition:none}}
+
+/* Filter and view controls */
+.ui-view-tools{display:flex;align-items:center;gap:10px;padding:0 12px;flex-shrink:0}
+.ui-view-tools>i{width:1px;height:18px;background:var(--yxd-border)}
+.ui-view-pair{display:flex;gap:4px}
+.ui-view-tools .ui-view-tool{position:relative;display:grid;place-items:center;flex:none;width:32px;height:32px;padding:0;border:0;border-radius:8px;background:transparent;color:var(--yxd-black-40);box-shadow:none;transition:background-color 120ms ease-in-out;touch-action:manipulation}
+.ui-view-tool>svg,.ui-view-tool>img{display:block;flex:none;width:20px;height:20px;pointer-events:none}
+.ui-view-tools .ui-view-tool:hover{background:rgb(0 0 0 / 4%)}
+.ui-view-tools .ui-view-tool:is([aria-expanded=true],[aria-pressed=true],[data-active=true]){background:rgb(0 0 0 / 8%)}
+.ui-view-tools .ui-view-tool:active{background:var(--yxd-black-12);transition-duration:0ms}
+.ui-view-tools .ui-view-tool:focus-visible{outline:2px solid var(--yxd-black-40);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.ui-view-tools .ui-view-tool{transition:none}}
+
+:root{--yxd-font:"Google Sans Flex UI","MiSans UI",system-ui,sans-serif}*{box-sizing:border-box}html,body{margin:0;height:100%}body{font:14px/1.4 var(--yxd-font);color:#191919;background:#f7f8f9;display:grid;place-items:center;padding:24px}button,input{font:inherit}button{cursor:pointer;background:white;border:1px solid #0002;border-radius:99px;padding:7px 14px;color:inherit}body.ui-scope :is(button,a,summary,[tabindex]):focus-visible{outline:0;box-shadow:0 0 0 2px #00000026}input:focus-visible,textarea:focus-visible{outline:0;box-shadow:none}button:focus:not(:focus-visible),a:focus:not(:focus-visible),[tabindex]:focus:not(:focus-visible){outline:0;box-shadow:none}body.ui-scope [role=separator]:focus-visible{outline:0;box-shadow:none}[role=separator]:focus-visible:after{background:#555;box-shadow:0 0 0 2px #0000001f}button[aria-pressed=true]{background:#191919;color:#fff}.demo{width:100%;max-width:410px}h3,p{margin:0}h3{font-size:14px;font-weight:500}.controls{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:16px}.surface{padding:20px;background:white;border-radius:12px}.skeleton{display:grid;gap:9px;margin:16px 0}.skeleton i{display:block;background:#eceeef;height:7px;border-radius:4px}.skeleton i:nth-child(2){width:86%}.skeleton i:last-child{width:60%}.muted{color:#999;font-size:12px}.label{color:#666;font-size:12px;margin-bottom:12px}.chip{display:inline-block;background:#ff3d17;color:#fff;border-radius:10px;padding:2px 10px;font-size:10px;font-weight:500}svg{flex:none}.ui-icon{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}.ui-icon>*{vector-effect:non-scaling-stroke}button,span{letter-spacing:0}@media(max-width:380px){body{padding:16px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+ body{padding:16px}.demo{max-width:410px}
+ .ask-card{height:242px;flex:none;background:#fff;border-radius:12px;position:relative;padding:28px 12px 12px;display:flex;flex-direction:column;gap:8px;overflow:hidden;transition:none}
+ .ask-log{display:flex;flex-direction:column;gap:16px;width:100%;flex:1;min-height:0;overflow:auto;scrollbar-width:thin;scrollbar-color:#0002 transparent;opacity:1;transition:opacity 240ms ease-in-out}
+ .ask-row{display:flex;align-items:flex-start;gap:12px;flex:none;min-width:0}.ask-row.mine{justify-content:flex-end}
+ .bubble{width:fit-content;max-width:80%;background:#00000008;border-radius:12px;padding:10px 16px;font-size:14px;line-height:20px;font-weight:400;color:#000000e5;overflow-wrap:anywhere}
+ .ask-row.mine .bubble{color:#000}.ask-row .bubble.is-stream{position:relative;overflow:hidden;max-width:100%;flex:none}
+ .think-label{position:absolute;left:16px;top:10px;white-space:nowrap;font-weight:400;line-height:20px;background:linear-gradient(90deg,#00000066 20%,#000000e5 50%,#00000066 80%) 0 0/200% 100%;background-clip:text;-webkit-background-clip:text;color:transparent;animation:ask-shine 1.4s linear infinite}
+ @keyframes ask-shine{to{background-position:-200% 0}}
+ .stream-text{position:absolute;left:16px;top:10px;margin:0;font-size:14px;line-height:20px;font-weight:400;color:#000000e5}
+ .stream-text .wd{display:inline-block;max-width:100%;white-space:pre-wrap;overflow-wrap:anywhere;will-change:transform,opacity,filter}
+ .without-thinking .think-label{visibility:hidden}
+ .ask-form{display:flex;align-items:center;position:relative;margin:0;flex:none;width:100%;height:42px;gap:8px;padding:8px 8px 8px 24px;border:1px solid #dfe1e5;border-radius:999px;background:#fff}
+ .ask-form input{flex:1;min-width:0;width:100%;border:0;outline:0;background:transparent;padding:0;font-size:14px;line-height:20px;color:#000000e5}
+ .ask-form input::placeholder{color:#0006}.ask-form:focus-within{border-color:#aaa}
+ .ask-send,.dock-voice{width:24px;height:24px;padding:0;border:0;display:grid;place-items:center;flex:none;background:none}
+ .ask-form svg{display:block;width:24px;height:24px}.ask-send:disabled{cursor:default}.ask-send:disabled circle{fill-opacity:.4}
+ .chat-demo{height:288px;display:flex;flex-direction:column;justify-content:flex-end}.chat .ask-log{opacity:var(--chat-mix,1);transition:none}.chat.compact{gap:0}.chat.compact .ask-log{visibility:hidden;pointer-events:none}
+ .chat-handle{cursor:row-resize;touch-action:none;position:absolute;top:8px;left:50%;translate:-50% 0;width:44px;height:12px;padding:0;border:0;background:none;border-radius:4px}
+ .chat-handle:after{content:'';display:block;margin:auto;width:32px;height:2px;background:#0004;border-radius:2px}
+ .is-resizing,.is-resizing *{cursor:row-resize!important;user-select:none!important}.chat-handle:hover:after,.is-dragging .chat-handle:after{background:#0009}.effect-demo{display:flex;flex-direction:column;gap:24px}.effect-demo .ask-card{height:188px;padding:24px 16px}.effect-demo .controls{margin:0}
+ .effect-demo .ask-log{overflow:hidden}.effect-demo button{font-size:12px}
+ @media(prefers-reduced-motion:reduce){.think-label{animation:none}}
+ 
+</style>
+<body class="ui-scope">
+<div class="demo effect-demo bubble-demo"><div class="ask-card"><div class="ask-log" aria-live="polite"></div></div><div class="controls"><button id="play" type="button">发送消息</button></div></div>
+<script>
+/* Chat presentation extracted from app.js. Original spring constants and 70ms text cadence. */
+(()=>{
+ window.YxdChatMotion={create(log){
+ const reduceMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const motionComps=[],motionTimers=[];
+ let motionLoop=false,motionLast=0,chatEpoch=0;
+function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
+function mkSpring(x,k,c){return {x,v:0,t:x,k,c}}
+function stepSpring(s,dt){if(reduceMotion){s.x=s.t;s.v=0;return}const a=-s.k*(s.x-s.t)-s.c*s.v;s.v+=a*dt;s.x+=s.v*dt}
+function motionAfter(sec,fn){if(reduceMotion||sec<=0){fn();return}motionTimers.push({t:sec,fn});ensureMotion()}
+function ensureMotion(){if(motionLoop)return;motionLoop=true;motionLast=performance.now();requestAnimationFrame(motionFrame)}
+function motionFrame(now){
+ const dt=Math.min((now-motionLast)/1000,1/30);motionLast=now;
+ for(let i=motionTimers.length-1;i>=0;i--){const t=motionTimers[i];if((t.t-=dt)<=0){motionTimers.splice(i,1);t.fn()}}
+ for(let i=motionComps.length-1;i>=0;i--){const c=motionComps[i];if(c.dead||(c.row&&!c.row.isConnected))motionComps.splice(i,1)}
+ const list=motionComps.slice();
+ const sub=reduceMotion?1:4;
+ for(let k=0;k<sub;k++)list.forEach(c=>{if(!c.dead)c.frame(dt/sub)});
+ list.forEach(c=>{if(!c.dead&&c.render)c.render()});
+ if(motionComps.some(c=>!c.dead)||motionTimers.length)requestAnimationFrame(motionFrame);else motionLoop=false;
+}
+function registerMotion(c){motionComps.push(c);ensureMotion()}
+function streamPieces(text){
+ const raw=String(text);
+ const chars=[...raw];
+ const pieces=[];
+ const isCjk=ch=>/[\u3400-\u9fff]/.test(ch);
+ const isSpace=ch=>/\s/.test(ch);
+ if(!chars.some(isSpace)){
+  for(let i=0;i<chars.length;i+=2)pieces.push({text:chars.slice(i,i+2).join(''),gap:''});
+  return pieces.length?pieces:[{text:raw,gap:''}];
+ }
+ let i=0;
+ while(i<chars.length){
+  if(isSpace(chars[i])){i++;continue}
+  if(isCjk(chars[i])){
+   let chunk=chars[i++];
+   if(i<chars.length&&isCjk(chars[i]))chunk+=chars[i++];
+   while(i<chars.length&&!isSpace(chars[i])&&!isCjk(chars[i])&&!/[A-Za-z0-9]/.test(chars[i]))chunk+=chars[i++];
+   let gap='';
+   while(i<chars.length&&isSpace(chars[i]))gap+=chars[i++];
+   pieces.push({text:chunk,gap});
+  }else{
+   let word='';
+   while(i<chars.length&&!isSpace(chars[i])&&!isCjk(chars[i]))word+=chars[i++];
+   let gap='';
+   while(i<chars.length&&isSpace(chars[i]))gap+=chars[i++];
+   pieces.push({text:word,gap});
+  }
+ }
+ return pieces.length?pieces:[{text:raw,gap:''}];
+}
+function mountUserBubble(log,text,animate){
+ const row=document.createElement('div');row.className='ask-row mine question';
+ const bubble=document.createElement('div');bubble.className='bubble';bubble.textContent=text;
+ row.append(bubble);log.append(row);log.scrollTop=log.scrollHeight;
+ if(!animate||reduceMotion)return;
+ bubble.style.opacity='0';bubble.style.transform='translateY(14px) scale(.92)';
+ const meS=mkSpring(0,300,22);
+ const comp={kind:'user',row,frame(dt){stepSpring(meS,dt)},render(){
+  if(!row.isConnected)return;
+  bubble.style.opacity=clamp(meS.x,0,1).toFixed(3);
+  bubble.style.transform=`translateY(${((1-meS.x)*14).toFixed(2)}px) scale(${(.92+.08*meS.x).toFixed(4)})`;
+  if(Math.abs(meS.x-1)<0.01&&Math.abs(meS.v)<0.02){bubble.style.opacity='';bubble.style.transform='';comp.dead=true}
+ }};
+ motionAfter(.15,()=>{if(row.isConnected)meS.t=1});
+ registerMotion(comp);
+}
+function mountAiBubble(log,text,opts){
+ const opening=!!opts.opening,gen=opts.gen||0;
+ const row=document.createElement('div');row.className='ask-row';
+ if(!opening)row.dataset.reply=String(gen);
+ const bubble=document.createElement('div');bubble.className='bubble';
+ row.append(bubble);log.append(row);
+ const finish=()=>{row.dataset.done='1'};
+ if(reduceMotion||opts.instant){bubble.textContent=text;if(!opening)finish();log.scrollTop=log.scrollHeight;return}
+ bubble.classList.add('is-stream');if(opts.thinking===false)bubble.classList.add('without-thinking');
+ const think=document.createElement('span');think.className='think-label';think.textContent='思考中';
+ const body=document.createElement('p');body.className='stream-text';
+ bubble.append(think,body);
+ const pieces=streamPieces(text);
+ const words=pieces.map(p=>{
+  const el=document.createElement('span');el.className='wd';el.textContent=p.text;el.style.opacity='0';
+  body.append(el);if(p.gap)body.append(document.createTextNode(p.gap));
+  return {el,s:mkSpring(0,340,26),on:false};
+ });
+ // Match the final bubble's 80% of the available row, including narrow previews.
+ const bubbleLimit=()=>row.clientWidth*.8;
+ let maxBubble=bubbleLimit();
+ bubble.style.width=maxBubble+'px';
+ body.style.width='max-content';body.style.maxWidth=(maxBubble-32)+'px';
+ const pillW=Math.max(32,think.offsetWidth+32);
+ let contentW=Math.min(maxBubble,Math.max(pillW,body.offsetWidth+32));
+ body.style.width=Math.max(1,contentW-32)+'px';body.style.maxWidth='none';
+ const epoch=chatEpoch;
+ const still=()=>row.isConnected&&epoch===chatEpoch;
+ const aiS=mkSpring(0,300,22),W=mkSpring(pillW,260,26),H=mkSpring(40,260,26),T=mkSpring(1,300,30);
+ bubble.style.width=pillW.toFixed(2)+'px';bubble.style.height='40px';bubble.style.opacity='0';bubble.style.transform='translateY(14px)';
+ const appearAt=opening?0.04:0.75;
+ motionAfter(appearAt,()=>{if(still())aiS.t=1});
+ motionAfter(appearAt+(opts.thinking===false?0:1.35),()=>{
+  if(!still())return;
+  T.t=0;W.t=contentW;
+  words.forEach((w,i)=>motionAfter(i*0.07,()=>{
+   if(!still())return;
+   w.on=true;w.s.t=1;
+   H.t=body.offsetTop+w.el.offsetTop+w.el.offsetHeight+10;
+   log.scrollTop=log.scrollHeight;
+  }));
+ });
+ const comp={kind:opening?'opening':'reply',gen,row,frame(dt){
+  if(!still())return;
+  const nextLimit=bubbleLimit();
+  if(Math.abs(nextLimit-maxBubble)>.5){
+   maxBubble=nextLimit;body.style.width='max-content';body.style.maxWidth=Math.max(1,maxBubble-32)+'px';
+   contentW=Math.min(maxBubble,Math.max(pillW,body.offsetWidth+32));body.style.width=Math.max(1,contentW-32)+'px';body.style.maxWidth='none';
+   if(T.t===0)W.t=contentW;
+   const last=words.filter(w=>w.on).at(-1);if(last)H.t=body.offsetTop+last.el.offsetTop+last.el.offsetHeight+10;
+  }
+  [aiS,W,H,T].forEach(s=>stepSpring(s,dt));
+  words.forEach(w=>stepSpring(w.s,dt));
+ },render(){
+  if(!still())return;
+  bubble.style.opacity=clamp(aiS.x,0,1).toFixed(3);
+  bubble.style.transform=`translateY(${((1-aiS.x)*14).toFixed(2)}px)`;
+  bubble.style.width=W.x.toFixed(2)+'px';
+  bubble.style.height=Math.max(40,H.x).toFixed(2)+'px';
+  think.style.opacity=clamp(T.x,0,1).toFixed(3);
+  words.forEach(w=>{
+   if(!w.on)return;
+   const v=clamp(w.s.x,0,1.2);
+   w.el.style.opacity=clamp(v,0,1).toFixed(3);
+   w.el.style.transform=`translateY(${((1-w.s.x)*6).toFixed(2)}px)`;
+   w.el.style.filter=v<.98?`blur(${((1-clamp(v,0,1))*4).toFixed(2)}px)`:'none';
+  });
+  const wordsDone=!words.length||words.every(w=>w.on&&Math.abs(w.s.x-1)<.02&&Math.abs(w.s.v)<.05);
+  if(T.x<.05)think.setAttribute('aria-hidden','true');
+  if(wordsDone&&Math.abs(W.x-W.t)<.6&&Math.abs(H.x-H.t)<.6&&T.x<.03&&Math.abs(aiS.x-1)<.02){
+   // Completed bubbles remain fluid when the viewport or sidebar changes.
+   bubble.textContent=text;bubble.classList.remove('is-stream');
+   bubble.style.width='';bubble.style.height='';bubble.style.opacity='';bubble.style.transform='';
+   if(!opening)finish();
+   comp.dead=true;
+  }
+ }};
+ registerMotion(comp);
+}
+ return {
+  user(text){mountUserBubble(log,text,true)},
+  reply(text,options={}){mountAiBubble(log,text,options)},
+  reset(){chatEpoch++;motionComps.length=0;motionTimers.length=0;log.replaceChildren()}
+ };
+ }};
+})();
+
+const motion=YxdChatMotion.create(document.querySelector('.ask-log'));function play(){motion.reset();motion.user('帮我整理本次会议的要点');motion.reply('先确认交付时间，再核对付款条件。')}document.querySelector('#play').onclick=play;play();
+</script>
+</body></html>

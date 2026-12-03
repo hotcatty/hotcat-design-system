@@ -1,0 +1,103 @@
+/* Figma web/Home 45:6466 and signed-in 47:6737. */
+.app{border-radius:0;box-shadow:none}.window-controls{display:none}.sidebar{padding-top:0;padding-bottom:12px}.nav-hl,.nav{border-radius:8px}main{background:#f5f6f7}.side-toggle{width:20px;height:20px}.side-toggle img{width:20px;height:20px;transform:none!important}.sidebar:has([aria-expanded=false]) .side-toggle img{transform:scaleX(-1)!important}.web-sidebar-bottom{margin-top:auto;width:100%;border-top:1px solid #00000014;padding-top:12px}.web-about{display:flex;align-items:center;justify-content:space-between;width:100%;padding:0 4px;font-size:12px;color:#0009}.web-about img{width:16px;height:16px}.web-user{display:flex;align-items:center;gap:8px;padding:8px;max-width:100%;height:44px;font-size:14px}.web-user img{width:28px;height:28px;border-radius:50%;object-fit:contain}.web-user span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.web-auth-actions{position:absolute;top:12px;right:48px;display:flex;align-items:center;gap:16px;z-index:2}#main:has(>.meeting-screen)>.web-auth-actions{display:none}#service-mode{display:none}.feature-art{position:absolute;right:39px;top:27px;width:120px;height:61px}.thumb-art{display:block;width:113.4375px;height:110px;object-fit:contain}
+/* Auth components — measured from Figma 53:1599, not fixed screenshot offsets. */
+.auth-overlay{position:fixed;inset:0;z-index:100;background:var(--yxd-overlay);display:flex;align-items:center;justify-content:center;padding:20px}
+.auth-dialog{display:flex;flex-direction:column;gap:var(--yxd-dialog-gap);width:458px;max-width:100%;max-height:calc(100dvh - 40px);overflow-y:auto;background:var(--yxd-white);border:0;border-radius:var(--yxd-radius-dialog);padding:var(--yxd-dialog-padding);scrollbar-width:thin;outline:0}
+.auth-heading{display:flex;align-items:center;gap:8px;height:28px;flex-shrink:0}
+.auth-heading img{object-fit:contain}
+.auth-dialog h1{margin:0;font-size:18px;line-height:var(--yxd-line-height);font-weight:500}
+.auth-content{display:flex;flex-direction:column;gap:32px;min-width:0}
+.auth-step-title{margin:0;font-size:16px;font-weight:500;line-height:var(--yxd-line-height)}
+#web-auth-form{display:flex;flex-direction:column;gap:24px;margin:0}
+.auth-field-group{display:flex;flex-direction:column;gap:18px}
+.auth-fields{display:flex;flex-direction:column;gap:16px}
+.auth-code{display:flex;gap:10px}
+.auth-code .ui-field{flex:1}
+.auth-code .ui-button{width:100px;height:48px;padding:0;flex-shrink:0}
+.auth-code .ui-button:disabled{font-size:12px}
+.auth-dialog[data-auth-step=password] input[name=password],.auth-dialog[data-auth-step=password] input[name=confirmation]{font-size:16px;line-height:var(--yxd-line-height)}
+.auth-actions{display:flex;flex-direction:column;gap:16px}
+.auth-providers{display:flex;flex-direction:column;gap:24px}
+.auth-submit,.auth-feishu{width:100%}
+.auth-or{display:flex;align-items:center;gap:16px;font-size:14px;color:var(--yxd-text-muted);line-height:var(--yxd-line-height);text-align:center;white-space:nowrap}
+.auth-or::before,.auth-or::after{content:"";flex:1;height:1px;background:var(--yxd-border)}
+.auth-switch{display:flex;justify-content:center;align-items:center;gap:6px;margin:0;font-size:14px;line-height:var(--yxd-line-height);color:var(--yxd-text-muted);white-space:nowrap}
+.auth-switch .ui-link{text-decoration:none;line-height:var(--yxd-line-height)}
+.auth-switch .ui-link:hover{text-decoration:underline}
+.auth-feedback{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.auth-feedback[hidden],.auth-feedback [hidden]{display:none}
+.auth-error{color:var(--yxd-text-secondary);font-size:14px;line-height:var(--yxd-line-height);margin:0}
+.auth-dialog[aria-busy=true] .auth-submit::before{content:'';width:14px;height:14px;border:1px solid currentColor;border-right-color:transparent;border-radius:50%;animation:auth-spin .8s linear infinite}
+@keyframes auth-spin{to{transform:rotate(360deg)}}
+.auth-overlay ~ *{pointer-events:none}
+@media(max-width:520px){.auth-overlay{padding:10px}.auth-dialog{padding:32px 24px;max-height:calc(100dvh - 20px)}.auth-switch{white-space:normal;flex-wrap:wrap}}
+
+/* Brief feedback floats above dialogs and never changes form layout. */
+#toast{z-index:200;max-width:calc(100vw - 32px);width:max-content;background:var(--yxd-black-90);color:var(--yxd-white);font-family:var(--yxd-font);line-height:var(--yxd-line-height);text-align:center}
+
+/* Document illustrations migrated from qiatan-canmou-demo-v2.html. */
+.feature-art{width:132px;height:128px;right:5px;top:9px;opacity:.85;transform:scale(1.12)}
+.feature:first-child .feature-art{width:100px;height:74px;right:20px;top:17px;transform:none;opacity:1}
+
+/* Email password login · Figma 54:1639, recovery reuses the auth shell. */
+.auth-dialog .auth-forgot{align-self:flex-end;font-size:14px;line-height:var(--yxd-line-height);text-decoration:none;color:var(--yxd-text-muted)!important}
+.auth-dialog .auth-forgot:hover{text-decoration:underline;color:var(--yxd-text)!important}
+.auth-dialog[data-auth-mode=password] input[name=password]{font-size:16px}
+.auth-reset-back{align-self:flex-start;font-size:14px;line-height:var(--yxd-line-height)}
+.auth-reset-result{display:flex;flex-direction:column;gap:12px}
+.auth-reset-result p{margin:0;color:var(--yxd-text-secondary);font-size:14px;line-height:var(--yxd-line-height)}
+
+.auth-dialog[data-auth-mode=password] .ui-icon-button{width:20px;height:20px}
+
+/* Figma 54:1961: persistent validation on the left, recovery on the right. */
+.auth-validation-row{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;min-height:19px;width:100%}
+.auth-field-error{margin:0;min-width:0;color:rgba(255,0,0,.8);font-size:14px;line-height:var(--yxd-line-height);font-weight:400;text-align:left}
+.auth-validation-row .auth-forgot{flex-shrink:0;align-self:flex-start}
+
+/* Figma 53:1599: 458px shell, 32px side padding, 24px close control. */
+.auth-dialog .auth-close{display:flex;align-items:center;justify-content:center;width:24px;height:24px;padding:0;margin-left:auto;flex-shrink:0;border:0;border-radius:4px;background:transparent;color:var(--yxd-text-secondary);cursor:pointer}
+.auth-close:hover{background:rgb(0 0 0 / 4%)}
+.auth-close:disabled{opacity:.3;cursor:default}
+
+/* Shared typography scale: 18 / 16 / 14 / 12. */
+.auth-dialog .ui-field{height:48px;padding-inline:15px;gap:16px}
+.auth-dialog .ui-field__prefix{gap:16px;font-size:16px;font-weight:400}
+.auth-dialog .ui-field input{font-size:16px;font-weight:400;letter-spacing:0;line-height:var(--yxd-line-height)}
+
+.auth-switch,.auth-switch .ui-link,.auth-field-error{font-size:var(--yxd-size-caption)}
+
+/* Homepage account actions · Figma 45:6632 / 45:6682 / 45:6685. */
+.web-auth-actions .ui-button--capsule{width:auto;height:auto;min-height:38px;flex:none;font-family:var(--yxd-font);font-size:16px;font-weight:500}
+
+/* Auth switching: anchor to phone login; grow only toward the bottom. */
+.auth-overlay.auth-anchored{align-items:flex-start;padding-top:var(--auth-anchor)}
+.auth-anchored>.auth-dialog{position:relative;max-height:calc(100dvh - var(--auth-anchor) - 20px)}
+.auth-dialog>.auth-content{flex-shrink:0}
+.auth-dialog.auth-transitioning{overflow:hidden}
+.auth-channels{position:relative}
+.auth-channels:has(.auth-tab-indicator) .ui-tab[aria-selected=true]::after{display:none}
+.auth-tab-indicator{position:absolute;left:0;bottom:0;height:2px;background:var(--yxd-black-90);pointer-events:none;will-change:transform,width}
+.auth-channels .ui-tab{transition:color 180ms ease-in-out}
+.auth-outgoing{position:absolute;display:flex;flex-direction:column;gap:24px;margin:0;pointer-events:none;z-index:1}
+.auth-measure{position:absolute;visibility:hidden;pointer-events:none;top:0;left:20px;right:20px;display:flex;justify-content:center}
+.auth-measure .auth-dialog{max-height:none!important}
+@media(max-width:520px){.auth-measure{left:10px;right:10px}.auth-anchored>.auth-dialog{max-height:calc(100dvh - var(--auth-anchor) - 10px)}}
+@media(prefers-reduced-motion:reduce){.auth-channels .ui-tab{transition:none}}
+
+/* Shared browse-page toolbar · Figma 52:7531 / 67:4642. */
+main:has(>.home-toolbar){display:flex;flex-direction:column}
+.home-toolbar{height:66px;min-height:66px;flex:none;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.home-toolbar .web-auth-actions{position:static;margin-left:auto;gap:16px}
+.home-toolbar .content-side-toggle{width:24px;height:24px;flex:none;display:grid;place-items:center;border-radius:4px}
+.home-toolbar .content-side-toggle img{width:24px;height:24px;transform:none}
+.home-toolbar .content-side-toggle[aria-expanded=false] img{transform:scaleX(-1)}
+.home-toolbar .content-side-toggle:hover{background:rgb(0 0 0 / 4%)}
+main>.home-toolbar~.ui-page{flex:1;min-height:0;height:auto;padding:16px 24px 32px;overflow-y:auto}
+.app:has(.home-toolbar) .sidebar .side-toggle{display:none}
+@media(max-width:600px){.home-toolbar{padding-inline:12px}main>.home-toolbar~.ui-page{padding-inline:12px}}
+
+/* Latin/digit credentials use Google Sans Flex's native metrics; Chinese hints retain the mixed-text baseline. */
+.auth-dialog .ui-field input{font-family:'Google Sans Flex',var(--yxd-font-cjk)}
+.auth-dialog .ui-field input::placeholder{font-family:var(--yxd-font)}
+
+.auth-dialog .ui-field input:autofill{-webkit-text-fill-color:var(--yxd-text);box-shadow:0 0 0 1000px var(--yxd-white) inset;caret-color:var(--yxd-text)}

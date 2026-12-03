@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" role="img">
+  <title>议小豆 · 绿色音纹波动</title>
+  <desc>Adapted from Lucide audio-lines. 24px / 1.75px non-scaling stroke. See LICENSE.txt.</desc>
+  <style>
+    .yxd-audio-green-24-animated-bar { transform-box:fill-box; transform-origin:center; animation:yxd-audio-green-24-animated-pulse 720ms ease-in-out infinite alternate; }
+    @keyframes yxd-audio-green-24-animated-pulse { 0% {transform:scaleY(.4)} 40% {transform:scaleY(1)} 75% {transform:scaleY(.55)} 100% {transform:scaleY(.85)} }
+    @media (prefers-reduced-motion:reduce) { .yxd-audio-green-24-animated-bar { animation:none; } }
+  </style>
+  <path d="M2 10v3" stroke="#7FA84E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" class="yxd-audio-green-24-animated-bar" style="animation-delay:-0ms"/>
+  <path d="M6 6v11" stroke="#7FA84E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" class="yxd-audio-green-24-animated-bar" style="animation-delay:-137ms"/>
+  <path d="M10 3v18" stroke="#7FA84E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" class="yxd-audio-green-24-animated-bar" style="animation-delay:-274ms"/>
+  <path d="M14 8v7" stroke="#7FA84E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" class="yxd-audio-green-24-animated-bar" style="animation-delay:-411ms"/>
+  <path d="M18 5v13" stroke="#7FA84E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" class="yxd-audio-green-24-animated-bar" style="animation-delay:-548ms"/>
+  <path d="M22 10v3" stroke="#7FA84E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" class="yxd-audio-green-24-animated-bar" style="animation-delay:-685ms"/>
+</svg>

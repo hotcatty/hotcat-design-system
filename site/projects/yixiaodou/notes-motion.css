@@ -1,0 +1,62 @@
+/* 67:4633 — every pose derives from the actual card height. Do not add time
+   transitions here: a dragged divider must never outrun its contents. */
+.dock-upper .dock-upper-body{opacity:1}
+.dock-upper[data-compact="true"] .dock-upper-body{pointer-events:auto}
+.dock-upper .note-card{overflow:hidden;position:relative}
+.dock-upper .panel-scroll{padding-bottom:0;overscroll-behavior:contain;overflow-anchor:none}
+.dock-upper .note-card::after{height:78px;opacity:var(--notes-fade,1)}
+.dock-upper[data-notes-contracting="true"] [data-module="mind"] .panel-scroll,
+.dock-upper[data-notes-contracting="true"] [data-module="points"] .panel-scroll,
+.dock-upper[data-hints-contracting="true"] [data-module="hints"] .panel-scroll{overflow:hidden}
+.dock-upper [data-module="hints"] .panel-scroll{clip-path:inset(0 0 var(--hint-bottom-inset,0px) 0)}
+.dock-upper .hint-track{flex:none;width:100%;transform:translateY(var(--hint-shift,0px))}
+.dock-upper .filters-clip{height:37px;min-height:37px;overflow:hidden}
+.dock-upper .filters-clip .filters{height:37px;min-height:37px;opacity:1;overflow-y:hidden;scrollbar-width:none}
+.dock-upper .hint-track>.cues{margin-top:0;overflow:visible}
+.dock-upper .cue-title{flex-shrink:0}
+.dock-upper .cue:first-child::after{opacity:var(--hint-line-opacity,1)}
+.dock-upper[data-hints-contracting="true"] .cue-reveal{transition:none}
+/* Thinking Row 70:13788: 18px text + 12px padding on each side. */
+.dock-upper .hint-track>.thinking,.dock-upper .panel-scroll>.thinking{margin:0;padding:12px 24px;height:42px}
+.dock-upper .hint-track .waiting{margin:16px;text-align:center;color:#0006;font-size:12px}
+.dock-upper[data-notes-minimum="true"] .cue-title{cursor:pointer}
+.dock-upper[data-notes-minimum="true"] .panel-scroll>.thinking{visibility:hidden}
+.dock-map-expand{opacity:var(--map-action-opacity,1)}
+.dock-upper[data-notes-minimum="true"] .dock-map-expand{visibility:hidden;pointer-events:none}
+
+/* The first root never moves. Its child viewport is squeezed up. Only once
+   there is room, the next root follows an unbroken path alongside it. */
+.dock-upper .notes-map{flex:none;padding:16px 16px 0;margin:0;gap:0}
+.dock-upper .map-topic{margin-bottom:var(--map-topic-gap,36px);min-width:0;position:relative}
+.dock-upper .map-root{height:32px;line-height:20px;padding:6px 10px;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:calc((100cqw - 44px)/2);position:relative;z-index:1}
+.dock-upper .map-topic:only-child .map-root{max-width:100%}
+.dock-upper .map-children{display:grid;grid-template-rows:var(--map-detail-rows,1fr);margin:0;padding:0;overflow:hidden}
+.dock-upper .map-children-inner{min-height:0;overflow:hidden;padding:var(--map-child-gap,8px) 0 var(--map-tail-gap,2px) 38px;transform:translateY(var(--map-child-shift,0px))}
+.dock-upper .map-children-inner>.map-node-list{width:calc(100% - 38px)}
+.dock-upper .map-topic:nth-child(2){transform:translate(var(--map-second-x,0px),var(--map-second-y,0px))}
+.dock-upper .map-topic:nth-child(n+3){opacity:var(--map-other-opacity,1)}
+.dock-upper .map-topic:not(:last-child)::after{content:'';position:absolute;left:16px;top:100%;bottom:auto;border:0;height:var(--map-topic-gap,36px);width:1px;background:#e1e4e3}
+.dock-upper .map-topic:nth-child(2)::before{content:'';position:absolute;left:-12px;top:15.5px;height:1px;width:var(--map-link-width,0px);opacity:var(--map-link-opacity,0);background:#e1e4e3}
+.dock-upper[data-notes-minimum="true"] .map-children{visibility:hidden}
+
+/* Latest point retains its time, dot, title and background throughout.
+   Descriptions dissolve first, then the older title rows yield their height. */
+.dock-upper .notes-points{padding:16px 28px 0;margin:0;gap:var(--point-row-gap,6px);flex:none}
+.dock-upper .point-slot{display:grid;grid-template-rows:1fr;min-height:0}
+.dock-upper .point-slot:not(:first-child){grid-template-rows:var(--point-old-rows,1fr);opacity:var(--point-old-opacity,1);overflow:hidden}
+.dock-upper .point-row{min-height:0;height:auto;padding:0;gap:var(--point-title-gap,21px);overflow:hidden;align-items:stretch}
+.dock-upper .point-copy{min-height:var(--point-row-min,90px);padding:var(--point-copy-padding,12px) 10px;gap:0;justify-content:flex-start;overflow:hidden}
+.dock-upper .point-title{display:block;line-height:20px;min-height:20px;font-size:14px;overflow:hidden;max-height:calc(20px + (var(--point-title-full-height,20px) - 20px) * var(--point-title-expansion,1))}
+.dock-upper .point-title>span{display:block}
+.dock-upper .point-description{display:grid;grid-template-rows:var(--point-description-rows,1fr);opacity:var(--point-description-opacity,1);margin:var(--point-description-gap,6px) 0 0;min-height:0;overflow:hidden}
+.dock-upper .point-description>span{min-height:0;overflow:hidden}
+.dock-upper .point-time{width:63px;flex:0 0 63px;align-self:stretch;position:relative;padding-top:var(--point-time-top,16px);line-height:20px}
+.dock-upper .point-time time{width:42px}
+.dock-upper .point-dot{width:9px;height:9px;margin-top:5.5px;border:0;background:#0006}
+.dock-upper .point-slot:not(:last-child) .point-time::after{content:'';position:absolute;left:58px;top:calc(var(--point-time-top,16px) + 14.5px);bottom:0;border-left:1px solid #0000001f;opacity:var(--point-old-opacity,1)}
+.dock-upper[data-notes-minimum="true"] .point-title>span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dock-upper[data-notes-minimum="true"] .point-time::before{opacity:0}
+
+@media(prefers-reduced-motion:reduce){
+ .dock-upper .cue-reveal,.dock-upper .map-topic,.dock-upper .point-row{transition:none;animation:none}
+}

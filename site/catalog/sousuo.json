@@ -1,0 +1,610 @@
+{
+  "id": "sousuo",
+  "title": "搜索即笔记",
+  "subtitle": "浏览器侧栏：意图、收集、分区、整理与回看",
+  "color": "#222222",
+  "source": {
+    "label": "公开仓库 sousuo-jishiben · 真实样式与匿名示例",
+    "revision": "001323b · 快照 2026-12-04"
+  },
+  "entries": [
+    {
+      "id": "foundations",
+      "title": "当前侧栏视觉与空态",
+      "category": "视觉",
+      "summary": "350px 侧栏使用黑白中性色，原型保留的早期暖色主题不作为当前面板默认。",
+      "rules": [
+        "panel.css 的 .fgp token 是当前主流程依据：#FAFAFA 背景、白卡、黑色正文、黑色 60%/40% 辅助文本。",
+        "中文界面使用 PingFang SC 等系统字体栈，基本字号 12px、行高 1.4。",
+        "空态直接说明可粘贴图片或文字；示例开关和 Toast 只控制本页，不是浏览器扩展。"
+      ],
+      "tokens": [
+        {
+          "name": "sidebar width",
+          "value": "350px",
+          "use": "原型侧栏逻辑宽度"
+        },
+        {
+          "name": "panel palette",
+          "value": "#FAFAFA / #FFF / #000",
+          "use": "背景 / 卡片 / 正文"
+        },
+        {
+          "name": "secondary text",
+          "value": "black 60% / 40%",
+          "use": "次级与辅助"
+        },
+        {
+          "name": "base type",
+          "value": "12px / 1.4",
+          "use": "面板基础字阶"
+        }
+      ],
+      "states": [
+        {
+          "name": "空态",
+          "trigger": "没有素材",
+          "visual": "居中的轻量提示",
+          "behavior": "说明下一步收集方式"
+        },
+        {
+          "name": "专注开启",
+          "trigger": "点击专注按钮",
+          "visual": "开关图形更新",
+          "behavior": "原型切换 search/browse；本页仅改视觉状态"
+        },
+        {
+          "name": "反馈",
+          "trigger": "点击显示反馈",
+          "visual": "深色圆角 Toast",
+          "behavior": "2.8 秒后收起"
+        }
+      ],
+      "usage": {
+        "when": "侧栏面板、紧凑素材列表与空状态。",
+        "avoid": "把 theme.css 顶部早期暖色 dock token 当作现行 .fgp 规范。"
+      },
+      "source": {
+        "label": "公开原型原样 CSS · 匿名状态演示补充",
+        "path": "labs/sousuo/panel.css",
+        "lines": "1–23、238–254、865–891"
+      },
+      "demo": "labs/sousuo/foundations.html",
+      "native": false,
+      "codeFiles": [
+        "labs/sousuo/foundations.html",
+        "labs/sousuo/panel.css",
+        "labs/sousuo/theme.css",
+        "labs/sousuo/lab.css",
+        "labs/sousuo/lab.js"
+      ]
+    },
+    {
+      "id": "gate",
+      "title": "意图输入与按钮拆分",
+      "category": "动效",
+      "summary": "空输入时一个完整浏览按钮；有意图时拆成搜索与浏览两个动作。",
+      "rules": [
+        "入口卡宽 460px、最大宽度留 32px，24px 圆角与 24px 内边距。",
+        "有输入时添加 is-filled：搜索按钮从 0 扩到 82px；浏览按钮从 170px 缩到 82px，并移到 88px。",
+        "颜色/按下变化使用 120ms，按钮布局变化 360ms；卡片进入 240ms。",
+        "可以明确选择随便逛逛；本示例不打开外部搜索，结果在原位置显示。"
+      ],
+      "tokens": [
+        {
+          "name": "gate card",
+          "value": "460px / radius 24px / padding 24px",
+          "use": "入口容器"
+        },
+        {
+          "name": "field",
+          "value": "radius 12px / 1px black 12%",
+          "use": "意图输入"
+        },
+        {
+          "name": "action height",
+          "value": "44px",
+          "use": "两个动作"
+        },
+        {
+          "name": "split motion",
+          "value": "360ms cubic-bezier(.22,1,.36,1)",
+          "use": "布局重分配"
+        },
+        {
+          "name": "enter",
+          "value": "240ms / +8px / scale .98→1",
+          "use": "卡片入场"
+        }
+      ],
+      "states": [
+        {
+          "name": "空",
+          "trigger": "初始或清空",
+          "visual": "只有完整浏览动作",
+          "behavior": "搜索和清空不可操作"
+        },
+        {
+          "name": "有意图",
+          "trigger": "输入非空文本",
+          "visual": "搜索与浏览并列，清空出现",
+          "behavior": "Enter 执行示例搜索"
+        },
+        {
+          "name": "清空",
+          "trigger": "点击清除",
+          "visual": "按钮合回完整浏览动作",
+          "behavior": "焦点回到输入"
+        },
+        {
+          "name": "退出",
+          "trigger": "搜索、浏览或 Esc",
+          "visual": "入口消失，显示选择结果",
+          "behavior": "可再次打开"
+        }
+      ],
+      "usage": {
+        "when": "需要先明确目标，但允许用户有意识地继续浏览时。",
+        "avoid": "只允许搜索、不给浏览出口，或减少动态时仍强制播放位移。"
+      },
+      "source": {
+        "label": "公开原型原样 CSS · 匿名状态演示补充",
+        "path": "labs/sousuo/theme.css",
+        "lines": "201–437"
+      },
+      "demo": "labs/sousuo/gate.html",
+      "native": false,
+      "codeFiles": [
+        "labs/sousuo/gate.html",
+        "labs/sousuo/theme.css",
+        "labs/sousuo/lab.css",
+        "labs/sousuo/lab.js"
+      ]
+    },
+    {
+      "id": "tabs",
+      "title": "分区新增、改名与删除",
+      "category": "导航",
+      "summary": "固定素材入口与用户创建的分区共存，改名在标签内完成。",
+      "rules": [
+        "标签 29px 高、24px 圆角；选中黑字 500，默认黑色 40% 常规字重。",
+        "分区名称上限 16 字；Enter 或失焦提交，Esc 取消，空白不创建新分区。",
+        "新编辑标签用 360ms 宽度展开；素材入口保持固定，不允许删除。",
+        "删除前明确整个分区及内容的范围；当前示例仅修改匿名标签。"
+      ],
+      "tokens": [
+        {
+          "name": "tab",
+          "value": "29px 高 / 6px 14px padding / radius 24px",
+          "use": "导航标签"
+        },
+        {
+          "name": "editor",
+          "value": "100px / maxlength 16",
+          "use": "行内改名"
+        },
+        {
+          "name": "grow",
+          "value": "360ms cubic-bezier(.22,1,.36,1)",
+          "use": "新增分区"
+        },
+        {
+          "name": "delete dialog",
+          "value": "260px / radius 16px / padding 20px",
+          "use": "删除确认"
+        }
+      ],
+      "states": [
+        {
+          "name": "选择",
+          "trigger": "点击分区",
+          "visual": "选中加深并加权",
+          "behavior": "当前内容目标切换"
+        },
+        {
+          "name": "编辑",
+          "trigger": "新增或改名",
+          "visual": "标签转为输入框",
+          "behavior": "Enter/blur 提交，Esc 取消"
+        },
+        {
+          "name": "确认删除",
+          "trigger": "点击删除当前分区",
+          "visual": "显示明确范围的确认",
+          "behavior": "取消保留，删除回到素材入口"
+        }
+      ],
+      "usage": {
+        "when": "让用户按自己的思路组织收集内容。",
+        "avoid": "只显示图标删除且不解释内容范围，或把空白名称写入列表。"
+      },
+      "source": {
+        "label": "公开原型原样 CSS · 匿名状态演示补充",
+        "path": "labs/sousuo/panel.css",
+        "lines": "101–219、850–864"
+      },
+      "demo": "labs/sousuo/tabs.html",
+      "native": false,
+      "codeFiles": [
+        "labs/sousuo/tabs.html",
+        "labs/sousuo/panel.css",
+        "labs/sousuo/theme.css",
+        "labs/sousuo/lab.css",
+        "labs/sousuo/lab.js"
+      ]
+    },
+    {
+      "id": "cards",
+      "title": "素材展开、阅读与编辑",
+      "category": "容器",
+      "summary": "保留卡片收起、展开、已整理、待更新与编辑状态。",
+      "rules": [
+        "素材卡白底、12px 圆角、16px 内边距，收起最大高度 200px。",
+        "长内容底部 56px 淡出提示；展开后移除淡出，并显示独立动作区。",
+        "已整理以 45% 透明度降低强调；待更新保留虚线轮廓，不删除原素材。",
+        "演示提供显式编辑入口；Ctrl/Cmd + Enter 或失焦保存，Esc 取消。"
+      ],
+      "tokens": [
+        {
+          "name": "card",
+          "value": "radius 12px / padding 16px / max-height 200px",
+          "use": "素材容器"
+        },
+        {
+          "name": "body type",
+          "value": "12px / 1.7 / black 80%",
+          "use": "长文本"
+        },
+        {
+          "name": "card motion",
+          "value": "400ms cubic-bezier(.22,1,.36,1)",
+          "use": "内容展开"
+        },
+        {
+          "name": "action reveal",
+          "value": "320ms + opacity 220ms",
+          "use": "下方操作展开"
+        }
+      ],
+      "states": [
+        {
+          "name": "收起",
+          "trigger": "初始",
+          "visual": "限制高度和底部渐隐",
+          "behavior": "可点击或键盘展开"
+        },
+        {
+          "name": "展开",
+          "trigger": "点击卡片",
+          "visual": "完整正文和动作区",
+          "behavior": "可编辑或收起"
+        },
+        {
+          "name": "编辑",
+          "trigger": "点击编辑",
+          "visual": "同位置多行输入",
+          "behavior": "取消恢复原文，保存替换本页文本"
+        },
+        {
+          "name": "已整理/待更新",
+          "trigger": "示例状态按钮",
+          "visual": "透明度 45% / 虚线",
+          "behavior": "仍可回看和编辑"
+        }
+      ],
+      "usage": {
+        "when": "收集素材与整理结论需要并排回看时。",
+        "avoid": "用已整理状态让原素材不可读，或展开时直接销毁原结构。"
+      },
+      "source": {
+        "label": "公开原型原样 CSS · 匿名状态演示补充",
+        "path": "labs/sousuo/panel.css",
+        "lines": "255–365、625–667"
+      },
+      "demo": "labs/sousuo/cards.html",
+      "native": false,
+      "codeFiles": [
+        "labs/sousuo/cards.html",
+        "labs/sousuo/panel.css",
+        "labs/sousuo/theme.css",
+        "labs/sousuo/lab.css",
+        "labs/sousuo/lab.js"
+      ]
+    },
+    {
+      "id": "organize",
+      "title": "整理、失败与重新生成",
+      "category": "反馈",
+      "summary": "待整理素材、忙碌、结果和重试保持明确边界。",
+      "rules": [
+        "有未处理素材时出现快速整理胶囊，正在整理时禁用，文案改为整理中。",
+        "已完成的素材用已整理状态保留；重新生成入口使用浅色胶囊，和首次处理区分。",
+        "失败保留原素材，并允许重试；不把出错视为清空或完成。",
+        "本页 600ms 延迟和固定结果是匿名演示补充，不调用模型，不自动改变真实分区。"
+      ],
+      "tokens": [
+        {
+          "name": "pill",
+          "value": "36px 高 / radius 24px / 14px",
+          "use": "整理主操作"
+        },
+        {
+          "name": "first / redo",
+          "value": "black 80% / white 80%",
+          "use": "首次 / 再生成"
+        },
+        {
+          "name": "material blur",
+          "value": "60px",
+          "use": "胶囊背景材料"
+        },
+        {
+          "name": "disabled",
+          "value": "opacity .5",
+          "use": "忙碌不可重复点击"
+        }
+      ],
+      "states": [
+        {
+          "name": "待整理",
+          "trigger": "新素材加入",
+          "visual": "深色快速整理胶囊",
+          "behavior": "允许开始"
+        },
+        {
+          "name": "忙碌",
+          "trigger": "点击快速整理",
+          "visual": "整理中文案、按钮禁用",
+          "behavior": "不允许重复启动"
+        },
+        {
+          "name": "失败",
+          "trigger": "勾选模拟失败后处理",
+          "visual": "保留原卡片，出现可重试提示",
+          "behavior": "再次操作重试"
+        },
+        {
+          "name": "完成",
+          "trigger": "正常示例处理完成",
+          "visual": "素材淡化、再生成入口",
+          "behavior": "结果明确标示固定示例"
+        }
+      ],
+      "usage": {
+        "when": "异步整理存在耗时与失败的操作。",
+        "avoid": "让忙碌时可重复提交，或在失败后丢失原素材。"
+      },
+      "source": {
+        "label": "公开原型原样 CSS · 匿名状态演示补充",
+        "path": "labs/sousuo/panel.css",
+        "lines": "384–486"
+      },
+      "demo": "labs/sousuo/organize.html",
+      "native": false,
+      "codeFiles": [
+        "labs/sousuo/organize.html",
+        "labs/sousuo/panel.css",
+        "labs/sousuo/theme.css",
+        "labs/sousuo/lab.css",
+        "labs/sousuo/lab.js"
+      ]
+    },
+    {
+      "id": "history",
+      "title": "历史笔记与删除确认",
+      "category": "容器",
+      "summary": "历史卡片先选择，再显露当前条目的删除操作。",
+      "rules": [
+        "历史笔记显示意图名称、日期和分区摘要，列表保留独立卡片。",
+        "选择卡片后以网格轨道展开操作槽，避免每张卡片一直放满操作。",
+        "删除需要确认；删完所有示例后显示原型历史空态。",
+        "本页面不读取扩展历史，也不持久保存删除结果。"
+      ],
+      "tokens": [
+        {
+          "name": "history layout",
+          "value": "flex column / gap 16px",
+          "use": "历史笔记列表"
+        },
+        {
+          "name": "action slot",
+          "value": "0fr→1fr / 320ms",
+          "use": "当前条目的动作"
+        },
+        {
+          "name": "confirm",
+          "value": "white / radius 16px / 260px",
+          "use": "删除范围确认"
+        }
+      ],
+      "states": [
+        {
+          "name": "列表",
+          "trigger": "有两条匿名笔记",
+          "visual": "标题、日期和摘要",
+          "behavior": "选择后显示操作"
+        },
+        {
+          "name": "选择",
+          "trigger": "点击笔记",
+          "visual": "删除操作展开",
+          "behavior": "其他内容保持原位置"
+        },
+        {
+          "name": "删除确认",
+          "trigger": "点击删除",
+          "visual": "说明本条笔记及内容范围",
+          "behavior": "取消保留、确认移除"
+        },
+        {
+          "name": "空",
+          "trigger": "删完两条笔记",
+          "visual": "还没有存过笔记",
+          "behavior": "可恢复匿名样例"
+        }
+      ],
+      "usage": {
+        "when": "已整理结果的查找与管理。",
+        "avoid": "把点击笔记与删除合为一个动作。"
+      },
+      "source": {
+        "label": "公开原型原样 CSS · 匿名状态演示补充",
+        "path": "labs/sousuo/panel.css",
+        "lines": "535–667、850–864"
+      },
+      "demo": "labs/sousuo/history.html",
+      "native": false,
+      "codeFiles": [
+        "labs/sousuo/history.html",
+        "labs/sousuo/panel.css",
+        "labs/sousuo/theme.css",
+        "labs/sousuo/lab.css",
+        "labs/sousuo/lab.js"
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "频道控制与开关",
+      "category": "操作",
+      "summary": "按频道控制拦截范围，默认开启首页、RED、直播。",
+      "rules": [
+        "沿用原型 8 个频道名称，开关按频道独立生效。",
+        "默认开启首页、RED、直播；其余保持关闭。",
+        "每行用 14px 名称与右侧 28px 控件，行间用半像素分隔线。",
+        "原型设置还包含模型连接；规范示例仅展示频道控制，不提供密钥输入或真实网站拦截。"
+      ],
+      "tokens": [
+        {
+          "name": "settings card",
+          "value": "radius 12px / padding 16px / gap 8px",
+          "use": "设置分组"
+        },
+        {
+          "name": "row",
+          "value": "min-height 28px / 14px 文本",
+          "use": "频道项"
+        },
+        {
+          "name": "switch hitbox",
+          "value": "28 × 28px",
+          "use": "开关操作"
+        },
+        {
+          "name": "divider",
+          "value": "0.5px black 12%",
+          "use": "分组内分隔"
+        }
+      ],
+      "states": [
+        {
+          "name": "默认",
+          "trigger": "进入设置",
+          "visual": "首页/RED/直播开启",
+          "behavior": "保持原型默认范围"
+        },
+        {
+          "name": "开启",
+          "trigger": "点击关闭项",
+          "visual": "原 SVG 切换到开启态",
+          "behavior": "状态提示说明被更改频道"
+        },
+        {
+          "name": "关闭",
+          "trigger": "点击开启项",
+          "visual": "切换到关闭图形",
+          "behavior": "仅改当前页面，不拦截网站"
+        }
+      ],
+      "usage": {
+        "when": "提供明确、有限的产品干预范围。",
+        "avoid": "隐藏拦截范围，或在示例站要求访问扩展账号和密钥。"
+      },
+      "source": {
+        "label": "公开原型原样 CSS · 匿名状态演示补充",
+        "path": "labs/sousuo/panel.css",
+        "lines": "677–744"
+      },
+      "demo": "labs/sousuo/settings.html",
+      "native": false,
+      "codeFiles": [
+        "labs/sousuo/settings.html",
+        "labs/sousuo/panel.css",
+        "labs/sousuo/theme.css",
+        "labs/sousuo/lab.css",
+        "labs/sousuo/lab.js"
+      ]
+    },
+    {
+      "id": "collect-focus",
+      "title": "收集入口与偏离提示",
+      "category": "业务模式",
+      "summary": "收集贴近内容，偏离提示给出回到搜索与继续看的选择。",
+      "rules": [
+        "收集胶囊使用白底、35px 圆角、手形图标探出与轻阴影。",
+        "偏离提示在内容旁展示原因与两个动作，保留用户继续浏览的选择权。",
+        "点击收集给出已收集和 Toast；本页使用匿名片段，不监听复制、截屏或网页内容。",
+        "原样式明确隐藏已移除的悬停收图、OCR 和选区气泡，这些能力没有被加回。"
+      ],
+      "tokens": [
+        {
+          "name": "collect capsule",
+          "value": "radius 35px / 16px / shadow 0 4px 10px #0000000F",
+          "use": "收集入口"
+        },
+        {
+          "name": "press",
+          "value": "120ms / scale .96",
+          "use": "收集按下"
+        },
+        {
+          "name": "drift action",
+          "value": "radius 24px / 14px",
+          "use": "返回或继续"
+        }
+      ],
+      "states": [
+        {
+          "name": "可收集",
+          "trigger": "片段出现",
+          "visual": "收集帖子胶囊",
+          "behavior": "显式点击才收集"
+        },
+        {
+          "name": "已收集",
+          "trigger": "点击收集",
+          "visual": "已收集与短反馈",
+          "behavior": "不读取页面以外的信息"
+        },
+        {
+          "name": "可能偏离",
+          "trigger": "提示出现",
+          "visual": "回到搜索 / 我就看看",
+          "behavior": "用户选择去向"
+        },
+        {
+          "name": "继续或返回",
+          "trigger": "点击对应动作",
+          "visual": "提示收起、显示决策",
+          "behavior": "演示不打开外部网站"
+        }
+      ],
+      "usage": {
+        "when": "搜索过程中的轻量收集与注意力提醒。",
+        "avoid": "把猜测当成强制阻断，或恢复原型已砍掉的 OCR 弹层。"
+      },
+      "source": {
+        "label": "公开原型原样 CSS · 匿名状态演示补充",
+        "path": "labs/sousuo/theme.css",
+        "lines": "638–771"
+      },
+      "demo": "labs/sousuo/collect-focus.html",
+      "native": false,
+      "codeFiles": [
+        "labs/sousuo/collect-focus.html",
+        "labs/sousuo/theme.css",
+        "labs/sousuo/lab.css",
+        "labs/sousuo/lab.js"
+      ]
+    }
+  ]
+}

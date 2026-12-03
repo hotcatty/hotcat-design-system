@@ -1,0 +1,468 @@
+{
+  "id": "wordjar",
+  "title": "WordJar · 单词罐",
+  "subtitle": "macOS 原生工具：查词浮窗、生词本、快捷键与权限 · Web 表达",
+  "color": "#007AFF",
+  "source": {
+    "label": "现有 WordJar SwiftUI 源码",
+    "revision": "2026-12-04 只读快照 · 网页示例不运行原生服务"
+  },
+  "entries": [
+    {
+      "id": "popup",
+      "title": "查词浮窗与材料",
+      "category": "视觉",
+      "summary": "原生材料卡只保留词头、朗读、核心释义和已入本状态。",
+      "rules": [
+        "PopupView 原生使用 hudWindow 材料；网页背景滤镜和明暗切换仅用于近似展示，不定义系统材质的固定颜色。",
+        "词卡宽 320、连续圆角 14，水平内边距 16、顶部 14、底部 12。",
+        "词头 20px semibold，释义 13.5px、行间额外 3px，段间 6px，页脚 11px。",
+        "未找到词条也有明确释义占位；关闭按钮与 Esc 退出。本页朗读仅显示说明。"
+      ],
+      "tokens": [
+        {
+          "name": "accent",
+          "value": "#007AFF",
+          "use": "资源色值的近似十六进制"
+        },
+        {
+          "name": "popup",
+          "value": "320px / radius14",
+          "use": "原生卡片宽度"
+        },
+        {
+          "name": "spacing",
+          "value": "16px horizontal / 14px top / 12px bottom",
+          "use": "卡片留白"
+        },
+        {
+          "name": "type",
+          "value": "20 / 13.5 / 11px",
+          "use": "词头 / 释义 / 状态"
+        },
+        {
+          "name": "shadow",
+          "value": "black35% / radius20 / y10",
+          "use": "卡片悬浮感"
+        }
+      ],
+      "states": [
+        {
+          "name": "命中",
+          "trigger": "显示匿名词条",
+          "visual": "核心中文释义与已记入状态",
+          "behavior": "支持选择文字"
+        },
+        {
+          "name": "未找到",
+          "trigger": "点击示例按钮",
+          "visual": "显示系统词典未找到中文释义",
+          "behavior": "不给空白结果"
+        },
+        {
+          "name": "退出",
+          "trigger": "关闭或 Esc",
+          "visual": "词卡隐藏",
+          "behavior": "再次查词可恢复"
+        }
+      ],
+      "usage": {
+        "when": "桌面查词这类需要迅速读懂、迅速离开的辅助界面。",
+        "avoid": "让例句和营销占用主要位置，或把网页滤镜当作原生材料实现。"
+      },
+      "source": {
+        "label": "Popup/PopupView.swift · 原生规则的 Web 转译",
+        "path": "labs/wordjar/source-ui.txt",
+        "lines": "1–103"
+      },
+      "demo": "labs/wordjar/popup.html",
+      "native": false,
+      "codeFiles": [
+        "labs/wordjar/popup.html",
+        "labs/wordjar/lab.css",
+        "labs/wordjar/lab.js",
+        "labs/wordjar/source-ui.txt"
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "title": "生词本搜索与列表",
+      "category": "输入",
+      "summary": "搜索单词或中文释义，行内保留频次、时间和轻量操作。",
+      "rules": [
+        "原生单词匹配不区分大小写，释义按输入文本包含匹配。",
+        "窗口最小 560×460，主窗口初始 620×520；网页为嵌入容器适配小屏。",
+        "列表词头 14px semibold，释义 12.5px 最多三行，右侧频次 11px、时间 10px。",
+        "单条删除直接移除当前列表；本例只修改匿名样本，无匹配文案是网页补充。"
+      ],
+      "tokens": [
+        {
+          "name": "search",
+          "value": "max-width240 / radius8 / 13px",
+          "use": "搜索区域"
+        },
+        {
+          "name": "row spacing",
+          "value": "12px gap / inset 8px 12px",
+          "use": "列表密度"
+        },
+        {
+          "name": "definition",
+          "value": "12.5px / 3 lines",
+          "use": "释义摘要"
+        },
+        {
+          "name": "metadata",
+          "value": "11 / 10px",
+          "use": "次数 / 时间"
+        }
+      ],
+      "states": [
+        {
+          "name": "全部",
+          "trigger": "搜索为空",
+          "visual": "显示全部匿名词条",
+          "behavior": "计数表示总词量"
+        },
+        {
+          "name": "匹配",
+          "trigger": "输入单词片段或释义",
+          "visual": "只显示符合项",
+          "behavior": "清空恢复全部"
+        },
+        {
+          "name": "无匹配",
+          "trigger": "输入不命中内容",
+          "visual": "显示可恢复提示（Web 补充）",
+          "behavior": "保留原列表"
+        },
+        {
+          "name": "删除",
+          "trigger": "点击行内删除",
+          "visual": "该词从本页移除",
+          "behavior": "长期档案不受影响"
+        }
+      ],
+      "usage": {
+        "when": "个人查词历史的回看和检索。",
+        "avoid": "把删列表误写成连长期档案一起删除。"
+      },
+      "source": {
+        "label": "Vocabulary/VocabularyView.swift · 原生规则的 Web 转译",
+        "path": "labs/wordjar/source-ui.txt",
+        "lines": "105–270"
+      },
+      "demo": "labs/wordjar/vocabulary.html",
+      "native": false,
+      "codeFiles": [
+        "labs/wordjar/vocabulary.html",
+        "labs/wordjar/lab.css",
+        "labs/wordjar/lab.js",
+        "labs/wordjar/source-ui.txt"
+      ]
+    },
+    {
+      "id": "empty-menu",
+      "title": "空态与菜单栏入口",
+      "category": "导航",
+      "summary": "菜单栏是常驻入口，空生词本直接说明查词动作。",
+      "rules": [
+        "原生常驻菜单栏、Dock 不占位；菜单按查词、生词本、偏好设置、退出组织。",
+        "空态使用 44px 轻图形、14px 中等标题和 12px 次级操作说明。",
+        "原生空态文字硬编码默认 ⌘1；本分支保留默认场景，不声称会自动同步自定义组合。",
+        "网页菜单只报告选择，不调用 AppKit、系统剪贴板或退出应用。"
+      ],
+      "tokens": [
+        {
+          "name": "empty stack",
+          "value": "12px gap",
+          "use": "空态节奏"
+        },
+        {
+          "name": "empty type",
+          "value": "44px symbol / 14px title / 12px help",
+          "use": "图形与文案"
+        },
+        {
+          "name": "menu",
+          "value": "macOS native NSMenu",
+          "use": "原生入口层级"
+        }
+      ],
+      "states": [
+        {
+          "name": "空",
+          "trigger": "0 个词",
+          "visual": "说明还没有单词与查词方式",
+          "behavior": "为下一次真实使用提供方向"
+        },
+        {
+          "name": "菜单打开",
+          "trigger": "点击菜单栏入口",
+          "visual": "显示四类功能",
+          "behavior": "方向键移动，Esc 退出"
+        },
+        {
+          "name": "选择",
+          "trigger": "点击菜单项",
+          "visual": "报告当前选择",
+          "behavior": "演示不执行系统动作"
+        }
+      ],
+      "usage": {
+        "when": "后台常驻、按需唤出的 macOS 工具。",
+        "avoid": "空态只写暂无数据，或假装网页能直接退出原生应用。"
+      },
+      "source": {
+        "label": "App/MenuBarController.swift · 原生规则的 Web 转译",
+        "path": "labs/wordjar/source-ui.txt",
+        "lines": "503–536"
+      },
+      "demo": "labs/wordjar/empty-menu.html",
+      "native": false,
+      "codeFiles": [
+        "labs/wordjar/empty-menu.html",
+        "labs/wordjar/lab.css",
+        "labs/wordjar/lab.js",
+        "labs/wordjar/source-ui.txt"
+      ]
+    },
+    {
+      "id": "hotkey",
+      "title": "快捷键录制",
+      "category": "输入",
+      "summary": "点击进入录制态，组合有效才替换旧快捷键。",
+      "rules": [
+        "默认快捷键 ⌘1；录制态提示请按下新的组合键。",
+        "至少有 Command、Option、Control、Shift 中一个修饰键，避免普通按键被占用。",
+        "录制态以 accent15% 背景和 1px 强调边框显示，正常态 primary8% 底。",
+        "网页只在控件获得焦点时捕获；Esc 取消和文本错误说明是补充，不注册全局快捷键。"
+      ],
+      "tokens": [
+        {
+          "name": "recorder",
+          "value": "min-width110 / radius6",
+          "use": "快捷键槽"
+        },
+        {
+          "name": "type",
+          "value": "13px medium monospace",
+          "use": "组合键"
+        },
+        {
+          "name": "padding",
+          "value": "6px vertical / 12px horizontal",
+          "use": "点击区域"
+        },
+        {
+          "name": "recording",
+          "value": "accent15% fill / 1px accent border",
+          "use": "录制状态"
+        }
+      ],
+      "states": [
+        {
+          "name": "默认",
+          "trigger": "未录制",
+          "visual": "显示当前组合",
+          "behavior": "点击才进入录制"
+        },
+        {
+          "name": "录制中",
+          "trigger": "点击录制框",
+          "visual": "提示等待组合键",
+          "behavior": "保留旧配置直到有效提交"
+        },
+        {
+          "name": "无修饰键",
+          "trigger": "只按普通字符",
+          "visual": "说明需要修饰键",
+          "behavior": "不替换旧值"
+        },
+        {
+          "name": "有效组合",
+          "trigger": "按含修饰键的组合",
+          "visual": "显示新组合",
+          "behavior": "保存到本页并结束"
+        },
+        {
+          "name": "取消",
+          "trigger": "Esc",
+          "visual": "恢复旧组合",
+          "behavior": "Web 演示补充"
+        }
+      ],
+      "usage": {
+        "when": "需要用户自定义且避免误占普通输入的快捷键。",
+        "avoid": "用户未进入录制态时拦截全局按键。"
+      },
+      "source": {
+        "label": "App/SettingsView.swift · 原生规则的 Web 转译",
+        "path": "labs/wordjar/source-ui.txt",
+        "lines": "272–501"
+      },
+      "demo": "labs/wordjar/hotkey.html",
+      "native": false,
+      "codeFiles": [
+        "labs/wordjar/hotkey.html",
+        "labs/wordjar/lab.css",
+        "labs/wordjar/lab.js",
+        "labs/wordjar/source-ui.txt"
+      ]
+    },
+    {
+      "id": "permissions",
+      "title": "权限与通用设置",
+      "category": "反馈",
+      "summary": "未授权时说明失去的能力，授权后把动作换成重新检查。",
+      "rules": [
+        "原生权限依赖辅助功能，以绿勾或橙色警告表达是否可读选中文本。",
+        "未授权的主要动作是打开系统设置，已授权切成次级重新检查。",
+        "通用卡使用 14px 内边距、10px 连续圆角、primary6% 填充和 primary8% 细边。",
+        "本例中的授权、启动项都只模拟，不发起真实系统权限。"
+      ],
+      "tokens": [
+        {
+          "name": "settings layout",
+          "value": "padding24 / section gap20",
+          "use": "偏好页面"
+        },
+        {
+          "name": "card",
+          "value": "padding14 / radius10 / border .5px",
+          "use": "设置组"
+        },
+        {
+          "name": "title / help",
+          "value": "13px / 11px",
+          "use": "设置内容"
+        },
+        {
+          "name": "permission icon",
+          "value": "16px system symbol",
+          "use": "状态反馈"
+        }
+      ],
+      "states": [
+        {
+          "name": "未授权",
+          "trigger": "初始示例",
+          "visual": "橙色状态和主行动",
+          "behavior": "说明无法读取选中单词"
+        },
+        {
+          "name": "已授权",
+          "trigger": "切换示例状态",
+          "visual": "绿色图标、次级检查动作",
+          "behavior": "说明功能可用"
+        },
+        {
+          "name": "检查",
+          "trigger": "点击重新检查",
+          "visual": "保留当前示例结果",
+          "behavior": "不查询系统状态"
+        },
+        {
+          "name": "开机启动",
+          "trigger": "点击开关",
+          "visual": "偏好值变化",
+          "behavior": "不改系统启动项"
+        }
+      ],
+      "usage": {
+        "when": "能力受到操作系统权限影响时。",
+        "avoid": "只写失败而不说明原因，或在规范站索取权限。"
+      },
+      "source": {
+        "label": "App/SettingsView.swift · 原生规则的 Web 转译",
+        "path": "labs/wordjar/source-ui.txt",
+        "lines": "272–501"
+      },
+      "demo": "labs/wordjar/permissions.html",
+      "native": false,
+      "codeFiles": [
+        "labs/wordjar/permissions.html",
+        "labs/wordjar/lab.css",
+        "labs/wordjar/lab.js",
+        "labs/wordjar/source-ui.txt"
+      ]
+    },
+    {
+      "id": "data",
+      "title": "数据范围与清空确认",
+      "category": "业务模式",
+      "summary": "把可清空的列表与保留的长期档案分开说明。",
+      "rules": [
+        "原生 JSON 是当前结构化列表，Markdown 是追加式长期档案。",
+        "设置里的清空确认明确只清当前列表和 JSON，vocabulary.md 不会删除。",
+        "整理版 Markdown 导出基于当前列表；示例用预览替代系统保存面板。",
+        "源码中生词本顶部菜单还存在直接清空路径，和设置确认路径不完全一致；这是现有行为差异，未擅自宣称已统一。"
+      ],
+      "tokens": [
+        {
+          "name": "data group",
+          "value": "10px internal gap / padding14",
+          "use": "文件与操作分组"
+        },
+        {
+          "name": "file name",
+          "value": "10px monospace",
+          "use": "文件身份"
+        },
+        {
+          "name": "danger",
+          "value": "native destructive role",
+          "use": "清空范围"
+        },
+        {
+          "name": "dialog",
+          "value": "原生 NSAlert；Web 近似",
+          "use": "确认与取消"
+        }
+      ],
+      "states": [
+        {
+          "name": "有词条",
+          "trigger": "初始3条匿名词",
+          "visual": "显示当前数量和两类文件",
+          "behavior": "不展示本机绝对路径"
+        },
+        {
+          "name": "请求清空",
+          "trigger": "点击清空",
+          "visual": "明确不会删长期档案",
+          "behavior": "取消保持数量"
+        },
+        {
+          "name": "确认",
+          "trigger": "点击清空确认",
+          "visual": "当前数量归零",
+          "behavior": "长期档案仍保留"
+        },
+        {
+          "name": "导出示例",
+          "trigger": "点击预览",
+          "visual": "显示匿名 Markdown",
+          "behavior": "不操作本地文件"
+        }
+      ],
+      "usage": {
+        "when": "当前工作集与长期日志具有不同删除范围时。",
+        "avoid": "用清空数据统称多个范围，或暴露真实生词记录与本机路径。"
+      },
+      "source": {
+        "label": "App/SettingsView.swift · 原生规则的 Web 转译",
+        "path": "labs/wordjar/source-ui.txt",
+        "lines": "272–501"
+      },
+      "demo": "labs/wordjar/data.html",
+      "native": false,
+      "codeFiles": [
+        "labs/wordjar/data.html",
+        "labs/wordjar/lab.css",
+        "labs/wordjar/lab.js",
+        "labs/wordjar/source-ui.txt"
+      ]
+    }
+  ]
+}

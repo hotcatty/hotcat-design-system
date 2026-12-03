@@ -1,0 +1,597 @@
+{
+  "id": "wellcee",
+  "title": "Wellcee · 房源发布",
+  "subtitle": "真实发布表单：类型选择、房源信息、校验与审核反馈",
+  "color": "#2DB6B6",
+  "source": {
+    "label": "现有独立原型工作区",
+    "revision": "style.css 2026-11-13 · 快照 2026-12-04"
+  },
+  "entries": [
+    {
+      "id": "foundations",
+      "title": "色彩、字体与主操作",
+      "category": "视觉",
+      "summary": "以现存 Wellcee 发布原型的视觉为准，保留主色版本冲突的说明。",
+      "rules": [
+        "当前 style.css 的 --brand 为 #2DB6B6；初始需求稿写 #5BB3B4，尚未统一。本分支保留当前实现。",
+        "中文使用 PingFang SC、Noto Sans SC 等系统字体栈，不强制议小豆的 MiSans。",
+        "出租类型采用整块选中背景和白字；主操作与轻量标签保持各自形态。",
+        "示例容器采用 390px 内容宽度，缩短展示高度；原型逻辑画布为 390 × 844。"
+      ],
+      "tokens": [
+        {
+          "name": "--brand",
+          "value": "#2DB6B6",
+          "use": "当前主色"
+        },
+        {
+          "name": "--ink",
+          "value": "#151515",
+          "use": "主要文字"
+        },
+        {
+          "name": "--fill",
+          "value": "#F7F7F7",
+          "use": "输入背景"
+        },
+        {
+          "name": "--line",
+          "value": "#F2F2F2",
+          "use": "分隔线"
+        },
+        {
+          "name": "主按钮",
+          "value": "48px 高 / 12px 圆角 / 17px 字号",
+          "use": "发布主动作"
+        },
+        {
+          "name": "出租类型卡",
+          "value": "≥76px 高 / 16px 圆角",
+          "use": "整租与合租"
+        }
+      ],
+      "states": [
+        {
+          "name": "默认",
+          "trigger": "未选择出租类型",
+          "visual": "浅灰底；标题灰色",
+          "behavior": "可选择整租或合租"
+        },
+        {
+          "name": "已选择",
+          "trigger": "点击任一卡片",
+          "visual": "主色底和白色文字",
+          "behavior": "同一组只保留一个选中项"
+        },
+        {
+          "name": "键盘焦点",
+          "trigger": "Tab 到达控件",
+          "visual": "2px 品牌色外轮廓 / 3px offset",
+          "behavior": "保留可见键盘位置"
+        }
+      ],
+      "usage": {
+        "when": "搭建发布表单及同项目轻量移动界面。",
+        "avoid": "把 brief 的颜色悄悄替换进现存 CSS，或把全部项目统一成这个品牌色。"
+      },
+      "source": {
+        "label": "现有原型 CSS · 独立状态封装",
+        "path": "labs/wellcee/source.css",
+        "lines": "1–11、37–47、95–96"
+      },
+      "demo": "labs/wellcee/foundations.html",
+      "native": false,
+      "codeFiles": [
+        "labs/wellcee/foundations.html",
+        "labs/wellcee/source.css",
+        "labs/wellcee/lab.css",
+        "labs/wellcee/lab.js"
+      ]
+    },
+    {
+      "id": "navigation",
+      "title": "发布入口与底部导航",
+      "category": "导航",
+      "summary": "底部面板把发布房源与发布动态分成两个明确目的。",
+      "rules": [
+        "底部面板使用 22px 顶部圆角，主入口有品牌色底，次入口用浅色底。",
+        "每个入口同时给出动作标题和内容范围，不只留下图标。",
+        "关闭与点击背景均回到原位置；示例选择后显示选中目的，不跳转到后端。"
+      ],
+      "tokens": [
+        {
+          "name": "entry-sheet",
+          "value": "22px 22px 0 0",
+          "use": "底部入口圆角"
+        },
+        {
+          "name": "entry padding",
+          "value": "24px 18px 36px",
+          "use": "面板留白"
+        },
+        {
+          "name": "entry-card",
+          "value": "≥100px 高 / 14px 圆角",
+          "use": "发布目的入口"
+        },
+        {
+          "name": "secondary",
+          "value": "#E3F3F6 / #5A9AAB",
+          "use": "次入口背景与文字"
+        }
+      ],
+      "states": [
+        {
+          "name": "展开",
+          "trigger": "点击发布",
+          "visual": "出现遮罩与底部入口面板",
+          "behavior": "焦点进入面板"
+        },
+        {
+          "name": "选择房源",
+          "trigger": "点击发布房源",
+          "visual": "关闭面板并显示选中结果",
+          "behavior": "继续房源发布任务"
+        },
+        {
+          "name": "选择动态",
+          "trigger": "点击发布动态",
+          "visual": "关闭面板并显示选中结果",
+          "behavior": "继续动态发布任务"
+        },
+        {
+          "name": "取消",
+          "trigger": "关闭、Esc 或点击背景",
+          "visual": "移除面板和遮罩",
+          "behavior": "还原触发按钮焦点"
+        }
+      ],
+      "usage": {
+        "when": "一个入口对应不同发布目的时。",
+        "avoid": "把两个不同内容任务混入同一个长表单。"
+      },
+      "source": {
+        "label": "现有原型 CSS · 独立状态封装",
+        "path": "labs/wellcee/source.css",
+        "lines": "119–130"
+      },
+      "demo": "labs/wellcee/navigation.html",
+      "native": false,
+      "codeFiles": [
+        "labs/wellcee/navigation.html",
+        "labs/wellcee/source.css",
+        "labs/wellcee/lab.css",
+        "labs/wellcee/lab.js"
+      ]
+    },
+    {
+      "id": "rental-fields",
+      "title": "出租类型与条件字段",
+      "category": "输入",
+      "summary": "先选出租类型、租期，再展示必要字段。",
+      "rules": [
+        "整租显示全屋面积；合租显示房间面积并增加主卧、次卧选择。",
+        "短租显示日租金和押金；长租、租期不限显示月租金和押金。",
+        "租金需大于 0；押金可为 0，但不可留空。示例保留当前页面输入，未写入存储。",
+        "当前选项使用品牌色实底，未选项保持白底细边框。"
+      ],
+      "tokens": [
+        {
+          "name": "field row",
+          "value": "≥58px",
+          "use": "字段行高度"
+        },
+        {
+          "name": "label",
+          "value": "16px / 600",
+          "use": "字段名"
+        },
+        {
+          "name": "input",
+          "value": "15px / 40px 高",
+          "use": "行内输入"
+        },
+        {
+          "name": "pills",
+          "value": "7px 14px padding / 6px radius",
+          "use": "租期与卧室选择"
+        },
+        {
+          "name": "unit",
+          "value": "11px",
+          "use": "m² 与 RMB 单位"
+        }
+      ],
+      "states": [
+        {
+          "name": "尚未选择",
+          "trigger": "首次打开",
+          "visual": "所有选择保持默认",
+          "behavior": "先选择出租类型和租期"
+        },
+        {
+          "name": "合租",
+          "trigger": "选择合租",
+          "visual": "显示主卧、次卧和房间面积",
+          "behavior": "按出租房间填写"
+        },
+        {
+          "name": "整租",
+          "trigger": "选择整租",
+          "visual": "隐藏卧室类型，面积标签调整",
+          "behavior": "按整套房屋填写"
+        },
+        {
+          "name": "短租",
+          "trigger": "选择短租",
+          "visual": "日租金 + 押金",
+          "behavior": "不同时展示月租金"
+        },
+        {
+          "name": "长租或不限",
+          "trigger": "选择长租或租期不限",
+          "visual": "月租金 + 押金",
+          "behavior": "切换时保留已填写的示例价格"
+        }
+      ],
+      "usage": {
+        "when": "发布信息随上游选择发生变化时。",
+        "avoid": "提前展示所有互斥字段，或切换选项后清空无关用户输入。"
+      },
+      "source": {
+        "label": "现有原型 CSS · 独立状态封装",
+        "path": "labs/wellcee/source.css",
+        "lines": "37–62"
+      },
+      "demo": "labs/wellcee/rental-fields.html",
+      "native": false,
+      "codeFiles": [
+        "labs/wellcee/rental-fields.html",
+        "labs/wellcee/source.css",
+        "labs/wellcee/lab.css",
+        "labs/wellcee/lab.js"
+      ]
+    },
+    {
+      "id": "photos",
+      "title": "照片与数量校验",
+      "category": "输入",
+      "summary": "四列照片网格、删除操作与最小提交数量。",
+      "rules": [
+        "照片最少 3 张、最多 20 张；未达 3 张时说明还差几张。",
+        "网格保留每张照片的独立移除按钮。示例使用匿名占位图，不打开相册或上传。",
+        "原型还支持可选视频，超过 300 秒会拒绝；本组件聚焦照片状态，不伪装为视频上传器。"
+      ],
+      "tokens": [
+        {
+          "name": "photos grid",
+          "value": "4 列 / 10px gap",
+          "use": "照片排列"
+        },
+        {
+          "name": "photo item",
+          "value": "80px 高 / 10px radius",
+          "use": "图片容器"
+        },
+        {
+          "name": "remove",
+          "value": "18px × 18px",
+          "use": "单张移除"
+        },
+        {
+          "name": "数量",
+          "value": "3–20 张",
+          "use": "提交与容量限制"
+        }
+      ],
+      "states": [
+        {
+          "name": "空",
+          "trigger": "初始或点击清空",
+          "visual": "显示 0/20",
+          "behavior": "可添加匿名示例照片"
+        },
+        {
+          "name": "不足",
+          "trigger": "1–2 张时校验",
+          "visual": "显示还差 N 张",
+          "behavior": "保持已添加照片"
+        },
+        {
+          "name": "可提交",
+          "trigger": "达到 3 张",
+          "visual": "显示符合当前规则",
+          "behavior": "仍可继续添加"
+        },
+        {
+          "name": "已满",
+          "trigger": "达到 20 张",
+          "visual": "添加按钮禁用",
+          "behavior": "可先移除再添加"
+        },
+        {
+          "name": "删除",
+          "trigger": "点击照片右上角",
+          "visual": "移除该张并更新计数",
+          "behavior": "立即重新计算容量"
+        }
+      ],
+      "usage": {
+        "when": "房源照片收集和最低信息量提示。",
+        "avoid": "用笼统的“上传失败”代替缺失数量，或未经操作打开文件选择器。"
+      },
+      "source": {
+        "label": "现有原型 CSS · 独立状态封装",
+        "path": "labs/wellcee/source.css",
+        "lines": "66–75、91"
+      },
+      "demo": "labs/wellcee/photos.html",
+      "native": false,
+      "codeFiles": [
+        "labs/wellcee/photos.html",
+        "labs/wellcee/source.css",
+        "labs/wellcee/lab.css",
+        "labs/wellcee/lab.js"
+      ]
+    },
+    {
+      "id": "form-states",
+      "title": "表单状态与保存开关",
+      "category": "反馈",
+      "summary": "错误落在字段附近，描述保留计数，图片保存默认关闭。",
+      "rules": [
+        "校验错误在相关字段行内出现，同时将焦点移回第一个无效字段。",
+        "房源描述上限 2046 字，个人描述上限 200 字；字符计数贴近输入区域。",
+        "发布后保存图片至相册默认关闭，使用 36 × 22 开关。",
+        "本演示仅内存保留输入，不读取或写入原型的草稿；提示明确写当前页面。"
+      ],
+      "tokens": [
+        {
+          "name": "房源描述",
+          "value": "112px 高 / 14px 字号 / 1.6 行高",
+          "use": "多行输入"
+        },
+        {
+          "name": "个人描述",
+          "value": "88px 高",
+          "use": "短介绍"
+        },
+        {
+          "name": "textarea radius",
+          "value": "10px",
+          "use": "文字区域"
+        },
+        {
+          "name": "switch",
+          "value": "36 × 22px / 18px knob",
+          "use": "保存至相册"
+        },
+        {
+          "name": "switch motion",
+          "value": "200ms / 14px 位移",
+          "use": "开关变化"
+        },
+        {
+          "name": "error",
+          "value": "#D36B58 / 12px / 1.5",
+          "use": "字段错误"
+        }
+      ],
+      "states": [
+        {
+          "name": "空白提交",
+          "trigger": "未填写正数面积后检查",
+          "visual": "字段旁显示具体原因",
+          "behavior": "标记 aria-invalid 并聚焦输入"
+        },
+        {
+          "name": "修正",
+          "trigger": "重新编辑面积",
+          "visual": "清除原字段错误",
+          "behavior": "保留描述和其他内容"
+        },
+        {
+          "name": "计数",
+          "trigger": "输入描述",
+          "visual": "即时更新当前长度/上限",
+          "behavior": "达到 maxlength 后停止新增"
+        },
+        {
+          "name": "关闭",
+          "trigger": "初始",
+          "visual": "灰色轨道和左侧滑块",
+          "behavior": "不请求相册权限"
+        },
+        {
+          "name": "开启",
+          "trigger": "点击开关",
+          "visual": "品牌轨道和右侧滑块",
+          "behavior": "只更新当前示例状态"
+        }
+      ],
+      "usage": {
+        "when": "连续填写、多选偏好与错误恢复。",
+        "avoid": "错误后清空整个表单，或把保存照片的开关默认勾上。"
+      },
+      "source": {
+        "label": "现有原型 CSS · 独立状态封装",
+        "path": "labs/wellcee/source.css",
+        "lines": "85–99"
+      },
+      "demo": "labs/wellcee/form-states.html",
+      "native": false,
+      "codeFiles": [
+        "labs/wellcee/form-states.html",
+        "labs/wellcee/source.css",
+        "labs/wellcee/lab.css",
+        "labs/wellcee/lab.js"
+      ]
+    },
+    {
+      "id": "layout-dialog",
+      "title": "户型选择弹层",
+      "category": "容器",
+      "summary": "三个数值列独立调整，确认才提交草稿值。",
+      "rules": [
+        "卧室范围 1–9，客厅和卫生间范围 0–6；不能越过边界。",
+        "中间行用浅灰选中背景，并用更深更大的数字表示当前值。",
+        "面板内保持草稿；确认写入字段，取消、Esc 或背景点击保留旧值。",
+        "原型还支持滚轮调整；独立示例以点击相邻数字展示同一状态。"
+      ],
+      "tokens": [
+        {
+          "name": "layout-sheet radius",
+          "value": "16px 16px 0 0",
+          "use": "底部选择器"
+        },
+        {
+          "name": "head height",
+          "value": "48px",
+          "use": "取消、标题和确认"
+        },
+        {
+          "name": "wheel row",
+          "value": "44px",
+          "use": "相邻数值行"
+        },
+        {
+          "name": "selected highlight",
+          "value": "#F3F3F3 / 12px radius",
+          "use": "当前选中背景"
+        },
+        {
+          "name": "selected type",
+          "value": "18px / 500",
+          "use": "当前数字"
+        }
+      ],
+      "states": [
+        {
+          "name": "打开",
+          "trigger": "点击户型",
+          "visual": "复制当前值到面板草稿",
+          "behavior": "保持字段值不变"
+        },
+        {
+          "name": "调整",
+          "trigger": "点击上下相邻数字",
+          "visual": "中间数字与高亮同步",
+          "behavior": "只修改草稿"
+        },
+        {
+          "name": "到达边界",
+          "trigger": "卧室 1/9 或客厅卫生间 0/6",
+          "visual": "越界选项不可操作",
+          "behavior": "不生成非法组合"
+        },
+        {
+          "name": "取消",
+          "trigger": "取消、Esc、背景",
+          "visual": "关闭面板",
+          "behavior": "回到原户型"
+        },
+        {
+          "name": "确认",
+          "trigger": "点击确认",
+          "visual": "字段显示新户型",
+          "behavior": "关闭面板并还原焦点"
+        }
+      ],
+      "usage": {
+        "when": "少量整数、组合型字段的移动端选择。",
+        "avoid": "每一次滚动都立即提交，导致取消无效。"
+      },
+      "source": {
+        "label": "现有原型 CSS · 独立状态封装",
+        "path": "labs/wellcee/source.css",
+        "lines": "142–161"
+      },
+      "demo": "labs/wellcee/layout-dialog.html",
+      "native": false,
+      "codeFiles": [
+        "labs/wellcee/layout-dialog.html",
+        "labs/wellcee/source.css",
+        "labs/wellcee/lab.css",
+        "labs/wellcee/lab.js"
+      ]
+    },
+    {
+      "id": "submission-flow",
+      "title": "提交与审核状态",
+      "category": "业务模式",
+      "summary": "把字段校验、审核反馈和后续查看连接起来。",
+      "rules": [
+        "完整原型检查类型、户型、面积、合租卧室类型、楼层整数、位置、照片、租期、租金和押金。",
+        "本页面只截取位置、月租金和 3 张照片，明确标记为局部流程演示；不等同完整发布表单。",
+        "提交结果写“已提交，审核中”，避免把排队审核写成已公开发布。",
+        "审核提示给出 24 小时内审核、查看房源和发布规则入口；这里展示原型文案，不承诺真实平台审核时效。"
+      ],
+      "tokens": [
+        {
+          "name": "result width",
+          "value": "300px",
+          "use": "提交反馈卡"
+        },
+        {
+          "name": "result radius",
+          "value": "7px",
+          "use": "卡片圆角"
+        },
+        {
+          "name": "result action",
+          "value": "44px 高 / 13px radius",
+          "use": "查看房源"
+        },
+        {
+          "name": "result title",
+          "value": "16px / 600",
+          "use": "审核中标题"
+        }
+      ],
+      "states": [
+        {
+          "name": "缺少信息",
+          "trigger": "空白提交或数量不足",
+          "visual": "显示具体缺失字段",
+          "behavior": "聚焦第一个需要处理的位置"
+        },
+        {
+          "name": "信息齐备",
+          "trigger": "填写位置、正数月租金、3 张示例图",
+          "visual": "出现审核反馈卡",
+          "behavior": "仅当前页面模拟，不发送数据"
+        },
+        {
+          "name": "审核中",
+          "trigger": "反馈卡已打开",
+          "visual": "品牌色头部和完成符号",
+          "behavior": "说明审核状态与原型时效文案"
+        },
+        {
+          "name": "查看规则",
+          "trigger": "点击发布规则",
+          "visual": "解释审核与未通过处理方式",
+          "behavior": "可关闭回到表单"
+        }
+      ],
+      "usage": {
+        "when": "提交不会立即公开，需要后续审核的内容。",
+        "avoid": "用成功图标暗示已审核通过，或让静态演示向真实服务提交。"
+      },
+      "source": {
+        "label": "现有原型 CSS · 独立状态封装",
+        "path": "labs/wellcee/source.css",
+        "lines": "131–141"
+      },
+      "demo": "labs/wellcee/submission-flow.html",
+      "native": false,
+      "codeFiles": [
+        "labs/wellcee/submission-flow.html",
+        "labs/wellcee/source.css",
+        "labs/wellcee/lab.css",
+        "labs/wellcee/lab.js"
+      ]
+    }
+  ]
+}
