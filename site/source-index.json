@@ -1,0 +1,4600 @@
+{
+  "schema_version": 1,
+  "site": "https://hotcatty.github.io/hotcat-design-system/",
+  "specification_url": "https://hotcatty.github.io/hotcat-design-system/design-system.md",
+  "articles_url": "https://hotcatty.github.io/hotcat-design-system/articles.json",
+  "description": "每张配图与交互示例对应的真实 HTML、CSS、JavaScript 文件。可直接请求 source_files 中的 URL，无需打开页面按钮。render_parameters 用于定位共享渲染器中的具体配图。",
+  "figures": [
+    {
+      "id": "yixiaodou/overview/workspace",
+      "project": "yixiaodou",
+      "article": "议小豆设计规范",
+      "title": "围绕当前会议展开",
+      "caption": "工作区结构 · 使用议小豆组件绘制",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/overview/workspace",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?view=layout",
+      "render_parameters": {
+        "view": "layout"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/overview/language",
+      "project": "yixiaodou",
+      "article": "议小豆设计规范",
+      "title": "从文字到状态，保持同一种表达",
+      "caption": "同一内容区域的四种状态",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/overview/language",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?view=states",
+      "render_parameters": {
+        "view": "states"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/foundations/foundations-1",
+      "project": "yixiaodou",
+      "article": "视觉基础",
+      "title": "文字层级",
+      "caption": "18 / 16 / 14 / 12px",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/foundations/foundations-1",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=foundations&index=0",
+      "render_parameters": {
+        "section": "foundations",
+        "index": "0"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/foundations/foundations-2",
+      "project": "yixiaodou",
+      "article": "视觉基础",
+      "title": "中英文字体",
+      "caption": "会议记录 Meeting 08:52",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/foundations/foundations-2",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=foundations&index=1",
+      "render_parameters": {
+        "section": "foundations",
+        "index": "1"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/foundations/foundations-3",
+      "project": "yixiaodou",
+      "article": "视觉基础",
+      "title": "中性色",
+      "caption": "90 / 60 / 40 / 30 / 12% 黑与白色",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/foundations/foundations-3",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=foundations&index=2",
+      "render_parameters": {
+        "section": "foundations",
+        "index": "2"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/foundations/foundations-4",
+      "project": "yixiaodou",
+      "article": "视觉基础",
+      "title": "语义色",
+      "caption": "分歧 / 风险 / 潜台词 / 机会",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/foundations/foundations-4",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=foundations&index=3",
+      "render_parameters": {
+        "section": "foundations",
+        "index": "3"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/foundations/foundations-5",
+      "project": "yixiaodou",
+      "article": "视觉基础",
+      "title": "间距",
+      "caption": "小弹窗上、左、右 24px，底部 16px",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/foundations/foundations-5",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=foundations&index=4",
+      "render_parameters": {
+        "section": "foundations",
+        "index": "4"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/foundations/foundations-6",
+      "project": "yixiaodou",
+      "article": "视觉基础",
+      "title": "圆角",
+      "caption": "10 / 12 / 20 / 32px 与胶囊",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/foundations/foundations-6",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=foundations&index=5",
+      "render_parameters": {
+        "section": "foundations",
+        "index": "5"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/foundations/foundations-7",
+      "project": "yixiaodou",
+      "article": "视觉基础",
+      "title": "图标",
+      "caption": "24 / 20 / 16px",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/foundations/foundations-7",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=foundations&index=6",
+      "render_parameters": {
+        "section": "foundations",
+        "index": "6"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/foundations/foundations-8",
+      "project": "yixiaodou",
+      "article": "视觉基础",
+      "title": "绿色项目图标",
+      "caption": "绿色文件夹与音纹",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/foundations/foundations-8",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=foundations&index=7",
+      "render_parameters": {
+        "section": "foundations",
+        "index": "7"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/writing/writing-2",
+      "project": "yixiaodou",
+      "article": "文案规范",
+      "title": "入口与动作",
+      "caption": "入口：会议记录；动作：下载会议纪要。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/writing/writing-2",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=writing&index=1",
+      "render_parameters": {
+        "section": "writing",
+        "index": "1"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/writing/writing-3",
+      "project": "yixiaodou",
+      "article": "文案规范",
+      "title": "精简表达",
+      "caption": "“是否确定要结束录音？” → “结束录音？”",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/writing/writing-3",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=writing&index=2",
+      "render_parameters": {
+        "section": "writing",
+        "index": "2"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/writing/writing-6",
+      "project": "yixiaodou",
+      "article": "文案规范",
+      "title": "名称与术语一致",
+      "caption": "会议记录 / 会议纪要",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/writing/writing-6",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=writing&index=5",
+      "render_parameters": {
+        "section": "writing",
+        "index": "5"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/writing/writing-7",
+      "project": "yixiaodou",
+      "article": "文案规范",
+      "title": "确认弹窗",
+      "caption": "结束录音？ / 结束后将生成会议纪要。 / 取消 · 结束录音",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/writing/writing-7",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=writing&index=6",
+      "render_parameters": {
+        "section": "writing",
+        "index": "6"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/writing/writing-8",
+      "project": "yixiaodou",
+      "article": "文案规范",
+      "title": "取消、暂不与关闭",
+      "caption": "暂停录音 → 打开结束弹窗 → 取消 → 仍为暂停",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/writing/writing-8",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=writing&index=7",
+      "render_parameters": {
+        "section": "writing",
+        "index": "7"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/writing/writing-9",
+      "project": "yixiaodou",
+      "article": "文案规范",
+      "title": "错误与下一步",
+      "caption": "无法读取麦克风，请检查浏览器权限",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/writing/writing-9",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=writing&index=8",
+      "render_parameters": {
+        "section": "writing",
+        "index": "8"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/writing/writing-10",
+      "project": "yixiaodou",
+      "article": "文案规范",
+      "title": "完成与状态反馈",
+      "caption": "发送 / 已发送",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/writing/writing-10",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=writing&index=9",
+      "render_parameters": {
+        "section": "writing",
+        "index": "9"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/writing/writing-11",
+      "project": "yixiaodou",
+      "article": "文案规范",
+      "title": "空状态与等待",
+      "caption": "暂无会议记录 / 未找到相关记录 / 正在加载会议记录 / 会议记录加载失败",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/writing/writing-11",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=writing&index=10",
+      "render_parameters": {
+        "section": "writing",
+        "index": "10"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/writing/writing-12",
+      "project": "yixiaodou",
+      "article": "文案规范",
+      "title": "标点与符号",
+      "caption": "结束录音？",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/writing/writing-12",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=writing&index=11",
+      "render_parameters": {
+        "section": "writing",
+        "index": "11"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/writing/writing-13",
+      "project": "yixiaodou",
+      "article": "文案规范",
+      "title": "数字、时间与单位",
+      "caption": "08:52 / 3.5 MB / 73 KB",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/writing/writing-13",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=writing&index=12",
+      "render_parameters": {
+        "section": "writing",
+        "index": "12"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/writing/writing-14",
+      "project": "yixiaodou",
+      "article": "文案规范",
+      "title": "文件格式与路径",
+      "caption": "MD / .md；Word / .docx",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/writing/writing-14",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=writing&index=13",
+      "render_parameters": {
+        "section": "writing",
+        "index": "13"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/navigation/navigation-1",
+      "project": "yixiaodou",
+      "article": "导航与工具栏",
+      "title": "侧栏导航",
+      "caption": "录音时显示绿色音纹与“正在录音”；会后变为绿色文件夹，下含洽谈记录、会议纪要。移除按钮仅悬浮或键盘聚焦显示。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/navigation/navigation-1",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=navigation&index=0",
+      "render_parameters": {
+        "section": "navigation",
+        "index": "0"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/navigation/navigation-2",
+      "project": "yixiaodou",
+      "article": "导航与工具栏",
+      "title": "文档 Tab",
+      "caption": "会中切换材料汇总与会议记录；会后切换纪要、待办、时间轴。标签距正文24px，位置与顺序保持稳定。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/navigation/navigation-2",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=navigation&index=1",
+      "render_parameters": {
+        "section": "navigation",
+        "index": "1"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/navigation/navigation-3",
+      "project": "yixiaodou",
+      "article": "导航与工具栏",
+      "title": "分析 Tab",
+      "caption": "提示 / 脑图 / 要点",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/navigation/navigation-3",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=navigation&index=2",
+      "render_parameters": {
+        "section": "navigation",
+        "index": "2"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/navigation/navigation-4",
+      "project": "yixiaodou",
+      "article": "导航与工具栏",
+      "title": "筛选 Tab",
+      "caption": "全部 / 分歧 / 风险 / 潜台词 / 机会",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/navigation/navigation-4",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=navigation&index=3",
+      "render_parameters": {
+        "section": "navigation",
+        "index": "3"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/navigation/navigation-5",
+      "project": "yixiaodou",
+      "article": "导航与工具栏",
+      "title": "录音工具栏",
+      "caption": "点击静音后单独显示mic-off；暂停后同一位置变为播放图标。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/navigation/navigation-5",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=navigation&index=4",
+      "render_parameters": {
+        "section": "navigation",
+        "index": "4"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/elements/elements-1",
+      "project": "yixiaodou",
+      "article": "基础组件",
+      "title": "Button · 按钮",
+      "caption": "首页“登录”与“准备会议”分别使用 short/long 变体；登录弹窗使用铺满表单宽度的 50px 高按钮。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/elements/elements-1",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=elements&index=0",
+      "render_parameters": {
+        "section": "elements",
+        "index": "0"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/elements/elements-2",
+      "project": "yixiaodou",
+      "article": "基础组件",
+      "title": "Input · 输入框",
+      "caption": "登录支持手机/邮箱；新建谈判显示项目名与字数；职位编辑可以直接打字。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/elements/elements-2",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=elements&index=1",
+      "render_parameters": {
+        "section": "elements",
+        "index": "1"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/elements/elements-3",
+      "project": "yixiaodou",
+      "article": "基础组件",
+      "title": "Avatar · 身份",
+      "caption": "林晓与Markus Weber使用独立像素头像，AI解读使用议小豆IP。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/elements/elements-3",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=elements&index=2",
+      "render_parameters": {
+        "section": "elements",
+        "index": "2"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/elements/elements-4",
+      "project": "yixiaodou",
+      "article": "基础组件",
+      "title": "Chip · 标签",
+      "caption": "橙红“风险”、黄色“分歧”、蓝色“潜台词”、绿色“机会”。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/elements/elements-4",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=elements&index=3",
+      "render_parameters": {
+        "section": "elements",
+        "index": "3"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/elements/elements-5",
+      "project": "yixiaodou",
+      "article": "基础组件",
+      "title": "Record Card · 记录卡片",
+      "caption": "Nordlicht卡片直接显示年度框架纪要，未提供图片时不使用无关照片。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/elements/elements-5",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=elements&index=4",
+      "render_parameters": {
+        "section": "elements",
+        "index": "4"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/elements/elements-6",
+      "project": "yixiaodou",
+      "article": "基础组件",
+      "title": "Switch / Selection · 选择",
+      "caption": "麦克风设备单选，静音是开关；发言人立场只选“我方”或“对方”。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/elements/elements-6",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=elements&index=5",
+      "render_parameters": {
+        "section": "elements",
+        "index": "5"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/containers/containers-1",
+      "project": "yixiaodou",
+      "article": "容器与弹窗",
+      "title": "Dialog · 小弹窗",
+      "caption": "“移动到”宽 560px、圆角 20px。未选中目标时“移动到此”不可用，选中后启用，按钮位置保持不变。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/containers/containers-1",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=containers&index=0",
+      "render_parameters": {
+        "section": "containers",
+        "index": "0"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/containers/containers-2",
+      "project": "yixiaodou",
+      "article": "容器与弹窗",
+      "title": "新建谈判",
+      "caption": "项目名称、资料组与准备会议",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/containers/containers-2",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=containers&index=1",
+      "render_parameters": {
+        "section": "containers",
+        "index": "1"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/containers/containers-3",
+      "project": "yixiaodou",
+      "article": "容器与弹窗",
+      "title": "登录弹窗",
+      "caption": "登录弹窗结构与等宽长按钮",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/containers/containers-3",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=containers&index=2",
+      "render_parameters": {
+        "section": "containers",
+        "index": "2"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/containers/containers-4",
+      "project": "yixiaodou",
+      "article": "容器与弹窗",
+      "title": "Popover · 上下文浮层",
+      "caption": "提示栏收至最小时点击首条，在浮层中查看建议和来源，聊天高度不变。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/containers/containers-4",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=containers&index=3",
+      "render_parameters": {
+        "section": "containers",
+        "index": "3"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/containers/containers-5",
+      "project": "yixiaodou",
+      "article": "容器与弹窗",
+      "title": "Menu / Picker · 菜单选择",
+      "caption": "发言人名称下拉选择已有身份并带出职位/立场；麦克风菜单显示当前设备。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/containers/containers-5",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=containers&index=4",
+      "render_parameters": {
+        "section": "containers",
+        "index": "4"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/containers/containers-6",
+      "project": "yixiaodou",
+      "article": "容器与弹窗",
+      "title": "Reading Surface · 阅读容器",
+      "caption": "会后左侧纪要与右侧记录独立滚动；顶部标题、下载与文档标签保持位置，点击出处只定位右栏。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/containers/containers-6",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=containers&index=5",
+      "render_parameters": {
+        "section": "containers",
+        "index": "5"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/workspace/workspace-1",
+      "project": "yixiaodou",
+      "article": "工作区规范",
+      "title": "整体布局",
+      "caption": "标题栏与双栏内容",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/workspace/workspace-1",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=workspace&index=0",
+      "render_parameters": {
+        "section": "workspace",
+        "index": "0"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/workspace/workspace-2",
+      "project": "yixiaodou",
+      "article": "工作区规范",
+      "title": "阅读区域",
+      "caption": "会后纪要与会议记录",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/workspace/workspace-2",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=workspace&index=1",
+      "render_parameters": {
+        "section": "workspace",
+        "index": "1"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/workspace/workspace-3",
+      "project": "yixiaodou",
+      "article": "工作区规范",
+      "title": "提示条",
+      "caption": "宽栏两列，窄栏只保留标题",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/workspace/workspace-3",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=workspace&index=2",
+      "render_parameters": {
+        "section": "workspace",
+        "index": "2"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/workspace/workspace-4",
+      "project": "yixiaodou",
+      "article": "工作区规范",
+      "title": "聊天区域",
+      "caption": "问题、回复与固定输入框",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/workspace/workspace-4",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=workspace&index=3",
+      "render_parameters": {
+        "section": "workspace",
+        "index": "3"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/workspace/workspace-5",
+      "project": "yixiaodou",
+      "article": "工作区规范",
+      "title": "调整与收起",
+      "caption": "阅读分栏与拖动边界",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/workspace/workspace-5",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=workspace&index=4",
+      "render_parameters": {
+        "section": "workspace",
+        "index": "4"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/feedback/feedback-1",
+      "project": "yixiaodou",
+      "article": "反馈与通知",
+      "title": "Toast · 简短反馈",
+      "caption": "账号服务未连接、无法读取设备、提交错误使用Toast；未登录、空列表和列表加载失败保留在内容区，不用短暂Toast替代。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/feedback/feedback-1",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=feedback&index=0",
+      "render_parameters": {
+        "section": "feedback",
+        "index": "0"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/feedback/feedback-2",
+      "project": "yixiaodou",
+      "article": "反馈与通知",
+      "title": "状态内反馈",
+      "caption": "暂停→播放；静音→静音图标；发送后消息进入聊天并显示回复。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/feedback/feedback-2",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=feedback&index=1",
+      "render_parameters": {
+        "section": "feedback",
+        "index": "1"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/feedback/feedback-3",
+      "project": "yixiaodou",
+      "article": "反馈与通知",
+      "title": "进行中状态",
+      "caption": "会中提示“思考中”使用圆点与省略号；录制声纹和计时同步状态。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/feedback/feedback-3",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=feedback&index=2",
+      "render_parameters": {
+        "section": "feedback",
+        "index": "2"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/feedback/feedback-4",
+      "project": "yixiaodou",
+      "article": "反馈与通知",
+      "title": "需用户决策",
+      "caption": "“结束录音？”与“结束后将生成会议纪要。”，按钮“取消 / 结束录音”；失败时解释原因并保留会议，不伪装保存完成。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/feedback/feedback-4",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=feedback&index=3",
+      "render_parameters": {
+        "section": "feedback",
+        "index": "3"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/patterns/patterns-1",
+      "project": "yixiaodou",
+      "article": "业务交互模式",
+      "title": "会前 · 创建与准备",
+      "caption": "洽谈桌助手 → 新建谈判 → 关联资料 → 准备会议 → 材料汇总。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/patterns/patterns-1",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=patterns&index=0",
+      "render_parameters": {
+        "section": "patterns",
+        "index": "0"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/patterns/patterns-2",
+      "project": "yixiaodou",
+      "article": "业务交互模式",
+      "title": "会中 · 实时处理",
+      "caption": "Markus的发言追加到左侧记录，新风险进入右侧提示。切换文档或暂停录音，标题和双栏位置保持稳定。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/patterns/patterns-2",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=patterns&index=1",
+      "render_parameters": {
+        "section": "patterns",
+        "index": "1"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/patterns/patterns-3",
+      "project": "yixiaodou",
+      "article": "业务交互模式",
+      "title": "聊天 · 不丢上下文",
+      "caption": "收起后输入“交期有什么风险？”并按Enter，聊天恢复以展示回复。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/patterns/patterns-3",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=patterns&index=2",
+      "render_parameters": {
+        "section": "patterns",
+        "index": "2"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/patterns/patterns-4",
+      "project": "yixiaodou",
+      "article": "业务交互模式",
+      "title": "身份 · 渐进补全",
+      "caption": "选择Markus Weber后带出采购总监/对方；也允许输入新姓名与职位。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/patterns/patterns-4",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=patterns&index=3",
+      "render_parameters": {
+        "section": "patterns",
+        "index": "3"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/patterns/patterns-5",
+      "project": "yixiaodou",
+      "article": "业务交互模式",
+      "title": "会后 · 来源与结果",
+      "caption": "389欧元的出处直接定位右栏记录，保留左侧纪要位置。Enter/Shift+Enter切换查找结果，Esc或外侧点击关闭；没有真实音频时使用Toast反馈。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/patterns/patterns-5",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=patterns&index=4",
+      "render_parameters": {
+        "section": "patterns",
+        "index": "4"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/patterns/patterns-6",
+      "project": "yixiaodou",
+      "article": "业务交互模式",
+      "title": "卡片开合 · 连续与稳定",
+      "caption": "脑图先压缩二级节点，要点先隐藏说明，再留下最新条目。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/patterns/patterns-6",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=patterns&index=5",
+      "render_parameters": {
+        "section": "patterns",
+        "index": "5"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/adaptation/adaptation-1",
+      "project": "yixiaodou",
+      "article": "适配与可访问性",
+      "title": "窗口与宽屏",
+      "caption": "5120×2880与2560×1440@2x均铺满；5120×1440按超宽规则居中。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/adaptation/adaptation-1",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=adaptation&index=0",
+      "render_parameters": {
+        "section": "adaptation",
+        "index": "0"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/adaptation/adaptation-2",
+      "project": "yixiaodou",
+      "article": "适配与可访问性",
+      "title": "窄屏与重排",
+      "caption": "手机宽度下聊天不能强撑420px，弹窗限制可用宽高并允许滚动。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/adaptation/adaptation-2",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=adaptation&index=1",
+      "render_parameters": {
+        "section": "adaptation",
+        "index": "1"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/adaptation/adaptation-3",
+      "project": "yixiaodou",
+      "article": "适配与可访问性",
+      "title": "文本与截断",
+      "caption": "窄提示栏中长风险标题自然换行；宽栏描述统一对齐。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/adaptation/adaptation-3",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=adaptation&index=2",
+      "render_parameters": {
+        "section": "adaptation",
+        "index": "2"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/adaptation/adaptation-4",
+      "project": "yixiaodou",
+      "article": "适配与可访问性",
+      "title": "键盘与焦点",
+      "caption": "键盘Tab聚焦提示栏收起按钮；方向键调整分栏，Home/End到边界。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/adaptation/adaptation-4",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=adaptation&index=3",
+      "render_parameters": {
+        "section": "adaptation",
+        "index": "3"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/localization/localization-1",
+      "project": "yixiaodou",
+      "article": "国际化与内容格式",
+      "title": "字体分配",
+      "caption": "“Nordlicht 年度框架 · 389 欧元”中英文和数字使用Google Sans Flex。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/localization/localization-1",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=localization&index=0",
+      "render_parameters": {
+        "section": "localization",
+        "index": "0"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/localization/localization-2",
+      "project": "yixiaodou",
+      "article": "国际化与内容格式",
+      "title": "原文与译文",
+      "caption": "林晓的中文发言和下方英文翻译属于同一个发言条目。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/localization/localization-2",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=localization&index=1",
+      "render_parameters": {
+        "section": "localization",
+        "index": "1"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/decisions/decisions-1",
+      "project": "yixiaodou",
+      "article": "设计决策速查",
+      "title": "短提示还是弹窗？",
+      "caption": "设备切换失败用Toast；结束录音用确认弹窗；暂停不弹Toast。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/decisions/decisions-1",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=decisions&index=0",
+      "render_parameters": {
+        "section": "decisions",
+        "index": "0"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/decisions/decisions-3",
+      "project": "yixiaodou",
+      "article": "设计决策速查",
+      "title": "原位展开还是浮层？",
+      "caption": "查看让步规则和06:54来源，不让整张聊天卡突然变矮。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/decisions/decisions-3",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=decisions&index=2",
+      "render_parameters": {
+        "section": "decisions",
+        "index": "2"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/decisions/decisions-4",
+      "project": "yixiaodou",
+      "article": "设计决策速查",
+      "title": "间距还是圆角？",
+      "caption": "小弹窗上、左、右 24px，底部 16px；“移动到”圆角 20px，新建谈判圆角 32px。",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/decisions/decisions-4",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?section=decisions&index=3",
+      "render_parameters": {
+        "section": "decisions",
+        "index": "3"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/empty-states/empty-rule-1",
+      "project": "yixiaodou",
+      "article": "空状态",
+      "title": "文案",
+      "caption": "暂无会议记录，开始一场会议",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/empty-states/empty-rule-1",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?view=empty",
+      "render_parameters": {
+        "view": "empty"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/empty-states/empty-rule-6",
+      "project": "yixiaodou",
+      "article": "空状态",
+      "title": "状态区分",
+      "caption": "无数据、无匹配、等待与失败分别表达",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/empty-states/empty-rule-6",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?view=states",
+      "render_parameters": {
+        "view": "states"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/motion/motion-buttons",
+      "project": "yixiaodou",
+      "article": "交互与状态",
+      "title": "按钮状态",
+      "caption": "按钮状态",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/motion/motion-buttons",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/buttons.html",
+      "render_parameters": {},
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/demos/buttons.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/buttons.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-interaction-demos.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-interaction-demos.js"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/motion/motion-input",
+      "project": "yixiaodou",
+      "article": "交互与状态",
+      "title": "输入与字数",
+      "caption": "输入与字数",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/motion/motion-input",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/input.html",
+      "render_parameters": {},
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/demos/input.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/input.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-interaction-demos.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-interaction-demos.js"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/motion/motion-tabs",
+      "project": "yixiaodou",
+      "article": "交互与状态",
+      "title": "文档切换",
+      "caption": "文档切换",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/motion/motion-tabs",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/tabs.html",
+      "render_parameters": {},
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/demos/tabs.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/tabs.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-interaction-demos.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-interaction-demos.js"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/motion/motion-password-error",
+      "project": "yixiaodou",
+      "article": "交互与状态",
+      "title": "密码错误反馈",
+      "caption": "密码错误反馈",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/motion/motion-password-error",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/password-error.html",
+      "render_parameters": {},
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/demos/password-error.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/password-error.html"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/motion/motion-scrollbar",
+      "project": "yixiaodou",
+      "article": "交互与状态",
+      "title": "短滚动条",
+      "caption": "短滚动条",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/motion/motion-scrollbar",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/scrollbar.html",
+      "render_parameters": {},
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/demos/scrollbar.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/scrollbar.html"
+        },
+        {
+          "path": "projects/yixiaodou/transcript-scrollbar.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/transcript-scrollbar.js"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/motion/motion-sidebar",
+      "project": "yixiaodou",
+      "article": "交互与状态",
+      "title": "侧栏收起与展开",
+      "caption": "侧栏收起与展开",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/motion/motion-sidebar",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/sidebar.html",
+      "render_parameters": {},
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/demos/sidebar.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/sidebar.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-motion-demos.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-motion-demos.js"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/motion/motion-hints",
+      "project": "yixiaodou",
+      "article": "交互与状态",
+      "title": "提示收起与建议展开",
+      "caption": "提示收起与建议展开",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/motion/motion-hints",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/hints.html",
+      "render_parameters": {},
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/demos/hints.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/hints.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-layout-demos.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-layout-demos.js"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/motion/motion-mind",
+      "project": "yixiaodou",
+      "article": "交互与状态",
+      "title": "脑图层级收缩",
+      "caption": "脑图层级收缩",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/motion/motion-mind",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/mind.html",
+      "render_parameters": {},
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/demos/mind.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/mind.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-motion-demos.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-motion-demos.js"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/motion/motion-points",
+      "project": "yixiaodou",
+      "article": "交互与状态",
+      "title": "要点连续收缩",
+      "caption": "要点连续收缩",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/motion/motion-points",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/points.html",
+      "render_parameters": {},
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/demos/points.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/points.html"
+        },
+        {
+          "path": "projects/yixiaodou/notes-motion.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/notes-motion.js"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/motion/motion-chat",
+      "project": "yixiaodou",
+      "article": "交互与状态",
+      "title": "聊天拖拽与发送恢复",
+      "caption": "聊天拖拽与发送恢复",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/motion/motion-chat",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/chat.html",
+      "render_parameters": {},
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/demos/chat.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/chat.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-chat-demos.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-chat-demos.js"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/motion/motion-bubble",
+      "project": "yixiaodou",
+      "article": "交互与状态",
+      "title": "对话气泡弹性生长",
+      "caption": "对话气泡弹性生长",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/motion/motion-bubble",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/bubble.html",
+      "render_parameters": {},
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/demos/bubble.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/bubble.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-chat-runtime.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-chat-runtime.js"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/motion/motion-recording",
+      "project": "yixiaodou",
+      "article": "交互与状态",
+      "title": "录音波形、暂停与静音",
+      "caption": "录音波形、暂停与静音",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/motion/motion-recording",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/recording.html",
+      "render_parameters": {},
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/demos/recording.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/recording.html"
+        },
+        {
+          "path": "projects/yixiaodou/recording-wave.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/recording-wave.js"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        }
+      ]
+    },
+    {
+      "id": "yixiaodou/motion/motion-reading",
+      "project": "yixiaodou",
+      "article": "交互与状态",
+      "title": "阅读边缘渐变",
+      "caption": "阅读边缘渐变",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/yixiaodou/motion/motion-reading",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/reading.html",
+      "render_parameters": {},
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/demos/reading.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/demos/reading.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-motion-demos.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-motion-demos.js"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        }
+      ]
+    },
+    {
+      "id": "sousuo/foundations/foundations",
+      "project": "sousuo",
+      "article": "视觉与搜索入口",
+      "title": "当前侧栏视觉与空态",
+      "caption": "当前侧栏视觉与空态",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/sousuo/foundations/foundations",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/foundations.html?figure=1",
+      "render_parameters": {
+        "figure": "1"
+      },
+      "source_files": [
+        {
+          "path": "labs/sousuo/foundations.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/foundations.html"
+        },
+        {
+          "path": "labs/sousuo/panel.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/panel.css"
+        },
+        {
+          "path": "labs/sousuo/theme.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/theme.css"
+        },
+        {
+          "path": "labs/sousuo/lab.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/lab.css"
+        },
+        {
+          "path": "labs/sousuo/lab.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/lab.js"
+        }
+      ]
+    },
+    {
+      "id": "sousuo/foundations/gate",
+      "project": "sousuo",
+      "article": "视觉与搜索入口",
+      "title": "意图输入与按钮拆分",
+      "caption": "意图输入与按钮拆分",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/sousuo/foundations/gate",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/gate.html?figure=1",
+      "render_parameters": {
+        "figure": "1"
+      },
+      "source_files": [
+        {
+          "path": "labs/sousuo/gate.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/gate.html"
+        },
+        {
+          "path": "labs/sousuo/theme.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/theme.css"
+        },
+        {
+          "path": "labs/sousuo/lab.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/lab.css"
+        },
+        {
+          "path": "labs/sousuo/lab.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/lab.js"
+        },
+        {
+          "path": "labs/sousuo/panel.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/panel.css"
+        }
+      ]
+    },
+    {
+      "id": "sousuo/content/tabs",
+      "project": "sousuo",
+      "article": "分区、素材与整理",
+      "title": "分区新增、改名与删除",
+      "caption": "分区新增、改名与删除",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/sousuo/content/tabs",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/tabs.html?figure=1",
+      "render_parameters": {
+        "figure": "1"
+      },
+      "source_files": [
+        {
+          "path": "labs/sousuo/tabs.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/tabs.html"
+        },
+        {
+          "path": "labs/sousuo/panel.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/panel.css"
+        },
+        {
+          "path": "labs/sousuo/theme.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/theme.css"
+        },
+        {
+          "path": "labs/sousuo/lab.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/lab.css"
+        },
+        {
+          "path": "labs/sousuo/lab.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/lab.js"
+        }
+      ]
+    },
+    {
+      "id": "sousuo/content/cards",
+      "project": "sousuo",
+      "article": "分区、素材与整理",
+      "title": "素材展开、阅读与编辑",
+      "caption": "素材展开、阅读与编辑",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/sousuo/content/cards",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/cards.html?figure=1",
+      "render_parameters": {
+        "figure": "1"
+      },
+      "source_files": [
+        {
+          "path": "labs/sousuo/cards.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/cards.html"
+        },
+        {
+          "path": "labs/sousuo/panel.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/panel.css"
+        },
+        {
+          "path": "labs/sousuo/theme.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/theme.css"
+        },
+        {
+          "path": "labs/sousuo/lab.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/lab.css"
+        },
+        {
+          "path": "labs/sousuo/lab.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/lab.js"
+        }
+      ]
+    },
+    {
+      "id": "sousuo/content/organize",
+      "project": "sousuo",
+      "article": "分区、素材与整理",
+      "title": "整理、失败与重新生成",
+      "caption": "整理、失败与重新生成",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/sousuo/content/organize",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/organize.html?figure=1",
+      "render_parameters": {
+        "figure": "1"
+      },
+      "source_files": [
+        {
+          "path": "labs/sousuo/organize.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/organize.html"
+        },
+        {
+          "path": "labs/sousuo/panel.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/panel.css"
+        },
+        {
+          "path": "labs/sousuo/theme.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/theme.css"
+        },
+        {
+          "path": "labs/sousuo/lab.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/lab.css"
+        },
+        {
+          "path": "labs/sousuo/lab.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/lab.js"
+        }
+      ]
+    },
+    {
+      "id": "sousuo/feedback/history",
+      "project": "sousuo",
+      "article": "历史、设置与反馈",
+      "title": "历史笔记与删除确认",
+      "caption": "历史笔记与删除确认",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/sousuo/feedback/history",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/history.html?figure=1",
+      "render_parameters": {
+        "figure": "1"
+      },
+      "source_files": [
+        {
+          "path": "labs/sousuo/history.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/history.html"
+        },
+        {
+          "path": "labs/sousuo/panel.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/panel.css"
+        },
+        {
+          "path": "labs/sousuo/theme.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/theme.css"
+        },
+        {
+          "path": "labs/sousuo/lab.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/lab.css"
+        },
+        {
+          "path": "labs/sousuo/lab.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/lab.js"
+        }
+      ]
+    },
+    {
+      "id": "sousuo/feedback/settings",
+      "project": "sousuo",
+      "article": "历史、设置与反馈",
+      "title": "频道控制与开关",
+      "caption": "频道控制与开关",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/sousuo/feedback/settings",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/settings.html?figure=1",
+      "render_parameters": {
+        "figure": "1"
+      },
+      "source_files": [
+        {
+          "path": "labs/sousuo/settings.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/settings.html"
+        },
+        {
+          "path": "labs/sousuo/panel.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/panel.css"
+        },
+        {
+          "path": "labs/sousuo/theme.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/theme.css"
+        },
+        {
+          "path": "labs/sousuo/lab.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/lab.css"
+        },
+        {
+          "path": "labs/sousuo/lab.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/lab.js"
+        }
+      ]
+    },
+    {
+      "id": "sousuo/feedback/collect-focus",
+      "project": "sousuo",
+      "article": "历史、设置与反馈",
+      "title": "收集入口与偏离提示",
+      "caption": "收集入口与偏离提示",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/sousuo/feedback/collect-focus",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/collect-focus.html?figure=1",
+      "render_parameters": {
+        "figure": "1"
+      },
+      "source_files": [
+        {
+          "path": "labs/sousuo/collect-focus.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/collect-focus.html"
+        },
+        {
+          "path": "labs/sousuo/theme.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/theme.css"
+        },
+        {
+          "path": "labs/sousuo/lab.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/lab.css"
+        },
+        {
+          "path": "labs/sousuo/lab.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/lab.js"
+        },
+        {
+          "path": "labs/sousuo/panel.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/sousuo/panel.css"
+        }
+      ]
+    },
+    {
+      "id": "maoting/foundations/stage",
+      "project": "maoting",
+      "article": "视觉与布局",
+      "title": "黑色舞台与白卡片",
+      "caption": "黑色舞台与白卡片",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/maoting/foundations/stage",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/stage.html?figure=1",
+      "render_parameters": {
+        "figure": "1"
+      },
+      "source_files": [
+        {
+          "path": "labs/maoting/stage.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/stage.html"
+        }
+      ]
+    },
+    {
+      "id": "maoting/foundations/type-color",
+      "project": "maoting",
+      "article": "视觉与布局",
+      "title": "字体与语义色",
+      "caption": "字体与语义色",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/maoting/foundations/type-color",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/type-color.html?figure=1",
+      "render_parameters": {
+        "figure": "1"
+      },
+      "source_files": [
+        {
+          "path": "labs/maoting/type-color.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/type-color.html"
+        }
+      ]
+    },
+    {
+      "id": "maoting/tasks/navigation",
+      "project": "maoting",
+      "article": "输入与转录任务",
+      "title": "入口与上下文返回",
+      "caption": "入口与上下文返回",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/maoting/tasks/navigation",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/navigation.html?figure=1",
+      "render_parameters": {
+        "figure": "1"
+      },
+      "source_files": [
+        {
+          "path": "labs/maoting/navigation.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/navigation.html"
+        }
+      ]
+    },
+    {
+      "id": "maoting/tasks/input",
+      "project": "maoting",
+      "article": "输入与转录任务",
+      "title": "链接输入与清除",
+      "caption": "链接输入与清除",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/maoting/tasks/input",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/input.html?figure=1",
+      "render_parameters": {
+        "figure": "1"
+      },
+      "source_files": [
+        {
+          "path": "labs/maoting/input.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/input.html"
+        }
+      ]
+    },
+    {
+      "id": "maoting/tasks/button",
+      "project": "maoting",
+      "article": "输入与转录任务",
+      "title": "主按钮的等待与重试",
+      "caption": "主按钮的等待与重试",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/maoting/tasks/button",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/button.html?figure=1",
+      "render_parameters": {
+        "figure": "1"
+      },
+      "source_files": [
+        {
+          "path": "labs/maoting/button.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/button.html"
+        }
+      ]
+    },
+    {
+      "id": "maoting/tasks/task-steps",
+      "project": "maoting",
+      "article": "输入与转录任务",
+      "title": "任务步骤与就近异常",
+      "caption": "任务步骤与就近异常",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/maoting/tasks/task-steps",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/task-steps.html?figure=1",
+      "render_parameters": {
+        "figure": "1"
+      },
+      "source_files": [
+        {
+          "path": "labs/maoting/task-steps.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/task-steps.html"
+        }
+      ]
+    },
+    {
+      "id": "maoting/tasks/collapse",
+      "project": "maoting",
+      "article": "输入与转录任务",
+      "title": "任务展开与摘要",
+      "caption": "任务展开与摘要",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/maoting/tasks/collapse",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/collapse.html?figure=1",
+      "render_parameters": {
+        "figure": "1"
+      },
+      "source_files": [
+        {
+          "path": "labs/maoting/collapse.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/collapse.html"
+        }
+      ]
+    },
+    {
+      "id": "maoting/reading/history",
+      "project": "maoting",
+      "article": "历史与文稿阅读",
+      "title": "历史记录与异常入口",
+      "caption": "历史记录与异常入口",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/maoting/reading/history",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/history.html?figure=1",
+      "render_parameters": {
+        "figure": "1"
+      },
+      "source_files": [
+        {
+          "path": "labs/maoting/history.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/history.html"
+        }
+      ]
+    },
+    {
+      "id": "maoting/reading/menu",
+      "project": "maoting",
+      "article": "历史与文稿阅读",
+      "title": "更多菜单的局部操作",
+      "caption": "更多菜单的局部操作",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/maoting/reading/menu",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/menu.html?figure=1",
+      "render_parameters": {
+        "figure": "1"
+      },
+      "source_files": [
+        {
+          "path": "labs/maoting/menu.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/menu.html"
+        }
+      ]
+    },
+    {
+      "id": "maoting/reading/transcript",
+      "project": "maoting",
+      "article": "历史与文稿阅读",
+      "title": "文稿阅读与固定操作区",
+      "caption": "文稿阅读与固定操作区",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/maoting/reading/transcript",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/transcript.html?figure=1",
+      "render_parameters": {
+        "figure": "1"
+      },
+      "source_files": [
+        {
+          "path": "labs/maoting/transcript.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/transcript.html"
+        }
+      ]
+    },
+    {
+      "id": "maoting/reading/export",
+      "project": "maoting",
+      "article": "历史与文稿阅读",
+      "title": "文稿导出菜单",
+      "caption": "文稿导出菜单",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/maoting/reading/export",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/export.html?figure=1",
+      "render_parameters": {
+        "figure": "1"
+      },
+      "source_files": [
+        {
+          "path": "labs/maoting/export.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/export.html"
+        }
+      ]
+    },
+    {
+      "id": "maoting/reading/audio",
+      "project": "maoting",
+      "article": "历史与文稿阅读",
+      "title": "音频控件按内容能力出现",
+      "caption": "音频控件按内容能力出现",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/maoting/reading/audio",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/audio.html?figure=1",
+      "render_parameters": {
+        "figure": "1"
+      },
+      "source_files": [
+        {
+          "path": "labs/maoting/audio.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/audio.html"
+        }
+      ]
+    },
+    {
+      "id": "maoting/feedback/login",
+      "project": "maoting",
+      "article": "登录、反馈与更新",
+      "title": "本机与公网的不同登录路径",
+      "caption": "本机与公网的不同登录路径",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/maoting/feedback/login",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/login.html?figure=1",
+      "render_parameters": {
+        "figure": "1"
+      },
+      "source_files": [
+        {
+          "path": "labs/maoting/login.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/login.html"
+        }
+      ]
+    },
+    {
+      "id": "maoting/feedback/toast",
+      "project": "maoting",
+      "article": "登录、反馈与更新",
+      "title": "瞬时反馈的时间与去重",
+      "caption": "瞬时反馈的时间与去重",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/maoting/feedback/toast",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/toast.html?figure=1",
+      "render_parameters": {
+        "figure": "1"
+      },
+      "source_files": [
+        {
+          "path": "labs/maoting/toast.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/toast.html"
+        }
+      ]
+    },
+    {
+      "id": "maoting/feedback/modal",
+      "project": "maoting",
+      "article": "登录、反馈与更新",
+      "title": "居中弹层与说明层级",
+      "caption": "居中弹层与说明层级",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/maoting/feedback/modal",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/modal.html?figure=1",
+      "render_parameters": {
+        "figure": "1"
+      },
+      "source_files": [
+        {
+          "path": "labs/maoting/modal.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/modal.html"
+        }
+      ]
+    },
+    {
+      "id": "maoting/feedback/update",
+      "project": "maoting",
+      "article": "登录、反馈与更新",
+      "title": "安静的更新入口",
+      "caption": "安静的更新入口",
+      "kind": "interactive-example",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/maoting/feedback/update",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/update.html?figure=1",
+      "render_parameters": {
+        "figure": "1"
+      },
+      "source_files": [
+        {
+          "path": "labs/maoting/update.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/labs/maoting/update.html"
+        }
+      ]
+    },
+    {
+      "id": "common/values/value-1",
+      "project": "common",
+      "article": "设计价值观",
+      "title": "意图优先",
+      "caption": "议小豆 · 意图优先",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/common/values/value-1",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?view=entry",
+      "render_parameters": {
+        "view": "entry"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "common/values/value-2",
+      "project": "common",
+      "article": "设计价值观",
+      "title": "把规则讲清",
+      "caption": "议小豆 · 把规则讲清",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/common/values/value-2",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?view=confirm",
+      "render_parameters": {
+        "view": "confirm"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "common/values/value-3",
+      "project": "common",
+      "article": "设计价值观",
+      "title": "让注意力留在任务上",
+      "caption": "议小豆 · 让注意力留在任务上",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/common/values/value-3",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?view=recorder",
+      "render_parameters": {
+        "view": "recorder"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "common/values/value-4",
+      "project": "common",
+      "article": "设计价值观",
+      "title": "让人保有掌控",
+      "caption": "议小豆 · 让人保有掌控",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/common/values/value-4",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?view=cancel",
+      "render_parameters": {
+        "view": "cancel"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "common/values/value-5",
+      "project": "common",
+      "article": "设计价值观",
+      "title": "对事实与边界负责",
+      "caption": "议小豆 · 对事实与边界负责",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/common/values/value-5",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?view=states",
+      "render_parameters": {
+        "view": "states"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    },
+    {
+      "id": "common/values/value-6",
+      "project": "common",
+      "article": "设计价值观",
+      "title": "把判断沉淀下来",
+      "caption": "议小豆 · 把判断沉淀下来",
+      "kind": "illustration",
+      "article_url": "https://hotcatty.github.io/hotcat-design-system/#spec/common/values/value-6",
+      "preview_url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html?view=buttons",
+      "render_parameters": {
+        "view": "buttons"
+      },
+      "source_files": [
+        {
+          "path": "projects/yixiaodou/figure.html",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/figure.html"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.js"
+        },
+        {
+          "path": "projects/yixiaodou/library-articles.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-articles.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-system.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-system.css"
+        },
+        {
+          "path": "projects/yixiaodou/assets/fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/assets/fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/library-fonts.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/library-fonts.css"
+        },
+        {
+          "path": "projects/yixiaodou/web-auth.css",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/web-auth.css"
+        },
+        {
+          "path": "projects/yixiaodou/ui-icons.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-icons.js"
+        },
+        {
+          "path": "projects/yixiaodou/ui-auth.js",
+          "url": "https://hotcatty.github.io/hotcat-design-system/projects/yixiaodou/ui-auth.js"
+        }
+      ]
+    }
+  ]
+}

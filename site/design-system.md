@@ -4,6 +4,8 @@
 
 按项目记录设计规则、组件状态和源码依据。在线实例：https://hotcatty.github.io/hotcat-design-system/
 
+[配图与示例源码索引](https://hotcatty.github.io/hotcat-design-system/source-index.json) · [结构化文章](https://hotcatty.github.io/hotcat-design-system/articles.json) · [AI 读取说明](https://hotcatty.github.io/hotcat-design-system/llms.txt)
+
 ## 设计价值观
 
 ### 意图优先

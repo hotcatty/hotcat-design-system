@@ -19,5 +19,21 @@ assert.equal((fs.readFileSync(new URL('index.html',site),'utf8').match(/data-nav
 for(const p of packs.filter(p=>p.id!=='yixiaodou'))for(const entry of p.entries)assert(articles.some(a=>a.project===p.id&&a.sections.some(s=>s.id===entry.id)),'missing article section '+p.id+'/'+entry.id);
 for(const e of packs.find(p=>p.id==='yixiaodou').entries.filter(e=>/^(writing|foundations|navigation|elements|containers|feedback|workspace|patterns|adaptation|localization|decisions)-[0-9]+$|^empty-rule-|^empty-states-[0-9]+$|^motion-/.test(e.id)))assert(articles.some(a=>a.project==='yixiaodou'&&a.sections.some(s=>s.id===e.id)),'missing original rule '+e.id);
 for(const a of articles){assert(a.title&&a.intro&&a.sections.length);const keys=new Set();for(const s of a.sections){assert(!keys.has(s.id));keys.add(s.id);if(s.figure){assert(s.figure.src);assert(fs.existsSync(new URL(s.figure.src.split('?')[0],site)));for(const f of s.figure.files)assert(fs.existsSync(new URL(f,site)));}}}
+const reading=JSON.parse(fs.readFileSync(new URL('source-index.json',site),'utf8'));
+const exported=JSON.parse(fs.readFileSync(new URL('articles.json',site),'utf8'));
+assert.equal(JSON.stringify(exported),JSON.stringify(ed.window.EDITORIAL_DATA),'structured article export is stale');
+const expectedFigures=articles.flatMap(a=>a.sections.filter(s=>s.figure).map(s=>({id:`${a.project}/${a.id}/${s.id}`,figure:s.figure})));
+assert.equal(reading.figures.length,expectedFigures.length,'incomplete source index');
+assert.equal(new Set(reading.figures.map(f=>f.id)).size,expectedFigures.length,'duplicate source mapping');
+for(const expected of expectedFigures){
+ const record=reading.figures.find(f=>f.id===expected.id);assert(record,'missing source mapping: '+expected.id);
+ assert.equal(record.preview_url,new URL(expected.figure.src,reading.site).href);
+ for(const file of expected.figure.files)assert(record.source_files.some(f=>f.path===file),'source omitted: '+file);
+ for(const file of record.source_files){assert.equal(file.url,new URL(file.path,reading.site).href);assert(!file.path.includes('..')&&!file.path.startsWith('/'));assert(fs.statSync(new URL(file.path,site)).size>0,'unavailable source: '+file.path);}
+}
+const discovery=fs.readFileSync(new URL('index.html',site),'utf8');
+for(const file of ['llms.txt','source-index.json','articles.json'])assert(discovery.includes('./'+file),'missing direct reading link: '+file);
+assert(!fs.readFileSync(new URL('app.js',site),'utf8').includes('查看配图源码'),'illustration source button remains');
+console.log(`PASS: ${reading.figures.length} directly readable source mappings; public code files exist and article JSON matches the website.`);
 console.log(`PASS: ${articles.length} editorial articles; every original rule and project example retained; exactly two primary sections; empty interaction repository.`);
 console.log(`PASS: ${packs.length} project branches, ${entries} entries, ${demos.size} demo documents, ${states} state cases, ${scripts} inline scripts, ${textFiles} text files; schema, unique IDs, all demo/code paths, JS syntax, private-path/credential hygiene.`);

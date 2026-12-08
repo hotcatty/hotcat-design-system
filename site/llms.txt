@@ -1,0 +1,18 @@
+# 火猫设计
+
+> 议小豆、搜索即笔记、猫听的设计规范，以及暂未收录案例的交互仓库。
+
+## 规范与源码
+
+- [规范文字版](https://hotcatty.github.io/hotcat-design-system/design-system.md)：文案、视觉、导航、组件、参数、状态与设计判断。
+- [结构化文章](https://hotcatty.github.io/hotcat-design-system/articles.json)：与网站一致的完整文章、章节顺序和配图元数据。
+- [配图与示例源码索引](https://hotcatty.github.io/hotcat-design-system/source-index.json)：每张配图对应的原始 HTML、CSS、JavaScript 直链与渲染参数。
+- [GitHub 仓库](https://github.com/hotcatty/hotcat-design-system)：网站与所有已发布的示例源码。
+
+## 读取说明
+
+网站正文通过 JavaScript 渲染。不能运行 JavaScript 的阅读工具，可以直接读取以上 Markdown 和 JSON 文件。
+
+源码索引的 id 对应“项目 / 文章 / 章节”。source_files 中的 URL 返回实际代码；共享配图通过 render_parameters 的 view 或 section/index 区分。配图下不再显示源码展开按钮，源码文件仍公开可读。
+
+规范中的业务交互示例归属于各项目，交互仓库目前为空。示例只演示界面与本地状态，不连接真实业务后端。
