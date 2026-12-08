@@ -1,18 +1,104 @@
 [
- {"title":"DesignBookmark / Motion","category":"交互案例","description":"按按钮、输入、导航、卡片与 AI 分类，先看动态效果，再查看代码。仓库的动效分组参考这一浏览方式。","url":"https://designbookmark.com/motion"},
- {"title":"RareUI","category":"交互案例","description":"观察侧栏、光标和组件反馈的运动细节；适合比较同一个动作的不同表现。","url":"https://www.rareui.com/components/bouncesidebar"},
- {"title":"EvilButtons","category":"组件与代码","description":"按钮与命令式交互，把状态、变体、属性和示例放在一起。","url":"https://www.evilbuttons.com/docs/command-button"},
- {"title":"Ovio UI","category":"交互案例","description":"以播放器等小组件观察连续状态、微交互和界面节奏。","url":"https://ovioui.vercel.app/docs/now-playing"},
- {"title":"React Bits","category":"动效实验","description":"文字、背景和组件动效；使用前判断是否服务任务，并检查减少动态效果。","url":"https://www.reactbits.dev/text-animations/falling-text"},
- {"title":"Uiverse","category":"组件与代码","description":"查看输入、按钮、开关和加载等组件的独立 HTML/CSS 示例。","url":"https://uiverse.io/"},
- {"title":"Fizik / Styleguide","category":"视觉规范","description":"把品牌样式、字阶、表单、按钮和 chips 排在一个可对照的样式页。","url":"https://www.fizik.com/pages/styleguide#chips"},
- {"title":"Looseleaf","category":"视觉语言","description":"观察手绘语言怎样进入基础样式、贴纸与组件，而不只停留在装饰。","url":"https://kevintngo.github.io/looseleaf/#/foundations/stickers-doodles"},
- {"title":"Ant Design","category":"设计体系","description":"从设计价值观进入设计模式与组件文档，查看成熟的状态说明和 API 组织方式。","url":"https://ant.design/docs/spec/introduce-cn"},
- {"title":"Ant Design X","category":"AI 交互","description":"参考 AI 产品中的自然表达、过程反馈与人机协作方式。","url":"https://x.ant.design/docs/spec/human-touch-cn"},
- {"title":"Vibe Design System","category":"组件文档","description":"通过 Storybook 组织组件、变体、用法和开发接口。","url":"https://vibe.monday.com/?path=/docs/mcp--docs"},
- {"title":"Loading UI","category":"反馈与加载","description":"对比加载反馈的密度、节奏和占位表现，结合实际等待场景挑选。","url":"https://www.loading-ui.com/"},
- {"title":"Lucide","category":"图标资源","description":"统一线条、尺寸和语义，适合界面操作图标。","url":"https://lucide.dev/"},
- {"title":"Feather Icons","category":"图标资源","description":"简洁线性图标；同一项目固定一套图标语言。","url":"https://feathericons.com/"},
- {"title":"Remix Icon","category":"图标资源","description":"覆盖较多业务对象与状态，支持线性和填充图标。","url":"https://remixicon.com/"},
- {"title":"Google Fonts","category":"字体资源","description":"查找字体、语言覆盖和授权；项目字阶与字体回落仍需单独定义。","url":"https://fonts.google.com/"}
+  {
+    "title": "WeDesign · IP 形象",
+    "category": "文章与版式",
+    "description": "清楚的章节目录、单栏正文与图文顺序，是本版规范阅读结构的参考。",
+    "url": "https://wechat.design/brand/ip"
+  },
+  {
+    "title": "DesignBookmark / Motion",
+    "category": "交互案例",
+    "description": "按类型浏览交互案例，观察触发、变化与反馈，为今后的案例收集提供参考。",
+    "url": "https://designbookmark.com/motion"
+  },
+  {
+    "title": "RareUI",
+    "category": "交互案例",
+    "description": "观察侧栏、光标和组件反馈的运动细节；适合比较同一个动作的不同表现。",
+    "url": "https://www.rareui.com/components/bouncesidebar"
+  },
+  {
+    "title": "EvilButtons",
+    "category": "组件与代码",
+    "description": "按钮与命令式交互，把状态、变体、属性和示例放在一起。",
+    "url": "https://www.evilbuttons.com/docs/command-button"
+  },
+  {
+    "title": "Ovio UI",
+    "category": "交互案例",
+    "description": "以播放器等小组件观察连续状态、微交互和界面节奏。",
+    "url": "https://ovioui.vercel.app/docs/now-playing"
+  },
+  {
+    "title": "React Bits",
+    "category": "动效实验",
+    "description": "文字、背景和组件动效；使用前判断是否服务任务，并检查减少动态效果。",
+    "url": "https://www.reactbits.dev/text-animations/falling-text"
+  },
+  {
+    "title": "Uiverse",
+    "category": "组件与代码",
+    "description": "查看输入、按钮、开关和加载等组件的独立 HTML/CSS 示例。",
+    "url": "https://uiverse.io/"
+  },
+  {
+    "title": "Fizik / Styleguide",
+    "category": "视觉规范",
+    "description": "把品牌样式、字阶、表单、按钮和 chips 排在一个可对照的样式页。",
+    "url": "https://www.fizik.com/pages/styleguide#chips"
+  },
+  {
+    "title": "Looseleaf",
+    "category": "视觉语言",
+    "description": "观察手绘语言怎样进入基础样式、贴纸与组件，而不只停留在装饰。",
+    "url": "https://kevintngo.github.io/looseleaf/#/foundations/stickers-doodles"
+  },
+  {
+    "title": "Ant Design",
+    "category": "设计体系",
+    "description": "从设计价值观进入设计模式与组件文档，查看成熟的状态说明和 API 组织方式。",
+    "url": "https://ant.design/docs/spec/introduce-cn"
+  },
+  {
+    "title": "Ant Design X",
+    "category": "AI 交互",
+    "description": "参考 AI 产品中的自然表达、过程反馈与人机协作方式。",
+    "url": "https://x.ant.design/docs/spec/human-touch-cn"
+  },
+  {
+    "title": "Vibe Design System",
+    "category": "组件文档",
+    "description": "通过 Storybook 组织组件、变体、用法和开发接口。",
+    "url": "https://vibe.monday.com/?path=/docs/mcp--docs"
+  },
+  {
+    "title": "Loading UI",
+    "category": "反馈与加载",
+    "description": "对比加载反馈的密度、节奏和占位表现，结合实际等待场景挑选。",
+    "url": "https://www.loading-ui.com/"
+  },
+  {
+    "title": "Lucide",
+    "category": "图标资源",
+    "description": "统一线条、尺寸和语义，适合界面操作图标。",
+    "url": "https://lucide.dev/"
+  },
+  {
+    "title": "Feather Icons",
+    "category": "图标资源",
+    "description": "简洁线性图标；同一项目固定一套图标语言。",
+    "url": "https://feathericons.com/"
+  },
+  {
+    "title": "Remix Icon",
+    "category": "图标资源",
+    "description": "覆盖较多业务对象与状态，支持线性和填充图标。",
+    "url": "https://remixicon.com/"
+  },
+  {
+    "title": "Google Fonts",
+    "category": "字体资源",
+    "description": "查找字体、语言覆盖和授权；项目字阶与字体回落仍需单独定义。",
+    "url": "https://fonts.google.com/"
+  }
 ]

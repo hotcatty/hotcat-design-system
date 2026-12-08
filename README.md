@@ -1,12 +1,14 @@
-# 火猫设计仓库
+# 火猫设计
 
-[在线网站](https://hotcatty.github.io/hotcat-design-system/) · [交互动效](https://hotcatty.github.io/hotcat-design-system/#motion) · [设计价值观](https://hotcatty.github.io/hotcat-design-system/#values)
+网站：https://hotcatty.github.io/hotcat-design-system/
 
-设计规范仅收录搜索即笔记、议小豆、猫听。按项目查找视觉、文案、导航、组件、状态和使用规则。进入条目可以操作示例、切换宽窄屏、重播、查参数、复制文件或下载包含依赖的完整示例包。议小豆保留完整原生 UI Kit，其他项目从现行代码或已有规范中提炼独立匿名案例。
+顶层只有 **设计规范**、**交互仓库**。
 
-动效单独按按钮、输入、导航、容器、浮层、反馈、文本与 AI 分组。支持跨项目搜索、收藏，以及外部参考收录和 JSON 导入/导出。收藏数据仅保存到当前浏览器，不会自动写入公共 GitHub 仓库。
+设计规范以图文文章组织，保留议小豆、搜索即笔记、猫听三个项目。共 23 篇文章，包含原有规则、参数、状态和源码依据。议小豆的规范配图由项目组件直接绘制，业务交互示例保留在项目文章内。设计价值观与参考资料位于规范目录中。
 
-## 运行与校验
+交互仓库当前为空，`site/interactions.json` 是空数组。以后用于收录值得拆解的业务交互案例；没有自动填充项目组件、通用动效或浏览器收藏。旧版的浏览器本地收录数据不会被清除，也不会显示在新仓库中。
+
+## 本地运行
 
 ```sh
 npm run build
@@ -14,22 +16,22 @@ npm run check
 npm start
 ```
 
-访问 `http://127.0.0.1:8765`。需要 Node.js 18+ 和 Python 3，无第三方运行依赖。请通过 HTTP 服务运行：代码预览和原生 UI Kit 使用同源 fetch，直接双击 HTML 不能完整使用这些功能。
+打开 http://127.0.0.1:8765/ 。无需第三方运行时依赖。
 
-## 维护一个项目
+## 内容维护
 
-1. 编辑 `site/catalog/<project>.json`。每个条目包含 `id/title/category/summary/rules/tokens/states/usage/source/demo`，可选 `codeFiles`。
-2. 独立案例放在 `site/labs/<project>/`。HTML 包含示例所需的样式和本地状态；字体或图标依赖留在同项目目录，并保留授权。
-3. 用 `source.path`、`source.lines`、项目 `source.revision` 记录依据。保持“现行源码”“原型行为”“规范演示”“本次补充”可区分。
-4. 在 `scripts/build.mjs` 的顺序列表中注册项目，运行构建和校验。构建产出 `site/catalog.js` 与 [Markdown 导出](site/design-system.md)。
-5. 新增行为需检查默认、交互中、完成、失败、取消/返回；并验证窄屏、键盘与减少动态效果。只出现于文档的建议不能冒充现有产品能力。
+- `site/catalog/{yixiaodou,sousuo,maoting}.json`：原始规则与源码定位。
+- `site/projects/yixiaodou/library-content.js`：议小豆原始章节内容。
+- `site/projects/yixiaodou/library-articles.js`：议小豆代码配图。
+- `scripts/articles.mjs`：文章编排，将项目内容转换为章节；新增内容须明确项目归属。
+- `site/data.json`：设计价值观。
+- `site/catalog/references.json`：参考资料。
+- `site/articles.js`、`site/catalog.js`、`site/data.js`、`site/design-system.md` 与 `site/bundles/`：构建产物，修改源文件后重新构建。
 
-`site/data.json` 保留六组设计价值观及来源。`site/catalog/references.json` 是从个人“设计 UX”收藏中整理的公开参考链接。未经允许不镜像第三方组件库的代码。
+业务示例是界面演示，不连接登录、转录、生成等后端服务。文章区分规范事实、示例状态与能力边界。示例源码可展开、复制，也可单独打开。
 
-## 发布与边界
+新增交互案例时，应先准备实际示例、适用场景、状态变化与设计判断，再实现仓库分类和展示；本版只提供明确的空页，不生成占位案例。
 
-`main` 推送后 GitHub Actions 构建、校验并部署 `site/` 到 GitHub Pages。无需数据库、账号或密钥。
+## 发布
 
-案例里的登录、支付、发消息、录音、权限和文件写入均为本地模拟，不能当作完整业务实现。原始私人文档、业务数据、账户设置与凭据不在发布范围内。
-
-议小豆原生样式和历史记录保留其项目来源；字体/图标的原有授权保留在资源目录。本次没有重新完成全部 Figma 像素对照，具体边界参见 [验证记录](VALIDATION.md)。
+GitHub `main` 分支更新后，由 `.github/workflows/pages.yml` 构建、校验并部署到 GitHub Pages。校验覆盖原有规则完整性、文章映射、资源路径、JavaScript 语法、两个主入口及空仓库约束。
